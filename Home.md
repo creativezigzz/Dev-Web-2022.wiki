@@ -4,25 +4,25 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[Silva Lucas] | [creativezigzz] | [Lien US] | [Lien US] 
+[Misson Oscar] | [pseudo] | [Lien US] | [Lien US] 
+[Heunen Henri] | [pseudo] | [Lien US] | [Lien US] 
+[Awountsa Aurelle] | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Une application mobile pour aider à la réalisation de la quinzaine de la bière organisé par la Maison des Sciences.
+Elle sera utilisée pour voir les différentes bières disponibles, un moyen de réserver des tables, et un affichage des différents évènements ayant lieu durant ces deux semaines
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Node.js MySQL
+* Frontend : React Native 
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+Pas de site web
 
 
 
