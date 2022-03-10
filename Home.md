@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[Silva Lucas] | [creativezigzz] | [Lien US] | [Lien US] 
-[Misson Oscar] | [pseudo] | [Lien US] | [Lien US] 
-[Heunen Henri] | [pseudo] | [Lien US] | [Lien US] 
-[Awountsa Aurelle] | [pseudo] | [Lien US] | [Lien US] 
+Silva Lucas | creativezigzz | [Lien US] | [Lien US] 
+Misson Oscar | MissonO | [Lien US] | [Lien US] 
+Heunen Henri | [pseudo] | [Lien US] | [Lien US] 
+Awountsa Aurelle | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
