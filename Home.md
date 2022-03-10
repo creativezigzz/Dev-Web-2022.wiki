@@ -41,7 +41,7 @@ Nous faisons une réunion en présentielle tous les jeudis pendant deux heures .
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+[Choix du workflow](https://github.com/creativezigzz/Dev-Web-2022/wiki/Choix-du-Workflow)
 
 ## Gestionnaire de tâches
 
