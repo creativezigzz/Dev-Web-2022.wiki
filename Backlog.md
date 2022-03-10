@@ -1,10 +1,10 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : Doit pouvoir se connecter pour modifier la carte, et une gestion des clients. Ainsi que l'accès aux avis personnels des gens.
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur enregistré :  Peut donner son avis et garder une trace des bières consommées. Ainsi que tous les droits d'un utilisateur non-connecté.
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur : Accès à la carte des bières, vision de la brasserie à l'honneur et les différentes descriptions des bières.
 
 # User Stories
 
