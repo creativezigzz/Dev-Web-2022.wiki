@@ -17,5 +17,19 @@
 2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 4. ... 
+***
+
 ## Utilisateur connecté
+* En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après 
+***
+
 ## Utilisateur
+Les priorités sont sélectionnées en fonction de l’ordre d’arrivée : 
+En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzaine de la bière : 
+* En tant qu'utilisateur je souhaite cliquez sur une photo de bière afin d’accéder aux détails descriptifs de la bière
+* En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
+* En tant qu'utilisateur je souhaite accéder au catalogue de la brasserie du jour afin de goûter les "Bières du Jour".
+* En tant qu'utilisateur je souhaite trier les bières par Types (IPA, Lager, ect) afin de faciliter la recherche.
+* En tant qu'utilisateur je souhaite trier les bières par degré d'alcool afin de faciliter la recherche.
+* En tant qu’utilisateur je souhaite trier par ordre croissant ou descendant afin de faciliter la recherche.
+
