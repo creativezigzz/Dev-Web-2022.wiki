@@ -29,7 +29,7 @@ Avoir une carte modifiable rapidement sera un plus lors de l'épuisement des sto
 
 1. Organisation des interactions : 
 
-    Oscar nous sert d'intermédiaire avec le client, il rencontre régulièrement la présidente du cercle.
+    Oscar nous sert d'intermédiaire avec le client, il rencontre régulièrement la présidente du cercle. En plus de cela, une réunion est prévue avec la présidente du cercle toutes les deux semaines, le jeudi en après midi.
 
 2. Compte-rendu des contacts avec le client
 /
