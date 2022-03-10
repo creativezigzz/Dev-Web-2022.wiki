@@ -25,6 +25,7 @@
 
 ## Utilisateur
 Les priorités sont sélectionnées en fonction de l’ordre d’arrivée : 
+### Lucas
 En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzaine de la bière : 
 * En tant qu'utilisateur je souhaite cliquez sur une photo de bière afin d’accéder aux détails descriptifs de la bière
 * En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
