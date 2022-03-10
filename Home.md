@@ -35,7 +35,7 @@ Pas de site web
 
 # Organisation du groupe
 
-Nous faisons une réunion en présentielle tous les jeudis pendant deux heures . Le reste est répartie durant la semaine pour une mise en commun, le dimanche soir. Nous avons également une réunion coaching chaque semaine lors duquel nous faisons un bilan de notre avancée à notre coach Mr.Rambout.
+Nous faisons une réunion en présentielle tous les jeudis pendant deux heures . Le reste est réparti durant la semaine pour une mise en commun, le dimanche soir. Nous avons également une réunion coaching chaque semaine lors duquel nous faisons un bilan de notre avancée à notre coach Mr.Rambout.
 
 # Outils utilisés
 
