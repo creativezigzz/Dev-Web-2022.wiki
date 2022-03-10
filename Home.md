@@ -28,15 +28,14 @@ Pas de site web
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/0oDbRVFf/la-quinzaine)
+* [Gestionnaire de temps](https://app.clockify.me/tracker)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
-
+Nous faisons une réunion en présentielle tous les jeudis pendant deux heures . Le reste est répartie durant la semaine pour une mise en commun, le dimanche soir. Nous avons également une réunion coaching chaque semaine lors duquel nous faisons un bilan de notre avancée à notre coach Mr.Rambout.
 
 # Outils utilisés
 
