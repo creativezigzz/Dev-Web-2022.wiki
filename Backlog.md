@@ -13,6 +13,8 @@
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 ## Administrateur
 ### Oscar
+En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application
+
 En tant qu'administrateur je veux pouvoir gérer la carte : 
 * En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés 
 * En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
