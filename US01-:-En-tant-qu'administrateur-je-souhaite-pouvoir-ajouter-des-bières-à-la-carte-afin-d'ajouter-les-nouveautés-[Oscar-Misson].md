@@ -4,20 +4,20 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-Il faut un compte administrateur pour que notre client puisse modifier les données affichées sur l'application. Ce compte sera accessible via un username et password spécifique.
-Notre client pourra alors interagir avec la carte à afficher et les comptes des utilisateurs de l'application.  
-Cela lui permettra d'avoir une autonomie dans la gestion de l'application.
+Un administrateur connecté doit pouvoir avoir accès à la base de données pour ajouter des bières. Cela lui permet de rajouter les bières nouvelles de l'édition et d'être en autonomie pour cette partie de la gestion de la carte. Il doit pouvoir ajouter le nom de la bière, le type, le degré d'alcool, le prix ainsi qu'une petite description facultative sur la bière.
 
 # Critères d'acceptation
 
-* Le client doit pouvoir se connecter en mode administrateur sur l'application
-* Le client doit avoir accès aux données qui ne sont pas accessible en mode utilisateur connecté
+* Le client doit avoir accès à une page de l'application spécifique aux administrateurs pour ajouter les bières.
+* Le client doit pouvoir remplir un formulaire avec toutes les caractéristique de la nouvelle bière : le nom, le type, le degré d'alcool, le prix et une description de la bière.
+* La bière doit apparaitre sur la carte après l'envoi du formulaire.
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Lorsque l'administrateur non connecté clique sur le bouton "s'enregistrer", il est redirigé vers le formulaire de connexion.
-* Lorsque l'administrateur entre son username et passsword, ceux-ci sont vérifiés et il se connecte en mode administrateur.
-    - Si ceux-ci ne sont pas corrects, il ne se connecte pas et peux réessayer en envoyant un nouveau formulaire. Il recevra une notification lui indiquant que ses données sont erronées.
+* La page d'envoi du formulaire d'ajout de bières doit être visible uniquement par le compte administrateur.
+* Le formulaire doit contenir 5 champs différents avec des formats de données différents.
+    - Une vérification de ces types de données doit être faite et si cela ne correspond pas, la bière n'est pas ajoutée dans la base de données.
+* Lorsque la validation a été faite, la bière ajoutée se retrouve dans la base de données au bon emplacement.
 
 
 ## Validations génériques
