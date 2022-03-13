@@ -4,22 +4,21 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+Il faut un compte administrateur pour que notre client puisse modifier les données affichées sur l'application. Ce compte sera accessible via un username et password spécifique.
+Notre client pourra alors interagir avec la carte à afficher et les comptes des utilisateurs de l'application.  
+Cela lui permettra d'avoir une autonomie dans la gestion de l'application.
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Le client doit pouvoir se connecter en mode administrateur sur l'application
+* Le client doit avoir accès aux données qui ne sont pas accessible en mode utilisateur connecté
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+* Lorsque l'administrateur non connecté clique sur le bouton "s'enregistrer", il est redirigé vers le formulaire de connexion.
+* Lorsque l'administrateur entre son username et passsword, ceux-ci sont vérifiés et il se connecte en mode administrateur.
+    - Si ceux-ci ne sont pas corrects, il ne se connecte pas et peux réessayer en envoyant un nouveau formulaire. Il recevra une notification lui indiquant que ses données sont erronées.
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
 
 ## Validations génériques
 
