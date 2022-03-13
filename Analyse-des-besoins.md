@@ -2,7 +2,7 @@
 
 1. Contexte :
  
-    Création d'une application pour la quinzaine de la bière, un évènement organisé par la Maison des Sciences de l'UCLouvain ASBL.
+    Création d'une application pour la quinzaine de la bière, un évènement organisé par la Maison des Sciences (MDS) de l'UCLouvain ASBL.
 Cet évènement se déroule deux fois par an durant 15 jours où sont proposés un large choix de bières spéciales à prix démocratiques.
 
 2. Présentation du client et de son domaine d'activité :
@@ -29,7 +29,7 @@ Avoir une carte modifiable rapidement sera un plus lors de l'épuisement des sto
 
 1. Organisation des interactions : 
 
-    Oscar nous sert d'intermédiaire avec le client, il rencontre régulièrement la présidente du cercle. En plus de cela, une réunion est prévue avec la présidente du cercle toutes les deux semaines, le jeudi en après midi.
+    Oscar, étant membre lui-même de l'ASBL de la Maison des Sciences, nous sert d'intermédiaire avec le client, il rencontre régulièrement la présidente du cercle de la MDS. En plus de cela, une réunion est prévue avec la présidente du cercle toutes les deux semaines, le jeudi en après midi.
 
 2. Compte-rendu des contacts avec le client
 /
