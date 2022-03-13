@@ -13,7 +13,7 @@ Awountsa Aurelle | [pseudo] | [Lien US] | [Lien US]
 ## Description du projet
 
 Une application mobile pour aider à la réalisation de la quinzaine de la bière organisé par la Maison des Sciences.
-Elle sera utilisée pour voir les différentes bières disponibles, un moyen de réserver des tables, et un affichage des différents évènements ayant lieu durant ces deux semaines
+Elle sera utilisée pour voir les différentes bières disponibles, de noter et commenter les bières, et un affichage des différents évènements ayant lieu durant ces deux semaines.
 
 ## Technologies choisies
 
