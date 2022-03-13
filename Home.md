@@ -22,7 +22,7 @@ Afin que ses clients puissent avoir accès a différents services de manière si
 
 ## Site du projet
 
-Pas de site web
+Le projet étant une application mobile, nous n'avons pas de site web.
 
 
 
