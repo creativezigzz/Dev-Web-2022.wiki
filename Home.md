@@ -45,7 +45,13 @@ Nous faisons une réunion en présentielle tous les jeudis pendant deux heures .
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+En ce qui concerne notre organisation quant au suivi et à la gestion des tâches nous utilisons un outil disponible sur le web : [Trello](https://trello.com/). 
+En premier lieu, afin d'avoir un point de vue globale des tâches à accomplir, nous procédons avec deux listes majeures:
+
+- La Todo list court terme qui reporte la liste des tâches à faire dans la semaine et des réunions à prévoir.
+- La Todo list long terme qui reporte la liste de tout les gros point à faire dans le projet et qui est complété au fur et à mesure de l'avancement du projet.
+
+En second lieu, chacune des grosses tâches de la TODO list court terme est développée en listes mineures afin de pouvoir établir un avancement plus détaillée du travail a exécuter pour celles-ci. Ainsi chaque tâche majeure est splitté en plusieurs parties qui ont chacune une description de ce qu'il faut faire et une check-list des étapes à effectuer pour valider chaque partie. Quand l'entièreté d'une tâche est validée nous la stockons dans la liste des tâches finies, de manière à avoir une trace de ce qui a été effectué.      
 
 ## Autres outils
 
