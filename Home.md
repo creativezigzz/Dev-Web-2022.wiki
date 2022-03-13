@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
 Silva Lucas | creativezigzz | [Lien US] | [Lien US] 
-Misson Oscar | MissonO | [Lien US] | [Lien US] 
+Misson Oscar | MissonO | [US01](https://github.com/creativezigzz/Dev-Web-2022/wiki/US01-:-En-tant-qu'administrateur-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-compte-administrateur-afin-de-g%C3%A9rer-les-informations-sur-l'%C3%A9v%C3%A8nement-et-l'application-%5BOscar-Misson%5D) | [Lien US] 
 Heunen Henri | hheunen | [Lien US] | [Lien US] 
 Awountsa Aurelle | [pseudo] | [Lien US] | [Lien US] 
 
