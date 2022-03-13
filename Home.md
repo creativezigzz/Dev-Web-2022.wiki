@@ -55,4 +55,4 @@ En second lieu, chacune des grosses tâches de la TODO list court terme est dév
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+Comme autre outil, nous utilisons discord comme moyen de communication avec le groupe, que ce soit pour s'organiser sur des détails, ou faire des réunions en distancielle.
