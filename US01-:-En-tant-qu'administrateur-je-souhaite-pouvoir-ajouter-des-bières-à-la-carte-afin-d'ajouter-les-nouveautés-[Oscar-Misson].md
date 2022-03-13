@@ -38,17 +38,18 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Un onglet de connexion sera disponible en bas à droite de l'écran du smartphone pour accéder aux différents modes d'administration de l'application ainsi que le profil d'un client quand on est en mode utilisateur connecté.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://user-images.githubusercontent.com/75579209/158079819-8012ef86-a6a9-4f69-be1c-c0c28f6bec86.png)
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+Mise en place d'un compte administrateur pour l'application et d'un onglet de gestion associé à ce compte. Création de la base de donnée relationnelle.
 
 ## Utilisation de l'API
 
@@ -60,7 +61,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Ecriture sur la base de données relationnelle, sur les tables 
 
 # Découpage en tâches
 
