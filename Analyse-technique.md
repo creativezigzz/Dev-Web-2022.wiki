@@ -34,7 +34,7 @@ Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant 
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+![image](https://user-images.githubusercontent.com/64020049/158173695-0478beca-2842-4cc6-ba34-acba59f179e8.png)
 
 3. Diagramme de classes UML
 
