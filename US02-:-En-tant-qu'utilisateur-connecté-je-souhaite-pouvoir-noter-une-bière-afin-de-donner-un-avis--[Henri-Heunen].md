@@ -29,6 +29,8 @@ Un utilisateur connecté sur l'application aura la possibilité de laisser une n
 * La documentation de la US est réalisée
 
 # Apparence / Layout
+![275574745_385520566503171_6221830103338184410_n](https://user-images.githubusercontent.com/45571110/158183840-e0969e8e-8338-4d2b-8878-3d813990da2e.jpg)
+
 
 ## Emplacement
 En étant connecté, cette fonctionnalité est disponible après avoir été sur la carte des bières et ouvert le descriptif d'une bière.
