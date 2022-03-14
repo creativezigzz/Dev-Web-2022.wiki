@@ -12,11 +12,10 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 ## Administrateur
-### Oscar
 En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application
 
 En tant qu'administrateur je veux pouvoir gérer la carte : 
-* 1 En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés 
+* 1 En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
 * 2 En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
 * 3 En tant qu'administrateur je souhaite pouvoir réafficher les bières sur la carte afin de remettre les bières qui ont été restockées
 * 4 En tant qu'administrateur je souhaite pouvoir modifier le prix des bières sur la carte afin d'avoir une évolution du prix de vente en fonction du prix d'achat
@@ -35,14 +34,13 @@ En tant qu'administrateur je veux gérer les comptes clients :
 ***
 
 ## Utilisateur connecté
-* En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après 
-* En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note
-* En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis.
+* 1 En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après 
+* 2 En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note
+* 3 En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis.
 
 
 ## Utilisateur
 Les priorités sont sélectionnées en fonction de l’ordre d’arrivée : 
-### Lucas
 En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzaine de la bière : 
 * En tant qu'utilisateur je souhaite cliquez sur une photo de bière afin d’accéder aux détails descriptifs de la bière
 * En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
@@ -50,4 +48,4 @@ En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzai
 * En tant qu'utilisateur je souhaite trier les bières par Types (IPA, Lager, ect) afin de faciliter la recherche.
 * En tant qu'utilisateur je souhaite trier les bières par degré d'alcool afin de faciliter la recherche.
 * En tant qu’utilisateur je souhaite trier par ordre croissant ou descendant afin de faciliter la recherche.
-* En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée sur la qualité de la bière.
+* En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée sur la qualité de la bière. [HENRI]
