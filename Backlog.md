@@ -9,50 +9,52 @@
 # User Stories
 
 
-1 En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
+ En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
 
 En tant qu'administrateur je veux pouvoir gérer la carte : 
-* 2 En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
-* 3 En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
-* 4 En tant qu'administrateur je souhaite pouvoir réafficher les bières sur la carte afin de remettre les bières qui ont été restockées
-* 5 En tant qu'administrateur je souhaite pouvoir modifier le prix des bières sur la carte afin d'avoir une évolution du prix de vente en fonction du prix d'achat
+*  En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
+*  En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
+*  En tant qu'administrateur je souhaite pouvoir réafficher les bières sur la carte afin de remettre les bières qui ont été restockées
+*  En tant qu'administrateur je souhaite pouvoir modifier le prix des bières sur la carte afin d'avoir une évolution du prix de vente en fonction du prix d'achat
 
 En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzaine de la bière : 
-* 6 En tant qu'utilisateur je souhaite cliquez sur une photo de bière afin d’accéder aux détails descriptifs de la bière
-* 7 En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
-* 8 En tant qu'utilisateur je souhaite accéder au catalogue de la brasserie du jour afin de goûter les "Bières du Jour".
-* 9 En tant qu'utilisateur je souhaite trier les bières par Types (IPA, Lager, ect) afin de faciliter la recherche.
-* 10 En tant qu'utilisateur je souhaite trier les bières par degré d'alcool afin de faciliter la recherche.
-* 11 En tant qu’utilisateur je souhaite trier par ordre croissant ou descendant afin de faciliter la recherche.
+* En tant qu'utilisateur je souhaite cliquez sur une photo de bière afin d’accéder aux détails descriptifs de la bière
+* En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
+* En tant qu'utilisateur je souhaite trier les bières par Types (IPA, Lager, ect) afin de faciliter la recherche.
+* En tant qu'utilisateur je souhaite trier les bières par degré d'alcool afin de faciliter la recherche.
+* En tant qu’utilisateur je souhaite trier par ordre croissant ou descendant afin de faciliter la recherche.
+* En tant qu'utilisateur je souhaite trier les bières par par brasserie afin de faciliter la recherche.
 
 En tant qu'administrateur je veux pouvoir gérer les journées de l'évènement : 
- * 12 En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
- * 13 En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
+ * En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
+ * En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
 
-14 En tant qu'utilisateur je souhaite voir les différents événement prévus afin de pouvoir y participer.
+En tant qu'utilisateur je souhaite voir les différents événement : 
+ * En tant qu'utilisateur je souhaite pouvoir voir un calendrier avec les événements de chaque jour afin de pouvoir profiter au mieux des activités proposées.
+ * En tant qu'utilisateur je souhaite pouvoir m'informer sur un événement précis afin de pouvoir me décider si je souhaite y aller ou non.
 
 En tant qu'utilisateur je veux pouvoir accéder à un compte utilisateur personnel :
-* 15 En tant qu'utilisateur je veux pouvoir m'inscrire sur l'application afin de pouvoir avoir un compte 
-* 16 En tant qu'utilisateur je veux pouvoir me connecter sur l'application afin de pouvoir avoir accès à mes données personnelles
+* En tant qu'utilisateur je veux pouvoir m'inscrire sur l'application afin de pouvoir avoir un compte 
+* En tant qu'utilisateur je veux pouvoir me connecter sur l'application afin de pouvoir avoir accès à mes données personnelles
 
-* 17 En tant qu'administrateur connecté je veux pouvoir me déconnecter afin de changer de compte.
-* 18 En tant qu'utilisateur connecté je veux pouvoir me déconnecter afin de changer de compte.
+* En tant qu'administrateur connecté je veux pouvoir me déconnecter afin de changer de compte.
+* En tant qu'utilisateur connecté je veux pouvoir me déconnecter afin de changer de compte.
 
 En tant qu'utilisateur connecté je veux pouvoir accéder à des services : 
-* 19 En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après 
-* 20 En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note
-* 21 En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis. [HENRI]
+* En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après 
+* En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note
+* En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis. [HENRI]
 
-22 En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. 
+En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. 
 
 
 En tant qu'administrateur je veux pouvoir voir les avis des clients sur les différentes bières : 
-* 23 En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
-* 24 En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
+* En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
+* En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
 
-25 En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. 
+En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. 
 
 En tant qu'administrateur je veux gérer les comptes clients : 
-* 26 En tant qu'administrateur je souhaite voir les comptes clients qui ont été créés afin de savoir qui utilise l'application
-* 27 En tant qu'administrateur je souhaite pouvoir supprimer les comptes clients afin d'enlever les comptes qui ne sont pas sérieux
+* En tant qu'administrateur je souhaite voir les comptes clients qui ont été créés afin de savoir qui utilise l'application
+* En tant qu'administrateur je souhaite pouvoir supprimer les comptes clients afin d'enlever les comptes qui ne sont pas sérieux
 ***
