@@ -11,7 +11,7 @@
 
 [US01](https://github.com/creativezigzz/Dev-Web-2022/wiki/US01-:-En-tant-qu'administrateur-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-compte-administrateur-afin-de-g%C3%A9rer-les-informations-sur-l'%C3%A9v%C3%A8nement-et-l'application) En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
 
-[US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US02-:-En-tant-qu'administrateur-je-souhaite-pouvoir-ajouter-des-bi%C3%A8res-%C3%A0-la-carte-afin-d'ajouter-les-nouveaut%C3%A9s-%5BOscar-Misson%5D)En tant qu'administrateur je veux pouvoir gérer la carte : 
+[US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US02-:-En-tant-qu'administrateur-je-souhaite-pouvoir-ajouter-des-bi%C3%A8res-%C3%A0-la-carte-afin-d'ajouter-les-nouveaut%C3%A9s-%5BOscar-Misson%5D) En tant qu'administrateur je veux pouvoir gérer la carte : 
 *  En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
 *  En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
 *  En tant qu'administrateur je souhaite pouvoir réafficher les bières sur la carte afin de remettre les bières qui ont été restockées
