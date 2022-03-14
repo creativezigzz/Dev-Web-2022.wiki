@@ -1,0 +1,77 @@
+[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
+
+Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
+
+# Description, intérêt et objectif
+
+Un utilisateur, connecté ou non, doit pouvoir à l'aide de 3 bouton situé au dessus du menu,  trier les différentes bières par: 
+
+  * **Type** (IPA, Lager, Ambré, Blonde, ...)
+  * **Degré** d'alcool présent dans la bière
+  * **Brasserie** à laquelle la bière appartient.
+
+Cela permettra de faciliter l'utilisateur dans son choix ou sa recherche de bière. Il lui sera plus aisé de découvrir également les différentes bières proposées par une même brasserie ou alors prendre une bière moins forte.
+
+# Critères d'acceptation
+
+* L'utilisateur doit pouvoir accéder aux différentes de tri directement depuis la page du menu des bières.
+* L'utilisateur doit pouvoir trier les bières de façon ascendante ou descendante.
+* L'utilisateur doit voir clairement quels filtres sont appliqués par le biais d'une mise en avant du filtre (texte en gras ou en couleur)
+
+
+## Validations fonctionnelles spécifiques à la US
+
+* L'ordre de tri de base de se fait par le nom de la bière en ordre alphabétique
+* Si le filtre est différent alors dans le cas de : 
+  * Degré : Trier les bières par degré et en deuxième clé l'ordre alphabétique.
+  * Brasserie : Trier les bières par brasserie en ordre alphabétique du nom de la brasserie, ensuite sur le degré d'alcool et ensuite en ordre alphabétique
+
+
+## Validations génériques
+
+* La US est couverte par plusieurs tests unitaires, et tous les tests passent
+* Le taux de couverture de test de la US est de min 100 %
+* Le client a testé lui-même la US et l'a validée
+* Au moins un autre développeur a fait une "review de code"
+* Le code de la US est déployé sur la branche production
+* La documentation de la US est réalisée
+
+
+# Apparence / Layout
+
+## Emplacement
+Trois filtres textuels se trouveront au dessus de la carte des bières : **Nom**, **Degré**, **Brasserie**.
+Les filtres doivent se trouver côte-a-côte et celui utiliser doit être mis en surbrillance (gras ou coloré)
+
+## Maquettes
+
+![image](![image](https://user-images.githubusercontent.com/64020049/158184604-d984cd7d-08db-4898-b771-1be3b5440beb.png))
+
+
+# Dépendances techniques
+
+## Prérequis
+
+Mise en place d'un compte administrateur pour l'application et d'un onglet de gestion associé à ce compte. Création de la base de donnée relationnelle.
+
+## Utilisation de l'API
+
+[Liste des endpoints de l'API utilisés]
+
+## Librairies
+
+[Librairies nécessaires pour l'implémentation de la US]
+
+## Impact sur la DB
+
+Ecriture sur la base de données relationnelle, sur les tables des bières avec les prix, les degrés d'alcool, la description et la photo. La table des types de bières ne sera pas modifiée.
+
+# Découpage en tâches
+
+- Créer la database
+- Créer un compte utilisateur
+- Créer un formulaire d'envoi des nouvelles données vers la base de données
+
+
+Environ une demi journée
+
