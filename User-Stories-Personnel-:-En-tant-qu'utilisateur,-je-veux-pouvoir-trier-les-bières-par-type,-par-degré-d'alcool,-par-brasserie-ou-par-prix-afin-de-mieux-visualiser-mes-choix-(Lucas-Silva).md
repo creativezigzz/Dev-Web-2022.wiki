@@ -61,8 +61,8 @@ Mise en place d'un compte administrateur pour l'application et d'un onglet de ge
 
 * **PRIX** : GET https://laquinzaine/beers/?filter=0&order=ASC
 * **DEGRE** : GET https://laquinzaine/beers/?filter=1&order=ASC
-* **BRASSERIE** GET https://laquinzaine/beers/?filter=2&order=ASC
-* **TYPE** GET https://laquinzaine/bières/?filter=3&order=ASC
+* **BRASSERIE** GET https://laquinzaine/beers/?filter=2&name=id_brasserie&order=ASC
+* **TYPE** GET https://laquinzaine/bières/?filter=3&name=id_type&order=ASC
 
 ## Librairies
 
