@@ -16,22 +16,22 @@
 En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application
 
 En tant qu'administrateur je veux pouvoir gérer la carte : 
-* En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés 
-* En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
-* En tant qu'administrateur je souhaite pouvoir réafficher les bières sur la carte afin de remettre les bières qui ont été restockées
-* En tant qu'administrateur je souhaite pouvoir modifier le prix des bières sur la carte afin d'avoir une évolution du prix de vente en fonction du prix d'achat
+* 1 En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés 
+* 2 En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
+* 3 En tant qu'administrateur je souhaite pouvoir réafficher les bières sur la carte afin de remettre les bières qui ont été restockées
+* 4 En tant qu'administrateur je souhaite pouvoir modifier le prix des bières sur la carte afin d'avoir une évolution du prix de vente en fonction du prix d'achat
 
 En tant qu'administrateur je veux pouvoir gérer les journées de l'évènement : 
-* En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
-* En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
+* 5 En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
+* 6 En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
 
 En tant qu'administrateur je veux pouvoir voir les avis des clients sur les différentes bières : 
-* En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
-* En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
+* 7 En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
+* 8 En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
 
 En tant qu'administrateur je veux gérer les comptes clients : 
-* En tant qu'administrateur je souhaite voir les comptes clients qui ont été créés afin de savoir qui utilise l'application
-* En tant qu'administrateur je souhaite pouvoir supprimer les comptes clients afin d'enlever les comptes qui ne sont pas sérieux
+* 9 En tant qu'administrateur je souhaite voir les comptes clients qui ont été créés afin de savoir qui utilise l'application
+* 10 En tant qu'administrateur je souhaite pouvoir supprimer les comptes clients afin d'enlever les comptes qui ne sont pas sérieux
 ***
 
 ## Utilisateur connecté
