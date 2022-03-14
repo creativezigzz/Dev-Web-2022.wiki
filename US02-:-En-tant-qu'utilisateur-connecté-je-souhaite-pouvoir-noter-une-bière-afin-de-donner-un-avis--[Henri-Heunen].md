@@ -37,9 +37,9 @@ En étant connecté, cette fonctionnalité est disponible après avoir été sur
 Le champs des étoiles seras en dessous de la description de la bière et au-dessus du commentaire personnel de l'utilisateur.
 
 ## Maquettes
-
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
-
+Voici un exemple d'affichage d'une note non attribuée et d'une note attribué : 
+![Capture d’écran 2022-03-14 144430](https://user-images.githubusercontent.com/45571110/158184802-6c0a0dab-b0eb-412a-9d63-7e79cd749d10.png)
+(petite note : le (2/5) est purement informative, elle ne sera pas affiché dans l'application)
 # Dépendances techniques
 
 ## Prérequis
