@@ -4,9 +4,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
-
+Un utilisateur connecté sur l'application pourra appuyer sur une bière et aura la possibilité de laisser une note allant d'une échelle de 1 à 5 étoiles, la note de 1 étoile étant la plus basse et 5 la plus haute. Pour cela il devra, une fois sur la page descriptive de la bière, appuyer sur les étoiles et choisir le nombre d'étoile qu'il veut mettre. Tant qu'il n'aura pas attribuer de note la bière restera sans note. 
 # Critères d'acceptation
 
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
