@@ -43,7 +43,7 @@ Un onglet de connexion sera disponible en bas à droite de l'écran du smartphon
 
 ## Maquettes
 
-![image](https://user-images.githubusercontent.com/75579209/158079819-8012ef86-a6a9-4f69-be1c-c0c28f6bec86.png)
+![image](https://user-images.githubusercontent.com/75579209/158184635-07250139-20a2-4557-8220-36e38c006a92.png)
 
 
 # Dépendances techniques
