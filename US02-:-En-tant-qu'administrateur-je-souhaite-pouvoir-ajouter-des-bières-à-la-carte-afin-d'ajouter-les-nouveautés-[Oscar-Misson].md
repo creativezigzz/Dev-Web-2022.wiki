@@ -4,14 +4,14 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-Un administrateur connecté doit pouvoir avoir accès à la base de données pour ajouter des bières. Cela lui permet de rajouter les bières nouvelles de l'édition et d'être en autonomie pour cette partie de la gestion de la carte. Il doit pouvoir ajouter le nom de la bière, le type, le degré d'alcool, le prix ainsi qu'une petite description facultative sur la bière.
+Un administrateur connecté doit pouvoir avoir accès à la base de données pour ajouter des bières. Cela lui permet de rajouter les bières nouvelles de l'édition et d'être en autonomie pour cette partie de la gestion de la carte. Il doit pouvoir ajouter le nom de la bière, le type, le degré d'alcool, le prix, la brasserie ainsi qu'une petite description facultative sur la bière et une photo.
 Cet fonctionnalité est prioritaire afin de pouvoir dès le début montrer au client comment gérer son application et de pouvoir ajouter toutes les données nécessaires au fonctionnement de l'application.
 La mise en place va suivre directement après la création de la base de données.
 
 # Critères d'acceptation
 
 * Le client doit avoir accès à une page de l'application spécifique aux administrateurs pour ajouter les bières.
-* Le client doit pouvoir remplir un formulaire avec toutes les caractéristique de la nouvelle bière : le nom, le type, le degré d'alcool, le prix et une description de la bière.
+* Le client doit pouvoir remplir un formulaire avec toutes les caractéristique de la nouvelle bière : le nom, le type, le degré d'alcool, le prix, la brasserie et une description de la bière ainsi qu'une photo.
 * La bière doit apparaitre sur la carte après l'envoi du formulaire.
 
 ## Validations fonctionnelles spécifiques à la US
