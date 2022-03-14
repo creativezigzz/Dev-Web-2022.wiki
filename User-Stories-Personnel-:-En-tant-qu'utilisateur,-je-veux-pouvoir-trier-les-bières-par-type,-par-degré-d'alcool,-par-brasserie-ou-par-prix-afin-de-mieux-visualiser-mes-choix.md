@@ -9,6 +9,7 @@ Un utilisateur, connecté ou non, doit pouvoir à l'aide de 3 bouton situé au d
   * **Type** (IPA, Lager, Ambré, Blonde, ...)
   * **Degré** d'alcool présent dans la bière
   * **Brasserie** à laquelle la bière appartient.
+  * **Prix** de la bière
 
 Cela permettra de faciliter l'utilisateur dans son choix ou sa recherche de bière. Il lui sera plus aisé de découvrir également les différentes bières proposées par une même brasserie ou alors prendre une bière moins forte.
 
@@ -17,14 +18,17 @@ Cela permettra de faciliter l'utilisateur dans son choix ou sa recherche de biè
 * L'utilisateur doit pouvoir accéder aux différentes de tri directement depuis la page du menu des bières.
 * L'utilisateur doit pouvoir trier les bières de façon ascendante ou descendante.
 * L'utilisateur doit voir clairement quels filtres sont appliqués par le biais d'une mise en avant du filtre (texte en gras ou en couleur)
+* Les filtres doivent rester d'application même si l'utilisateur pré-filtre en recherchant le nom d'une bière
 
 
 ## Validations fonctionnelles spécifiques à la US
 
 * L'ordre de tri de base de se fait par le nom de la bière en ordre alphabétique
 * Si le filtre est différent alors dans le cas de : 
+  * Type : Trier sur le type des bières par ordre alphabétiques, puis par ordre alphabétique des bières
   * Degré : Trier les bières par degré et en deuxième clé l'ordre alphabétique.
   * Brasserie : Trier les bières par brasserie en ordre alphabétique du nom de la brasserie, ensuite sur le degré d'alcool et ensuite en ordre alphabétique
+  * Prix : Trier sur le prix des bières, puis sur l'ordre alphabétique du nom de la bière.
 
 
 ## Validations génériques
@@ -40,7 +44,7 @@ Cela permettra de faciliter l'utilisateur dans son choix ou sa recherche de biè
 # Apparence / Layout
 
 ## Emplacement
-Trois filtres textuels se trouveront au dessus de la carte des bières : **Nom**, **Degré**, **Brasserie**.
+Quatres filtres textuels se trouveront au dessus de la carte des bières juste en dessous de la barre de recherche : **Nom**, **Degré**, **Brasserie**.
 Les filtres doivent se trouver côte-a-côte et celui utiliser doit être mis en surbrillance (gras ou coloré)
 
 ## Maquettes
