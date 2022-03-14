@@ -25,9 +25,9 @@ Il ne faut pas omettre la gestion de package NPM, un outil permettant d'installe
 
 Express.js est un framework web rapide, sans opinion et minimaliste pour Node.js dans le but d'accélérer le développement des applications web.
 
-Avec Express.js, nous restons libre de choisir quelles fonctionnalités nous voulons ajouté grâce aux nombreux choix que nous fournit npm. Mais à cause de cela, l'incovénient est qu'il est donc très facile de partir un peu dans tous les sens et d'aboutir à une architecture difficile à maintenir. Il ne reste que la documentation trouvé sur Express est phénoménale et reste de ce fait très accessible par notre team de développeur en herbe.
+Avec Express.js, nous restons libre de choisir quelles fonctionnalités nous voulons ajouté grâce aux nombreux choix que nous fournit npm. Mais à cause de cela, l'inconvénient est qu'il est donc très facile de partir un peu dans tous les sens et d'aboutir à une architecture difficile à maintenir. Il ne reste que la documentation trouvé sur Express est phénoménale et reste de ce fait très accessible par notre team de développeur en herbe.
 
-Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant correspondre l'URL entrante avec une fonction serveur) et pour la gestion des requêtes et réponses HTTP. Via les requêtes de HTTP XML (ou XHR), des GET ou des POST depuis notre frontend nous pouvons nous connecté aux fonctions Express.js qui alimentent notre application. Ces fonctions vont à leur tour utilisé mongoose pour mettre à jour et accéder aux données de notre BDD MongoDB.
+Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant correspondre l'URL entrante avec une fonction serveur) et pour la gestion des requêtes et réponses HTTP. Via les requêtes de HTTP XML (ou XHR), des GET ou des POST depuis notre frontend nous pouvons nous connecté aux fonctions Express.js qui alimentent notre application.
 
  
 
