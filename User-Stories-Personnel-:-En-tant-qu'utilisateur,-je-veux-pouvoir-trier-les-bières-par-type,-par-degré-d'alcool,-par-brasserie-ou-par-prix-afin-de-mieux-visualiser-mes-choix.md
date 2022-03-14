@@ -49,7 +49,9 @@ Les filtres doivent se trouver côte-a-côte et celui utiliser doit être mis en
 
 ## Maquettes
 
-![image](![image](https://user-images.githubusercontent.com/64020049/158184604-d984cd7d-08db-4898-b771-1be3b5440beb.png))
+
+![quizaine-perso](https://user-images.githubusercontent.com/64020049/158186025-48572ca3-67db-4845-ae28-2024f66a8d62.png)
+![quizaine-perso2](https://user-images.githubusercontent.com/64020049/158186051-7beaa108-c8da-4afd-b0d8-9eb01aa79438.png)
 
 
 # Dépendances techniques
