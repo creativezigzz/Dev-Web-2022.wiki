@@ -39,7 +39,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-Un onglet de connexion sera disponible en bas à droite de l'écran du smartphone pour accéder aux différents modes d'administration de l'application ainsi que le profil d'un client quand on est en mode utilisateur connecté.
+En haut à gauche de l'écran, il y aura un onglet menu. Une fois que ce bouton à été cliqué, le menu sera affiché en liste : carte, journées, profil, admin et déconnexion. En cliquant sur la partie admin on arrive sur la page avec : ajout bière, retirer bière et modifier bière. En cliquant sur ajouter bière, on arrive sur le formulaire d'ajout de bière qui se compose de 7 champs différents : nom, degré, type, prix, brasserie, description et photo. Suivi d'un bouton ajouter pour ajouter la bière à la base de données.
 
 ## Maquettes
 
