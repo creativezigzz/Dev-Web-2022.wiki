@@ -4,40 +4,35 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-Un utilisateur connecté sur l'application pourra appuyer sur une bière et aura la possibilité de laisser une note allant d'une échelle de 1 à 5 étoiles, la note de 1 étoile étant la plus basse et 5 la plus haute. Pour cela il devra, une fois sur la page descriptive de la bière, appuyer sur les étoiles et choisir le nombre d'étoile qu'il veut mettre. Tant qu'il n'aura pas attribuer de note la bière restera sans note. 
+Un utilisateur connecté sur l'application aura la possibilité de laisser une note allant d'une échelle de 1 à 5 étoiles à une bière, la note de 1 étoile étant la plus basse et 5 la plus haute. Pour cela il devra, une fois sur la page descriptive de la bière, appuyer sur les étoiles en dessous de la description de la bière et choisir le nombre d'étoile qu'il veut mettre. Tant qu'il n'aura pas attribuer de note, la bière restera sans note. 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* L'utilisateur doit pouvoir avoir accès à la page de description d'une bière.
+* L'utilisateur doit pouvoir remplir un formulaire avec le nombre d'étoiles qu'il veut indiquer
+* La note doit rester sur la bière après qu'elle ai été attribué.
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+* La possibilité de laisser une note doit être possible uniquement à utilisateur connecté.
+* Création d'un champ de 5 étoiles sélectionnable.
+* Lorsque une note a été attribuée, la couleur et le nombres d'étoiles change en fonction de la note. 
+* Lorsque une note a été attribuée elle se retrouve dans la base de données au bon emplacement. 
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
-
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 100 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
-
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+En étant connecté, cette fonctionnalité est disponible après avoir été sur la carte des bières et ouvert le descriptif d'une bière.
+Le champs des étoiles seras en dessous de la description de la bière et au-dessus du commentaire personnel de l'utilisateur.
 
 ## Maquettes
 
@@ -47,7 +42,10 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Mise en place d'un compte utilisateur pour l'application.
+* Création de la base de donnée relationnelle.
+* Mise en place de la carte des bières.
+* Mise en place d'une page de description des bières.
 
 ## Utilisation de l'API
 
@@ -59,13 +57,12 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Ecriture et lecture de la base de données sur les tables.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
-
-+ Estimation du temps de réalisation
+- Ajout dans la base de données des tables nécessaires : 30min
+- Ajout sur l'application d'un formulaire d'un champ de 5 étoiles à l'endroit adéquat lorsqu'un utilisateur est connecté : 45min
+- Lier les données du formulaire à la base de données : 30 min
+- Modification du nombres et de la couleur des étoiles en fonction de la note donnée : 1h 
 
