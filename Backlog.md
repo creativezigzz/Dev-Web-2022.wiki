@@ -9,7 +9,7 @@
 # User Stories
 
 
- En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
+[US01](https://github.com/creativezigzz/Dev-Web-2022/wiki/US01-:-En-tant-qu'administrateur-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-compte-administrateur-afin-de-g%C3%A9rer-les-informations-sur-l'%C3%A9v%C3%A8nement-et-l'application) En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
 
 En tant qu'administrateur je veux pouvoir gérer la carte : 
 *  En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
