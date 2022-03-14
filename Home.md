@@ -35,7 +35,8 @@ Le projet étant une application mobile, nous n'avons pas de site web.
 
 # Organisation du groupe
 
-Nous faisons une réunion en présentielle tous les jeudis pendant deux heures . Le reste est réparti durant la semaine pour une mise en commun, le dimanche soir. Nous avons également une réunion coaching chaque semaine lors duquel nous faisons un bilan de notre avancée à notre coach Mr.Rambout.
+Nous faisons une réunion en présentielle tous les jeudis pendant deux heures. Le reste est réparti durant la semaine pour une mise en commun, le dimanche soir. Nous avons également une réunion coaching chaque semaine lors duquel nous faisons un bilan de notre avancée à notre coach Mr.Rambout.
+En plus de tout cela, nous nous appelons faisons fréquemment des réunions en distancielle ( pas forcément le groupe complet) pour régler des détails ou travailler à plusieurs en simultanée.
 
 # Outils utilisés
 
