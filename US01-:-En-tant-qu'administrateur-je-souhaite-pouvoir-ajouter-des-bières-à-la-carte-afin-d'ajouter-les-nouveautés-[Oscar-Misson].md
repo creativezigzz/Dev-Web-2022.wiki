@@ -61,13 +61,14 @@ Mise en place d'un compte administrateur pour l'application et d'un onglet de ge
 
 ## Impact sur la DB
 
-Ecriture sur la base de données relationnelle, sur les tables 
+Ecriture sur la base de données relationnelle, sur les tables des bières avec les prix, les degrés d'alcool, la description et la photo. La table des types de bières ne sera pas modifiée.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Créer la database
+- Créer un compte administrateur
+- Créer un formulaire d'envoi des nouvelles données vers la base de données
 
-+ Estimation du temps de réalisation
+
+Environ une demi journée
 
