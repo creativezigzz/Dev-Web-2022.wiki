@@ -25,9 +25,9 @@ Cela permettra de faciliter l'utilisateur dans son choix ou sa recherche de biè
 
 * L'ordre de tri de base de se fait par le nom de la bière en ordre alphabétique
 * Si le filtre est différent alors dans le cas de : 
-  * Type : Trier sur le type des bières par ordre alphabétiques, puis par ordre alphabétique des bières
+  * Type : Menu déroulant on sélectionne le type que l'on veut afficher: Trier le type des bières par ordre alphabétiques, puis trier les bières affichées par ordre alphabétique.
   * Degré : Trier les bières par degré et en deuxième clé l'ordre alphabétique.
-  * Brasserie : Trier les bières par brasserie en ordre alphabétique du nom de la brasserie, ensuite sur le degré d'alcool et ensuite en ordre alphabétique
+  * Brasserie : Menu déroulant on sélectionne la brasserie que l'on veut : Trier les brasseries en ordre alphabétique , ensuite les bières affichées sont triées sur le degré d'alcool et ensuite en ordre alphabétique
   * Prix : Trier sur le prix des bières, puis sur l'ordre alphabétique du nom de la bière.
 
 
@@ -49,10 +49,7 @@ Les filtres doivent se trouver côte-a-côte et celui utiliser doit être mis en
 
 ## Maquettes
 
-
-![quizaine-perso](https://user-images.githubusercontent.com/64020049/158186025-48572ca3-67db-4845-ae28-2024f66a8d62.png)
 ![quizaine-perso2](https://user-images.githubusercontent.com/64020049/158186051-7beaa108-c8da-4afd-b0d8-9eb01aa79438.png)
-
 
 # Dépendances techniques
 
@@ -62,7 +59,10 @@ Mise en place d'un compte administrateur pour l'application et d'un onglet de ge
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* **PRIX** : GET https://laquinzaine/beers/?filter=0&order=ASC
+* **DEGRE** : GET https://laquinzaine/beers/?filter=1&order=ASC
+* **BRASSERIE** GET https://laquinzaine/beers/?filter=2&order=ASC
+* **TYPE** GET https://laquinzaine/bières/?filter=3&order=ASC
 
 ## Librairies
 
