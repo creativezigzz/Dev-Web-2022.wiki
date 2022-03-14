@@ -36,7 +36,9 @@ L'administrateur de l'application doit pouvoir se connecter avec un compte spéc
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Un onglet de connexion sera disponible en bas à droite de l'écran du smartphone pour se connecter, après avoir cliqué sur ce bouton, l'administrateur sera redirigé vers la page de connexion.
+
+La page est un formulaire à deux champs : un string pour le nom et un password pour le mot de passe. En dessous se trouvera un bouton pour se connecter.
 
 ## Maquettes
 
