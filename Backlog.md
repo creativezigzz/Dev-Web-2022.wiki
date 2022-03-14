@@ -26,8 +26,8 @@ En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzai
 * En tant qu’utilisateur je souhaite trier par ordre croissant ou descendant afin de faciliter la recherche.
 
 En tant qu'administrateur je veux pouvoir gérer les journées de l'évènement : 
-* 6 En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
-* 7 En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
+ * 6 En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
+ * 7 En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
 
 * En tant qu'utilisateur je souhaite voir les différents événement prévus afin de pouvoir y participer.
 
