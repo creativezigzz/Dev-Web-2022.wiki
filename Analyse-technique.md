@@ -6,17 +6,31 @@
 
 # Backend
 
-**[Technologie choisie]**
+**Node.js**, **Express**, **MySQL**
 
 1. Justification du choix 
+### Node.js
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+A la base Ryan Dahl, le créateur de Node.js, visait à créer des sites web fonctionnant en temps réel avec une capacité de push, un peu comme Gmail. Une grande particularité de Node.js est de donné aux développeurs un outil pour travailler dans environnement d' I/O non bloquants et piloté par les événements.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+Grâce à cela, Node.js nous permets d'obtenir des applications Web avec des connexions **bidirectionnelles** en temps réel, càd où **le client** ET **le serveur** peuvent initier la communication chacun de leur côté. Ce qui permet aux deux d'échanger de données librement contrairement au paradigme typique Web, où c'est le client qui initie toujours la communication.
+
+Node.js étant **asynchrone**, est donc particulièrement efficace dans des applications rapides et évolutives, car il est capable de gérer un grand nombre de connexion simultanées avec un  débit élevé. Ce qui convient bien avec notre projet d'application Web, les Invisibles. 
+
+En effet, vu que la publication d'articles sera **en temps réel**, il est intéressant pour l'auteur comme l'utilisateur de voir un nouvel article **automatiquement** s'afficher dans l'onglet à la une. Il est également utile de permettre aux utilisateurs de **commenter, débattre** dans la section commentaire sans qu'il faille recharger la page à chaque fois. Et ne pas oublier les sondages qui peuvent varier en temps réel.
+
+Il ne faut pas omettre la gestion de package NPM, un outil permettant d'installer de nombreux modules, accessible au grand public et permettant d'intégrer facilement des fonctionnalités à notre application.
+
+### Express.js
+
+Express.js est un framework web rapide, sans opinion et minimaliste pour Node.js dans le but d'accélérer le développement des applications web.
+
+Avec Express.js, nous restons libre de choisir quelles fonctionnalités nous voulons ajouté grâce aux nombreux choix que nous fournit npm. Mais à cause de cela, l'incovénient est qu'il est donc très facile de partir un peu dans tous les sens et d'aboutir à une architecture difficile à maintenir. Il ne reste que la documentation trouvé sur Express est phénoménale et reste de ce fait très accessible par notre team de développeur en herbe.
+
+Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant correspondre l'URL entrante avec une fonction serveur) et pour la gestion des requêtes et réponses HTTP. Via les requêtes de HTTP XML (ou XHR), des GET ou des POST depuis notre frontend nous pouvons nous connecté aux fonctions Express.js qui alimentent notre application. Ces fonctions vont à leur tour utilisé mongoose pour mettre à jour et accéder aux données de notre BDD MongoDB.
+
+ 
+
 
 2. Organisation du code
 
