@@ -15,9 +15,9 @@ A la base Ryan Dahl, le créateur de Node.js, visait à créer des sites web fon
 
 Grâce à cela, Node.js nous permets d'obtenir des applications Web avec des connexions **bidirectionnelles** en temps réel, càd où **le client** ET **le serveur** peuvent initier la communication chacun de leur côté. Ce qui permet aux deux d'échanger de données librement contrairement au paradigme typique Web, où c'est le client qui initie toujours la communication.
 
-Node.js étant **asynchrone**, est donc particulièrement efficace dans des applications rapides et évolutives, car il est capable de gérer un grand nombre de connexion simultanées avec un  débit élevé. Ce qui convient bien avec notre projet d'application Web, les Invisibles. 
+Node.js étant **asynchrone**, est donc particulièrement efficace dans des applications rapides et évolutives, car il est capable de gérer un grand nombre de connexion simultanées avec un  débit élevé. Ce qui convient bien avec notre projet d'application mobile pour la quinzaine de la bière.
 
-En effet, vu que la publication d'articles sera **en temps réel**, il est intéressant pour l'auteur comme l'utilisateur de voir un nouvel article **automatiquement** s'afficher dans l'onglet à la une. Il est également utile de permettre aux utilisateurs de **commenter, débattre** dans la section commentaire sans qu'il faille recharger la page à chaque fois. Et ne pas oublier les sondages qui peuvent varier en temps réel.
+En effet, vu que la mise à jour de la carte sera **en temps réel**, il est intéressant pour l'auteur comme l'utilisateur de voir une nouvelle bière **automatiquement** s'afficher dans la carte. Il est également utile de permettre aux utilisateurs de **noter** la bière sans qu'il faille recharger la page à chaque fois.
 
 Il ne faut pas omettre la gestion de package NPM, un outil permettant d'installer de nombreux modules, accessible au grand public et permettant d'intégrer facilement des fonctionnalités à notre application.
 
