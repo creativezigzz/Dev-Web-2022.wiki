@@ -45,9 +45,6 @@ En tant qu'utilisateur connecté je veux pouvoir accéder à des services :
 * En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note
 * En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis. [HENRI]
 
-En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. 
-
-
 En tant qu'administrateur je veux pouvoir voir les avis des clients sur les différentes bières : 
 * En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
 * En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
