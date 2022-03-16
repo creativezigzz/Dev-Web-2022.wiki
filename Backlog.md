@@ -42,8 +42,9 @@ En tant qu'utilisateur je veux pouvoir accéder à un compte utilisateur personn
 
 En tant qu'utilisateur connecté je veux pouvoir accéder à des services : 
 * En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après 
-* En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note
+* En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note.
 * En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis. [HENRI]
+* En tant qu'utilisateur connecté je veux pouvoir avoir un moyen de récupérer mon mot de passe au cas où je l'aurais oublié. 
 
 En tant qu'administrateur je veux pouvoir voir les avis des clients sur les différentes bières : 
 * En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
