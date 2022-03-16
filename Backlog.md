@@ -13,7 +13,7 @@
 
 En tant qu'administrateur je veux pouvoir gérer la carte : 
 * [US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US02-:-En-tant-qu'administrateur-je-souhaite-pouvoir-ajouter-des-bi%C3%A8res-%C3%A0-la-carte-afin-d'ajouter-les-nouveaut%C3%A9s-%5BOscar-Misson%5D)  En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
-* [https://github.com/creativezigzz/Dev-Web-2022/wiki/US03-:-En-tant-qu'administrateur-je-souhaite-pouvoir-retirer-des-bi%C3%A8res-de-la-carte-afin-d'enlever-du-menu-les-bi%C3%A8res-qui-ne-sont-plus-en-stock](US03) En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
+* [US03](https://github.com/creativezigzz/Dev-Web-2022/wiki/US03-:-En-tant-qu'administrateur-je-souhaite-pouvoir-retirer-des-bi%C3%A8res-de-la-carte-afin-d'enlever-du-menu-les-bi%C3%A8res-qui-ne-sont-plus-en-stock) En tant qu'administrateur je souhaite pouvoir retirer des bières de la carte afin d'enlever du menu les bières qui ne sont plus en stock
 *  En tant qu'administrateur je souhaite pouvoir réafficher les bières sur la carte afin de remettre les bières qui ont été restockées
 *  En tant qu'administrateur je souhaite pouvoir modifier le prix des bières sur la carte afin d'avoir une évolution du prix de vente en fonction du prix d'achat
 
