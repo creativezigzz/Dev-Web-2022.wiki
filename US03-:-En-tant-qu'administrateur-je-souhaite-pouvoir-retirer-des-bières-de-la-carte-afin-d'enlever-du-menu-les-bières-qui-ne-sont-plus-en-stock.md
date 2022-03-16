@@ -48,9 +48,9 @@ Disponible uniquement en compte administrateur
 # Dépendances techniques
 
 ## Prérequis
-
--Le service des admins
--La base de donnée
+* Création d'un compte d'administrateur
+* Le service des admins
+* La base de donnée
 
 ## Utilisation de l'API
 
