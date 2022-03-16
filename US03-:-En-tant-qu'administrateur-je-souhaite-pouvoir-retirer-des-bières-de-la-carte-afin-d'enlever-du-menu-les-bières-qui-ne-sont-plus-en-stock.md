@@ -68,5 +68,5 @@ Disponible uniquement en compte administrateur
 
 
 + Estimation du temps de réalisation
-1h
+2h
 
