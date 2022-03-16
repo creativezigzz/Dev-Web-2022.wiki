@@ -1,42 +1,46 @@
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+En tant qu'administrateur, une fois connecté d'aller au menu puis au service administrateur et d'appuyer sur un bouton retirer bière. Ceci affichera un onglet permettant de retirer une bière de la liste des cartes. C'est à dire de ne plus l'afficher lorsqu'on ouvrira la carte des bières pour cause de manque de stock. L'intérêt de cette manœuvre est que l'utilisateur de l'application ne puisse pas voir les bières qui ne sont plus en stock dans l'établissement. 
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* L'administrateur ait accès quelque part à l'interface pour retirer les bières, devrait idéalement se trouver dans l'espace réservé aux admins.
+* Une interface est proposé pour retirer une bière.
+* Message de validation après avoir retiré une bière
+* Message d'erreur si la bière a déjà été retirée ou si la bière n'existe pas dans la base de donnée.
+
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsque l'administrateur clique sur le bouton retirer bière sur la page des services d'administrateur, il est redirigé vers un formulaire de suppression de bière.  
+
+* Lorsque l'administrateur encode le nom de la bière a retirer et soumet le formulaire : 
+    - Si le nom de la bière est dans la base de donnée : La valeur : En stock, de la bière est modifié en FALSE.
+    - Si le nom de la bière n'est pas dans la base de donnée : affiche un message d'erreur adéquat.
+    - Si le nom de la bière est dans la base de donnée et que sa valeur : En stock, est déjà sur FALSE : affiche un message d'erreur adéquat.
+
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 100 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
+* ... 
 
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
-
+Disponible uniquement en compte administrateur
+1)Menu
+2)Service Admin
+3)Retirer bière
 ## Maquettes
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
@@ -45,7 +49,8 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+-Le service des admins
+-La base de donnée
 
 ## Utilisation de l'API
 
@@ -61,9 +66,7 @@ Par ex :
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
 
 + Estimation du temps de réalisation
+1h
 
