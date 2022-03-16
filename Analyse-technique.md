@@ -55,6 +55,11 @@ Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant 
 
 1. Justification du choix 
 
+MySQL : 
+
+MySql est une base de données relationnelle, ce qui permet de lier les différentes tables contenues dans la base entre elles avec des clés externes, ce qui assure l'atomicité.
+Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il est pratique à utiliser pour des queries complexes. 
+
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
