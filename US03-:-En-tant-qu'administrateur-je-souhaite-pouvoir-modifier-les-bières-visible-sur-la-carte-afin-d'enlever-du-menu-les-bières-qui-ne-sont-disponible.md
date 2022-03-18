@@ -6,7 +6,7 @@ Afin de faciliter la réinsertion des bières indisponibles sur la carte, l'admi
 
 # Critères d'acceptation
 
-* Les bières actuellement indisponibles sont grisés.
+* Les bières actuellement indisponibles sont grisées.
 * Les bières disponible sont plus claires que les indisponibles.
 * Après qu'une bière aie été retiré elle ne doit plus être affichée sur la carte.¨
 * Après qu'une bière indisponible aie été rajouté elle doit être affichée sur la carte.¨
@@ -53,8 +53,8 @@ Disponible uniquement en compte administrateur
 # Dépendances techniques
 
 ## Prérequis
-* Création d'un compte d'administrateur
-* Le service des admins
+* Être connecté en tant qu'administrateur
+* Le service admin
 * La base de donnée
 
 ## Utilisation de l'API
