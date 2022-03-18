@@ -1,11 +1,11 @@
 # Description, intérêt et objectif
 
-En tant qu'administrateur un menu spécial pour les admins seras disponible, il sera disponible dans le menu normal mais seulement visible par l'administrateur. Ce menu spécial admin se nommera service admin, et il y aura plusieurs services disponibles qui seront implémentés.
+En tant qu'administrateur un menu spécial pour administrateur sera disponible. Ce menu est visible seulement par l'administrateur, et se trouvera dans le menu principal de l'application. Ce menu spécial admin se nommera "service admin", et il y aura plusieurs services disponibles qui y seront implémentés.
 
 
 # Critères d'acceptation
 
-* Dans le menu un bouton service admin est crée permettant d'ouvrir un sous-menu avec différents services proposés.
+* Dans le menu principal un bouton "service admin" est crée permettant d'ouvrir un sous-menu avec différents services proposés.
 * Seul l'administrateur peut voir et avoir accès au service admin.
 
 ## Validations fonctionnelles spécifiques à la US
@@ -31,7 +31,10 @@ En tant qu'administrateur un menu spécial pour les admins seras disponible, il 
 2) Service admin 
 
 ## Maquettes
+![275101445_723117079055258_5988748829425853030_n](https://user-images.githubusercontent.com/45571110/159038245-1f4817b6-d583-4655-8601-647918103e1b.jpg)
 
+Sur la maquette gauche nous pouvons apercevoir le menu complet (le ect... étant des services pas encore implémentés)
+Sur la maquette de droite nous pouvoir apercevoir le menu complet lorsque l'administrateur appui sur le service admin.
 
 # Dépendances techniques
 
@@ -53,9 +56,8 @@ aucun
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+1) Créer dans le menu complet le service admin
+2) Créer un menu défilant lorsqu'on appuie sur le service admin
 
 * Estimation du temps de réalisation : 1h
 
