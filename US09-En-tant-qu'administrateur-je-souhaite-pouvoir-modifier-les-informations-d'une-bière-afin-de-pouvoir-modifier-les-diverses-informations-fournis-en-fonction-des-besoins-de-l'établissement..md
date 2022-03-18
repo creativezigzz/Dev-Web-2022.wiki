@@ -48,7 +48,10 @@ Disponible uniquement en compte administrateur
 4) bouton modifier
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![275774466_2039883312851053_3794881968038516712_n](https://user-images.githubusercontent.com/45571110/159049644-093a094f-d184-4235-b5fa-2eb55f18660a.jpg)
+
+A gauche : Le menu principal et le "service admin" développé.
+A droite : On peut maintenant apercevoir un bouton à chaque ligne qui permet de modifier la bière.
 
 # Dépendances techniques
 
