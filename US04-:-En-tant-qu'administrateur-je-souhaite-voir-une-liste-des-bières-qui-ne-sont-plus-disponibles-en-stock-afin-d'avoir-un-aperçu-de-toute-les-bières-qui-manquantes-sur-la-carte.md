@@ -1,25 +1,16 @@
 # Description, intérêt et objectif
 
-En tant qu'administrateur, une fois connecté d'aller au menu puis au service administrateur et d'appuyer sur un bouton retirer bière. Ceci affichera un onglet permettant de retirer une bière de la liste des cartes. C'est à dire de ne plus l'afficher lorsqu'on ouvrira la carte des bières pour cause de manque de stock. L'intérêt de cette manœuvre est que l'utilisateur de l'application ne puisse pas voir les bières qui ne sont plus en stock dans l'établissement. 
-
+Un administrateur (connecté) doit pouvoir voir la liste complète des bières qui ne sont plus disponible. Afin de pouvoir vérifier l'exactitude de la liste et avoir une vue d'ensemble de toutes les bières indisponibles. 
 
 # Critères d'acceptation
 
-* L'administrateur ait accès quelque part à l'interface pour retirer les bières, devrait idéalement se trouver dans l'espace réservé aux admins.
-* Une interface est proposé pour retirer une bière.
-* Message de validation après avoir retiré une bière
-* Message d'erreur si la bière a déjà été retirée ou si la bière n'existe pas dans la base de donnée.
+* L'administrateur a accès à la liste des bières retiré.
 
 
 ## Validations fonctionnelles spécifiques à la US
 
 
-* Lorsque l'administrateur clique sur le bouton retirer bière sur la page des services d'administrateur, il est redirigé vers un formulaire de suppression de bière.  
-
-* Lorsque l'administrateur encode le nom de la bière a retirer et soumet le formulaire : 
-    - Si le nom de la bière est dans la base de donnée : La valeur : En stock, de la bière est modifié en FALSE.
-    - Si le nom de la bière n'est pas dans la base de donnée : affiche un message d'erreur adéquat.
-    - Si le nom de la bière est dans la base de donnée et que sa valeur : En stock, est déjà sur FALSE : affiche un message d'erreur adéquat.
+* Affiche sous forme de liste avec les informations des bières les bières non disponibles
 
 
 ## Validations génériques
@@ -40,7 +31,7 @@ En tant qu'administrateur, une fois connecté d'aller au menu puis au service ad
 Disponible uniquement en compte administrateur
 1)Menu
 2)Service Admin
-3)Retirer bière
+3)liste des bières indisponibles
 ## Maquettes
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
@@ -68,5 +59,5 @@ Disponible uniquement en compte administrateur
 
 
 + Estimation du temps de réalisation
-2h
+1h30
 
