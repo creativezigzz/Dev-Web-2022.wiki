@@ -57,5 +57,5 @@ Lecture de la table des brasseries
 - Tâche 2
 ... 
 
-2h30
+* Estimation du temps de réalisation : 2h
 
