@@ -5,6 +5,7 @@ L'administrateur a accès via le menu, a une liste complète de toutes les bièr
 
 # Critères d'acceptation
 
+* Création d'un bouton : "Les bières" dans le service admin qui redirige vers la liste des brasseries.
 * La liste complète des bières est affichée.
 
 ## Validations fonctionnelles spécifiques à la US
@@ -47,8 +48,10 @@ La base de donnée a été crée est quelques données sont déjà présentes
 
 
 ## Impact sur la DB
+* Être connecté en tant qu'administrateur
+* Lecture de la table des bières, des types de bières et des brasseries.
+* Service admin
 
-Lecture de la table des bières, des types de bières et des brasseries.
 
 # Découpage en tâches
 
