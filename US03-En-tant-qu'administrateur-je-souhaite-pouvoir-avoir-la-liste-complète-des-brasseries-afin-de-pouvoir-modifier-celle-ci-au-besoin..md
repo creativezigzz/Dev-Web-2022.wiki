@@ -6,7 +6,7 @@ L'administrateur a accès via le menu, à une liste complète de toutes les bras
 # Critères d'acceptation
 
 * Création d'un bouton : "Les brasseries" dans le service admin qui redirige vers une liste des brasseries.
-* Une liste complète des brasseries est affichée.
+* Une liste complète des brasseries avec leur nom et description (ou lien vers la description) est affichée.
 
 ## Validations fonctionnelles spécifiques à la US
 
