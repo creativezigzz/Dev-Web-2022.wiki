@@ -39,6 +39,9 @@ L'administrateur peut dans l'onglet "les brasseries" à l'aide d'un bouton rajou
 4) bouton + 
 
 ## Maquettes
+![biere](https://user-images.githubusercontent.com/45571110/159047746-138c6f48-702c-4bff-a99b-5ad37f17f2fb.jpg)
+A gauche : Le menu principal et le "service admin" développé.
+A droite : On peut apercevoir en haut à gauche le petit plus qui permet de rajouter des brasseries à la liste des brasseries.
 
 
 # Dépendances techniques
@@ -47,7 +50,7 @@ L'administrateur peut dans l'onglet "les brasseries" à l'aide d'un bouton rajou
 
 * Être connecté en tant qu'administrateur
 * la base de données
-* les brasseries
+* "les brasseries"
 ## Utilisation de l'API
 
 
