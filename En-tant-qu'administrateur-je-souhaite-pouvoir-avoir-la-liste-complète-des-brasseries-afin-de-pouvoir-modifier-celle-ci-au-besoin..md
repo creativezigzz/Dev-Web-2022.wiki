@@ -5,6 +5,7 @@ L'administrateur a accès via le menu, a une liste complète de toutes les brass
 
 # Critères d'acceptation
 
+* Création d'un bouton : "Les brasseries" dans le services admins qui redirige vers la liste des brasseries.
 * La liste complète des brasseries est affichée.
 
 ## Validations fonctionnelles spécifiques à la US
@@ -39,7 +40,9 @@ L'administrateur a accès via le menu, a une liste complète de toutes les brass
 
 ## Prérequis
 
-La base de donnée a été crée est quelques données sont déjà présentes
+* Être connecté en tant qu'administrateur
+* La base de donnée a été crée.
+* Le service des admins.
 
 ## Utilisation de l'API
 
@@ -49,7 +52,7 @@ La base de donnée a été crée est quelques données sont déjà présentes
 
 ## Impact sur la DB
 
-Lecture de la table des brasseries
+Lecture de la table des brasseries.
 
 # Découpage en tâches
 
