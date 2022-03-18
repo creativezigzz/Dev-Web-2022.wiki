@@ -12,7 +12,7 @@
 [US01](https://github.com/creativezigzz/Dev-Web-2022/wiki/US01-:-En-tant-qu'administrateur-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-compte-administrateur-afin-de-g%C3%A9rer-les-informations-sur-l'%C3%A9v%C3%A8nement-et-l'application) En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
 
 En tant qu'administrateur je veux pouvoir gérer la carte : 
-* En tant qu'administrateur je souhaite avoir accès a un menu spécifique des administrateurs afin de pouvoir avoir une interface pour gérer l'application.
+* [US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/BUS02-DEn-tant-qu'administrateur-je-souhaite-avoir-acc%C3%A8s-a-un-menu-sp%C3%A9cifique-des-administrateurs-afin-de-pouvoir-avoir-une-interface-pour-g%C3%A9rer-l'application.) En tant qu'administrateur je souhaite avoir accès a un menu spécifique des administrateurs afin de pouvoir avoir une interface pour gérer l'application.
 * En tant qu'administrateur je souhaite pouvoir avoir la liste complète des brasseries afin de pouvoir modifier celle ci au besoin.
 * En tant qu'administrateur je souhaite pouvoir avoir la liste complète des bières afin de pouvoir modifier celle ci au besoin.
 * En tant qu'administrateur je souhaite pouvoir ajouter une brasserie dans la liste des brasseries afin de pouvoir rajouter les nouvelles brasseries.
