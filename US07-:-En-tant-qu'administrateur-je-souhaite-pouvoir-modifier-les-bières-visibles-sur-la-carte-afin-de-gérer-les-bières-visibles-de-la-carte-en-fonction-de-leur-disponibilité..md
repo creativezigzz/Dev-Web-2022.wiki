@@ -1,6 +1,6 @@
 # Description, intérêt et objectif
 
-En tant qu'administrateur lorsque il sera sur la liste des bières dans le service des admins il aura accès a un bouton rendre cette bière indisponible. C'est à dire de ne plus l'afficher lorsqu'on ouvrira la carte des bières pour cause d'indisponibilité. L'intérêt de cette manœuvre est que l'utilisateur de l'application ne puisse pas voir les bières qui ne sont plus disponible dans l'établissement. Une bière indisponible restera visible dans la liste des bières du service admins mais au lieu d'avoir un bouton pour retirer cette bière aura un bouton pour la rendre disponible à nouveau.
+En tant qu'administrateur lorsque il sera sur la liste des bières dans le service des admins il aura accès a un bouton rendre cette bière indisponible. C'est-à-dire de ne plus l'afficher lorsqu'on ouvrira la carte des bières pour cause d'indisponibilité. L'intérêt de cette manœuvre est que l'utilisateur de l'application ne puisse pas voir les bières qui ne sont plus disponible dans l'établissement. Une bière indisponible restera visible dans la liste des bières du service admins mais au lieu d'avoir un bouton pour retirer cette bière aura un bouton pour la rendre disponible à nouveau.
 Afin de faciliter la réinsertion des bières indisponibles sur la carte, l'administrateur aura accès un filtre pour afficher seulement les bières indisponible. Et dans la liste des bières complètes les bières indisponibles seront grisés par rapport à celles disponibles.
 
 
