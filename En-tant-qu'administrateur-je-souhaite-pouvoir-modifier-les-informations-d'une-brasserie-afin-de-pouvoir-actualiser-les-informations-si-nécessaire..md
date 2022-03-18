@@ -15,7 +15,7 @@ En tant qu'administrateur en allant dans l'onglet "les brasseries" il y aura un 
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Un bouton est créé en fin de ligne/brasserie pour permettre de modifier la brasserie : 
+* Un bouton est créé en fin de chaque ligne/brasserie pour permettre de modifier la brasserie : 
     - Ce bouton génèrera un formulaire prérempli avec les informations actuelles de la brasserie avec comme champs : nom, description. 
 * Lorsque l'administrateur rempli le formulaire et l'envoie, modifie la base de donnée avec les nouvelles informations fournies sauf :
     - Si le nom de la brasserie a été modifié et se retrouve déjà dans la base de donnée affiche un message d'erreur (doublons détecté)
