@@ -1,13 +1,13 @@
 # Description, intérêt et objectif
 
-En tant qu'administrateur (connecté) il aura accès dans le menu admin à la liste complètes des bières et pourra avec un bouton modifier bière les modifier. En appuyant sur ce bouton, cela ouvrira un onglet où il pourra modifier toutes les information d'une bière. L'interface sera composé d'un formulaire avec des champs prérempli en fonction des informations actuelles de la bière et l'administrateur pourra modifier un ou plusieurs champs du formulaire avant de valider le formulaire et remplacer les anciennes données par les nouvelles.  
+En tant qu'administrateur en allant dans l'onglet "les bières" il y aura un bouton "modifier" sur chaque ligne/bière. En appuyant sur ce bouton, cela ouvrira un onglet où il pourra modifier toutes les information d'une bière. L'interface sera composé d'un formulaire avec des champs prérempli en fonction des informations actuelles de la bière et l'administrateur pourra modifier un ou plusieurs champs du formulaire avant de valider le formulaire et remplacer les anciennes données par les nouvelles.  
 
 
 # Critères d'acceptation
 
 * L'administrateur a accès a la liste complète des bières et peut toutes les modifier en appuyant sur le bouton correspondant.
 * Le formulaire de modification des informations de bières et en premier lieu auto-complété avec les données actuelles de la bière.
-* Après validation du formulaire les données modifié sont visible partout ailleurs dans l'application.
+* Après validation du formulaire les données modifiées sont visible partout ailleurs dans l'application.
 * Un menu défilant est proposé pour le nom de la brasserie et une possibilité d'écrire le nom de la brasserie.
 * Un menu défilant est proposé pour le type de la bière et une possibilité le type de la bière.
 * Un message d'erreur est affiché si un des champs est vide.
@@ -17,7 +17,7 @@ En tant qu'administrateur (connecté) il aura accès dans le menu admin à la li
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Un bouton est crée pour chaque bière de la liste des bières.
+* Un bouton est créé en fin de chaque ligne/bière pour permettre de modifier la bière.
 * Lorsque l'administrateur rempli le formulaire et l'envoie :
     - Si le nom de la brasserie et le type de la bière est déjà dans la base de donnée, modifie la ligne correspondante dans la table des bières avec les informations encodées.
     - Si le type de bière n'est pas dans la base de donnée, crée un nouveau type de bière dans la base de donnée.
@@ -44,7 +44,8 @@ En tant qu'administrateur (connecté) il aura accès dans le menu admin à la li
 Disponible uniquement en compte administrateur
 1)Menu
 2)Service Admin
-3)Modifier la liste des bières
+3)Les bières
+4) bouton modifier
 ## Maquettes
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
@@ -53,9 +54,9 @@ Disponible uniquement en compte administrateur
 
 ## Prérequis
 * Création d'un compte d'administrateur
-* Le service des admins
+* Le service admin
 * La base de donnée
-* La liste des bières 
+* Les bières 
 
 ## Utilisation de l'API
 
@@ -74,5 +75,5 @@ Ecriture et lecture sur la table des bières, des brasseries, et des types.
 
 
 + Estimation du temps de réalisation
-2h15
+4h15
 
