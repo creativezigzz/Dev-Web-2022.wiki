@@ -6,7 +6,7 @@ L'administrateur a accès via le menu, a une liste complète de toutes les bièr
 # Critères d'acceptation
 
 * Création d'un bouton : "Les bières" dans le service admin qui redirige vers la liste des brasseries.
-* La liste complète des bières est affichée.
+* La liste complète des bières avec leur nom et leur taille en cl est affichée.
 
 ## Validations fonctionnelles spécifiques à la US
 
