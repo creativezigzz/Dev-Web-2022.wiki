@@ -73,5 +73,5 @@ Ecriture sur la table des bières.
 
 
 + Estimation du temps de réalisation
-3h30
+4h30
 
