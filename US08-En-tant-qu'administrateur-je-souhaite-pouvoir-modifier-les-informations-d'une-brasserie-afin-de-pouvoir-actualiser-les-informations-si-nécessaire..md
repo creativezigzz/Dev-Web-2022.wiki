@@ -42,8 +42,10 @@ Disponible uniquement en compte administrateur
 3) les brasseries
 4) Bouton modifier
 ## Maquettes
+![275797363_499677195083829_5904751504634280293_n](https://user-images.githubusercontent.com/45571110/159049350-8d12c6d5-7484-4241-a9c5-eca745e19776.jpg)
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+A gauche : Le menu principal et le "service admin" développé.
+A droite : On peut maintenant apercevoir un bouton à chaque ligne qui permet de modifier la brasserie.
 
 # Dépendances techniques
 
