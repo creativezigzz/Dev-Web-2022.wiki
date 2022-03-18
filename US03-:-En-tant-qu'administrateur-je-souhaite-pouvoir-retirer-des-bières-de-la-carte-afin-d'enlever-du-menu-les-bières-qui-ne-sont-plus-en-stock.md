@@ -1,13 +1,14 @@
 # Description, intérêt et objectif
 
-En tant qu'administrateur, une fois connecté d'aller au menu puis au service administrateur et d'appuyer sur un bouton retirer bière. Ceci affichera un onglet permettant de retirer une bière de la liste des cartes. C'est à dire de ne plus l'afficher lorsqu'on ouvrira la carte des bières pour cause de manque de stock. L'intérêt de cette manœuvre est que l'utilisateur de l'application ne puisse pas voir les bières qui ne sont plus en stock dans l'établissement. 
+En tant qu'administrateur (connecté), il aura un bouton "retirer bière" dans l'application. Celui-ci affichera un onglet permettant de retirer une bière de la carte. C'est à dire de ne plus l'afficher lorsqu'on ouvrira la carte des bières pour cause d'indisponibilité. L'intérêt de cette manœuvre est que l'utilisateur de l'application ne puisse pas voir les bières qui ne sont plus disponible dans l'établissement. 
 
 
 # Critères d'acceptation
 
-* L'administrateur ait accès quelque part à l'interface pour retirer les bières, devrait idéalement se trouver dans l'espace réservé aux admins.
+* L'administrateur ait accès a l'interface pour retirer les bières, devrait idéalement se retrouver dans l'onglet des services admin.
 * Une interface est proposé pour retirer une bière.
-* Message de validation après avoir retiré une bière
+* Après qu'une bière aie été retiré elle ne doit plus être affichée sur la carte.
+* Message de validation après avoir retiré une bière.
 * Message d'erreur si la bière a déjà été retirée ou si la bière n'existe pas dans la base de donnée.
 
 
