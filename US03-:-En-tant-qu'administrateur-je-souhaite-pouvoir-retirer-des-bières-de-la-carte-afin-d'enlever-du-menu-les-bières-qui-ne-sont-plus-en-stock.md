@@ -65,7 +65,7 @@ Disponible uniquement en compte administrateur
 
 [Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
 
-# Découpage en tâches
+Ecriture sur la table des bières.
 
 
 + Estimation du temps de réalisation
