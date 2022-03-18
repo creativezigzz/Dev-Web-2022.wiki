@@ -8,8 +8,8 @@ Afin de faciliter la réinsertion des bières indisponibles sur la carte, l'admi
 
 * Les bières actuellement indisponibles sont grisées.
 * Les bières disponible sont plus claires que les indisponibles.
-* Après qu'une bière aie été retiré elle ne doit plus être affichée sur la carte.¨
-* Après qu'une bière indisponible aie été rajouté elle doit être affichée sur la carte.¨
+* Après qu'une bière aie été retiré elle ne doit plus être affichée sur la carte.
+* Après qu'une bière indisponible aie été rajouté elle doit être affichée sur la carte.
 * Un filtre est disponible pour afficher toutes les bières ou juste celles qui sont indisponible.
 * Le bouton de rajout ou de retrait de bière change en fonction de l'état de la bière.
 * Message de validation après avoir retiré une bière.
