@@ -45,6 +45,7 @@ Disponible uniquement en compte administrateur
 1) Menu
 2) Service Admin
 3) Les bières
+4) Bouton pour rajouter/retirer 
 ## Maquettes
 
 
