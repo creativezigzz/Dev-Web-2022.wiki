@@ -53,7 +53,7 @@ Disponible uniquement en compte administrateur
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Lecture sur la table des bières
 
 # Découpage en tâches
 
