@@ -47,8 +47,8 @@ Disponible uniquement en compte administrateur
 3) Les bières
 4) Bouton pour rajouter/retirer 
 ## Maquettes
-
-
+A gauche : Le menu principal et le "service admin" développé.
+A droite : On peut voir que la Duivel, et les deux Kaasteel ont un bouton avec une croix qui si on appuie dessus la rend 'indisponible' et l'Orval a un bouton avec un rond pour la rendre disponible (normalement la ligne avec l'Orval devrai être un peu moins colorée). Et nous pouvons aussi voir au-dessus le filtre. Actuellement le mot 'all' est surligné ce qui signifie que toutes les bières sont affichées.
 
 # Dépendances techniques
 
