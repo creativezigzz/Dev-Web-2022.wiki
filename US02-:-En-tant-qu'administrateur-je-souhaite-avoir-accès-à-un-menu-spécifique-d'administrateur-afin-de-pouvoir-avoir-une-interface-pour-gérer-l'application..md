@@ -33,8 +33,8 @@ En tant qu'administrateur un menu spécial pour administrateur sera disponible. 
 ## Maquettes
 ![275101445_723117079055258_5988748829425853030_n](https://user-images.githubusercontent.com/45571110/159038245-1f4817b6-d583-4655-8601-647918103e1b.jpg)
 
-Sur la maquette gauche nous pouvons apercevoir le menu complet (le ect... étant des services pas encore implémentés)
-Sur la maquette de droite nous pouvoir apercevoir le menu complet lorsque l'administrateur appui sur le service admin.
+* A gauche : nous pouvons apercevoir le menu complet (le ect... étant des services pas encore implémentés)
+* A droite : nous pouvoir apercevoir le menu complet lorsque l'administrateur appui sur le service admin.
 
 # Dépendances techniques
 
