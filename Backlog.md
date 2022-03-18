@@ -15,6 +15,7 @@ En tant qu'administrateur je veux pouvoir gérer la carte :
 * En tant qu'administrateur je souhaite avoir accès a un menu spécifique des administrateurs afin de pouvoir avoir une interface pour gérer l'application.
 * En tant qu'administrateur je souhaite pouvoir avoir la liste complète des brasseries afin de pouvoir modifier celle ci au besoin.
 * En tant qu'administrateur je souhaite pouvoir avoir la liste complète des bières afin de pouvoir modifier celle ci au besoin.
+* En tant qu'administrateur je souhaite pouvoir ajouter une brasserie dans la liste des brasseries afin de pouvoir rajouter les nouvelles brasseries.
 * [US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US02-:-En-tant-qu'administrateur-je-souhaite-pouvoir-ajouter-des-bi%C3%A8res-%C3%A0-la-carte-afin-d'ajouter-les-nouveaut%C3%A9s-%5BOscar-Misson%5D)  En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
 * En tant qu'administrateur je souhaite pouvoir modifier les bières visible sur la carte afin de gérer les bières visible de la carte en fonction de leur disponibilités.
 * En tant qu'administrateur je souhaite pouvoir modifier les informations d'une brasserie afin de pouvoir actualiser les informations si nécessaire.
