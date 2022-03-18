@@ -34,7 +34,8 @@ L'administrateur a accès via le menu, à une liste complète de toutes les biè
 4) Les bières
 
 ## Maquettes
-![275739522_1016945045571560_5921839727999336774_n](https://user-images.githubusercontent.com/45571110/159043057-a7c204f1-c471-47f7-a63d-1e027da0c6d9.jpg)
+![biere](https://user-images.githubusercontent.com/45571110/159047091-8937b981-9eca-4d53-9b8a-27c6d8108a68.jpg)
+
 
 * A gauche : Le menu principal et le "service admin" développé.
 * A droite : Lorsqu'on appuie sur "les bières" cela ouvre cet onglet où l'on peut voir la liste exhaustive de toute les bières et de leur taille (en cl).
