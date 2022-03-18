@@ -12,10 +12,11 @@
 [US01](https://github.com/creativezigzz/Dev-Web-2022/wiki/US01-:-En-tant-qu'administrateur-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-compte-administrateur-afin-de-g%C3%A9rer-les-informations-sur-l'%C3%A9v%C3%A8nement-et-l'application) En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
 
 En tant qu'administrateur je veux pouvoir gérer la carte : 
+* En tant qu'administrateur je souhaite avoir accès a un menu spécifique des administrateurs afin de pouvoir avoir une interface pour gérer l'application.
 * En tant qu'administrateur je souhaite pouvoir avoir la liste complète des brasseries afin de pouvoir modifier celle ci au besoin.
 * En tant qu'administrateur je souhaite pouvoir avoir la liste complète des bières afin de pouvoir modifier celle ci au besoin.
 * [US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US02-:-En-tant-qu'administrateur-je-souhaite-pouvoir-ajouter-des-bi%C3%A8res-%C3%A0-la-carte-afin-d'ajouter-les-nouveaut%C3%A9s-%5BOscar-Misson%5D)  En tant qu'administrateur je souhaite pouvoir ajouter des bières à la carte afin d'ajouter les nouveautés [OSCAR]
-* En tant qu'administrateur je souhaite pouvoir modifier les bières visible sur la carte afin d'enlever du menu les bières qui ne sont disponible
+* En tant qu'administrateur je souhaite pouvoir modifier les bières visible sur la carte afin de gérer les bières visible de la carte en fonction de leur disponibilités.
 * En tant qu'administrateur je souhaite pouvoir modifier les informations d'une brasserie afin de pouvoir actualiser les informations si nécessaire.
 * [US07](https://github.com/creativezigzz/Dev-Web-2022/wiki/%5BUS07%5D-En-tant-qu'administrateur-je-souhaite-pouvoir-modifier-les-informations-d'une-bi%C3%A8re-afin-de-pouvoir-modifier-les-diverses-informations-fournis-en-fonction-des-besoins-de-l'%C3%A9tablissement.) En tant qu'administrateur je souhaite pouvoir modifier les informations d'une bière afin de pouvoir modifier les diverses informations fournis en fonction des besoins de l'établissement.
 
