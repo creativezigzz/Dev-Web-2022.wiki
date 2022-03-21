@@ -4,7 +4,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Un utilisateur connecté de l'application doit pouvoir se déconnecter.
+
+Cela lui permettra de changer de compte s'il change de téléphone ou s'il ne veut pas resté connecté constamment à l'application.
 
 
 # Critères d'acceptation
@@ -13,13 +15,8 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* L'utilisateur doit pouvoir se déconnecter de l'application et se reconnecter par la suite
+* Il doit avoir accès aux données accessibles en tant qu'utilisateur non connecté par la suite.
 
 ## Validations génériques
 
@@ -28,18 +25,17 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 100 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
-
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+L'utilisateur connecté doit pouvoir se déconnecter via l'onglet déconnexion qui remplace l'onglet de connexion de l'utilisateur non connecté.
 
 ## Maquettes
 
@@ -61,7 +57,9 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La db sera utilisée en écriture ainsi qu'en lecture. Tout d'abord, il y aura lecture de la base de donnée pour vérifier l'adresse mail qui veut se déconnecter.
+
+Ensuite, il y aurait écriture pour changer le statut de connexion de l'utilisateur.
 
 # Découpage en tâches
 
