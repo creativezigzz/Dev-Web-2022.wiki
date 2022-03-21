@@ -4,9 +4,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-Un utilisateur connecté de l'application doit pouvoir se déconnecter.
+Un administrateur de l'application doit pouvoir se déconnecter.
 
-Cela lui permettra de changer de compte s'il change de téléphone ou s'il ne veut pas resté connecté constamment à l'application.
+Cela lui permettra de changer de compte s'il passer à son compte personnel, s'il ne veut pas resté connecté constamment à l'application ou bien que l'administrateur de l'application change.
 
 
 # Critères d'acceptation
@@ -15,7 +15,7 @@ Cela lui permettra de changer de compte s'il change de téléphone ou s'il ne ve
 
 ## Validations fonctionnelles spécifiques à la US
 
-* L'utilisateur doit pouvoir se déconnecter de l'application et se reconnecter par la suite
+* L'administrateur doit pouvoir se déconnecter de l'application et se reconnecter par la suite
 * Il doit avoir accès aux données accessibles en tant qu'utilisateur non connecté par la suite.
 
 ## Validations génériques
@@ -35,7 +35,7 @@ Par ex :
 
 ## Emplacement
 
-L'utilisateur connecté doit pouvoir se déconnecter via l'onglet déconnexion qui remplace l'onglet de connexion de l'utilisateur non connecté.
+L'administrateur connecté doit pouvoir se déconnecter via l'onglet déconnexion qui remplace l'onglet de connexion de l'utilisateur non connecté.
 
 ## Maquettes
 
@@ -57,9 +57,9 @@ L'utilisateur connecté doit pouvoir se déconnecter via l'onglet déconnexion q
 
 ## Impact sur la DB
 
-La db sera utilisée en écriture ainsi qu'en lecture. Tout d'abord, il y aura lecture de la base de donnée pour vérifier l'adresse mail qui veut se déconnecter.
+La db sera utilisée en écriture ainsi qu'en lecture. Tout d'abord, il y aura lecture de la base de donnée pour vérifier le compte qui veut se déconnecter.
 
-Ensuite, il y aurait écriture pour changer le statut de connexion de l'utilisateur.
+Ensuite, il y aurait écriture pour changer le statut de connexion de l'administrateur.
 
 # Découpage en tâches
 
