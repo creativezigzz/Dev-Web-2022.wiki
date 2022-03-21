@@ -23,7 +23,7 @@ En tant qu'administrateur je veux pouvoir gérer la carte :
 
 
 En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzaine de la bière : 
-* En tant qu'utilisateur je souhaite cliquez sur une photo de bière afin d’accéder aux détails descriptifs de la bière
+* En tant qu'utilisateur je souhaite cliquer sur une photo de bière afin d’accéder aux détails descriptifs de la bière
 * En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
 * En tant qu'utilisateur je souhaite trier les bières par Types (IPA, Lager, ect) afin de faciliter la recherche.
 * En tant qu'utilisateur je souhaite trier les bières par degré d'alcool afin de faciliter la recherche.
