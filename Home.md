@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Silva Lucas | creativezigzz | [US32](https://github.com/creativezigzz/Dev-Web-2022/wiki/User-Stories-31-:-En-tant-qu'utilisateur,-je-veux-pouvoir-trier-les-bi%C3%A8res-par-type,-par-degr%C3%A9-d'alcool,-par-brasserie-ou-par-prix-afin-de-mieux-visualiser-mes-choix-(Lucas-Silva)) | [Lien US] 
+Silva Lucas | creativezigzz | [US11-12](https://github.com/creativezigzz/Dev-Web-2022/wiki/User-Stories-31-:-En-tant-qu'utilisateur,-je-veux-pouvoir-trier-les-bi%C3%A8res-par-type,-par-degr%C3%A9-d'alcool,-par-brasserie-ou-par-prix-afin-de-mieux-visualiser-mes-choix-(Lucas-Silva)) | [Lien US] 
 Misson Oscar | MissonO | [US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US06-:-En-tant-qu'administrateur-je-souhaite-pouvoir-ajouter-des-bi%C3%A8res-%C3%A0-la-carte-afin-d'ajouter-les-nouveaut%C3%A9s-%5BOscar-Misson%5D) | [Lien US] 
 Heunen Henri | hheunen | [US26](https://github.com/creativezigzz/Dev-Web-2022/wiki/US26-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-laisser-une-note-%C3%A0-une-bi%C3%A8re-afin-de-pouvoir-donner-un-avis.-%5BHENRI%5D) | [Lien US] 
 Awountsa Aurelle | Aurelle awountsa | [Lien US] | [Lien US] 
