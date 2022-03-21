@@ -1,10 +1,6 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+L'administrateur doit pouvoir modifier la date des différents évènements que la MDS propose afin d'aligner les données fournies à la réalité. Pour modifier la date d'un événement, l'admin aura accès dans l'espace de gestion qui lui est dédié : "Service admin", un onglet évènement qui affiche pour chaque jour des deux semaines de la quinzaine de la bière les événements qui s'y déroule. Pour chaque évènement un bouton est crée afin de pouvoir, lors de son activation, générer une page qui permettra de modifier le dit événement. Lors de l'affichage des date
 
 
 # Critères d'acceptation
