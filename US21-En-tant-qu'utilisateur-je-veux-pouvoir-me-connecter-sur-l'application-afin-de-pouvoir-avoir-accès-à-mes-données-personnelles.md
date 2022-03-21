@@ -4,7 +4,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Un utilisateur de l'application doit pouvoir se connecter avec son compte personnel afin d'avoir une trace des bières qu'il a bu et de ses reviews.
+
+Cela lui permet d'avoir une trace de ce qu'il aime et ce qu'il aime pas. Il pourra alors essayer des nouvelles bières s'il veut et re avoir son avis sur une bière qu'il aura bu dans le passé si il ne s'en souvient pas.
 
 
 # Critères d'acceptation
@@ -13,13 +15,8 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* L'utilisateur doit pouvoir se connecter avec son compte personnel sur l'application.
+* L'utilisateur doit avoir accès à ses données personnelles privées.
 
 ## Validations génériques
 
@@ -28,18 +25,20 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 100 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
-
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+L'utilisateur doit pouvoir se connecter via un onglet de connexion accessible depuis l'écran principal de l'application.
+Lorsque cet onglet est ouvert, l'utilisateur arrivera sur un formulaire avec adresse mail et mot de passe ainsi qu'un bouton de connexion. En dessous du formulaire il pourra cliquer sur un lien pour créer un compte et un lien pour récupérer le mot de passe.
+
+Une fois connecté, celui-ci aura accès via un onglet "mes données" à ses données personnelles, c'est à dire son nom et prénom, son age, son adresse mail, son mot de passe et toutes les bières qu'il aura déjà goutées.
 
 ## Maquettes
 
@@ -61,7 +60,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La db sera utilisée en lecture afin d'afficher les données de l'utilisateur.
 
 # Découpage en tâches
 
@@ -72,4 +71,5 @@ Par ex :
 * Estimation du temps de réalisation : 
 
 
+***
 ***
