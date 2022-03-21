@@ -32,7 +32,7 @@ En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzai
  * [US16]() En tant qu'utilisateur je souhaite cliquer sur une brasserie afin d’accéder aux détails descriptifs de la brasserie
 
 En tant qu'administrateur je veux pouvoir gérer les journées de l'évènement : 
- * [US17](https://github.com/creativezigzz/Dev-Web-2022/wiki/US17-En-tant-qu%27administrateur-je-souhaite-modifier-les-dates-de-l%27%C3%A9v%C3%A8nement-afin-que-les-clients-soient-au-courant-de-sa-tenue/_edit) En tant qu'administrateur je souhaite pouvoir modifier un évènement afin que le client soit au courant des mise à jours qui ont eu lieu
+ * [US17](https://github.com/creativezigzz/Dev-Web-2022/wiki/US17-En-tant-qu'administrateur-je-souhaite-modifier-les-dates-de-l'%C3%A9v%C3%A8nement-afin-que-les-clients-soient-au-courant-de-sa-tenue) En tant qu'administrateur je souhaite pouvoir modifier un évènement afin que le client soit au courant des mise à jours qui ont eu lieu
 
 En tant qu'utilisateur je souhaite voir les différents événement : 
  * [US18](https://github.com/creativezigzz/Dev-Web-2022/wiki/US18-En-tant-qu'utilisateur-je-souhaite-%C3%AAtre-inform%C3%A9-des-%C3%A9v%C3%A9nement-et-de-leurs-dates-afin-de-pouvoir-profiter-au-mieux-des-activit%C3%A9s-propos%C3%A9es.) En tant qu'utilisateur je souhaite être informé des événement et de leurs dates afin de pouvoir profiter au mieux des activités proposées.
