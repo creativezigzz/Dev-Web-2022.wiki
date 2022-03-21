@@ -31,33 +31,33 @@ En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzai
 * [US15](https://github.com/creativezigzz/Dev-Web-2022/wiki/US15-En-tant-qu'utilisateur-je-souhaite-trier-les-bi%C3%A8res-par-par-brasserie-afin-de-faciliter-la-recherche.) En tant qu'utilisateur je souhaite trier les bières par par brasserie afin de faciliter la recherche.
 
 En tant qu'administrateur je veux pouvoir gérer les journées de l'évènement : 
- * En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
- * En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
+ * [US16](https://github.com/creativezigzz/Dev-Web-2022/wiki/US16-En-tant-qu'administrateur-je-souhaite-modifier-les-dates-de-l'%C3%A9v%C3%A8nement-afin-que-les-clients-soient-au-courant-de-sa-tenue) En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
+ * [US17](https://github.com/creativezigzz/Dev-Web-2022/wiki/US17-En-tant-qu'administrateur-je-souhaite-modifier-les-journ%C3%A9es-de-l'%C3%A9v%C3%A8nement-afin-que-le-client-connaisse-la-brasserie-mise-%C3%A0-l'honneur-chaque-jour) En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
 
 En tant qu'utilisateur je souhaite voir les différents événement : 
- * En tant qu'utilisateur je souhaite pouvoir voir un calendrier avec les événements de chaque jour afin de pouvoir profiter au mieux des activités proposées.
- * En tant qu'utilisateur je souhaite pouvoir m'informer sur un événement précis afin de pouvoir me décider si je souhaite y aller ou non.
+ * [US18](https://github.com/creativezigzz/Dev-Web-2022/wiki/US18-En-tant-qu'utilisateur-je-souhaite-pouvoir-voir-un-calendrier-avec-les-%C3%A9v%C3%A9nements-de-chaque-jour-afin-de-pouvoir-profiter-au-mieux-des-activit%C3%A9s-propos%C3%A9es.) En tant qu'utilisateur je souhaite pouvoir voir un calendrier avec les événements de chaque jour afin de pouvoir profiter au mieux des activités proposées.
+ * [US19](https://github.com/creativezigzz/Dev-Web-2022/wiki/US19-En-tant-qu'utilisateur-je-souhaite-pouvoir-m'informer-sur-un-%C3%A9v%C3%A9nement-pr%C3%A9cis-afin-de-pouvoir-me-d%C3%A9cider-si-je-souhaite-y-aller-ou-non.) En tant qu'utilisateur je souhaite pouvoir m'informer sur un événement précis afin de pouvoir me décider si je souhaite y aller ou non.
 
 En tant qu'utilisateur je veux pouvoir accéder à un compte utilisateur personnel :
-* En tant qu'utilisateur je veux pouvoir m'inscrire sur l'application afin de pouvoir avoir un compte 
-* En tant qu'utilisateur je veux pouvoir me connecter sur l'application afin de pouvoir avoir accès à mes données personnelles
+* [US20](https://github.com/creativezigzz/Dev-Web-2022/wiki/US20-En-tant-qu'utilisateur-je-veux-pouvoir-m'inscrire-sur-l'application-afin-de-pouvoir-avoir-un-compte) En tant qu'utilisateur je veux pouvoir m'inscrire sur l'application afin de pouvoir avoir un compte 
+* [US21](https://github.com/creativezigzz/Dev-Web-2022/wiki/US21-En-tant-qu'utilisateur-je-veux-pouvoir-me-connecter-sur-l'application-afin-de-pouvoir-avoir-acc%C3%A8s-%C3%A0-mes-donn%C3%A9es-personnelles) En tant qu'utilisateur je veux pouvoir me connecter sur l'application afin de pouvoir avoir accès à mes données personnelles
 
-* En tant qu'administrateur connecté je veux pouvoir me déconnecter afin de changer de compte.
-* En tant qu'utilisateur connecté je veux pouvoir me déconnecter afin de changer de compte.
+* [US22](https://github.com/creativezigzz/Dev-Web-2022/wiki/US22-En-tant-qu'administrateur-connect%C3%A9-je-veux-pouvoir-me-d%C3%A9connecter-afin-de-changer-de-compte.) En tant qu'administrateur connecté je veux pouvoir me déconnecter afin de changer de compte.
+* [US23](https://github.com/creativezigzz/Dev-Web-2022/wiki/US23-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-me-d%C3%A9connecter-afin-de-changer-de-compte.) En tant qu'utilisateur connecté je veux pouvoir me déconnecter afin de changer de compte.
 
 En tant qu'utilisateur connecté je veux pouvoir accéder à des services : 
-* En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après 
-* En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note.
-* En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis. [HENRI]
-* En tant qu'utilisateur connecté je veux pouvoir avoir un moyen de récupérer mon mot de passe au cas où je l'aurais oublié. 
+* [US24](https://github.com/creativezigzz/Dev-Web-2022/wiki/US24-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-ajouter-des-bi%C3%A8res-%C3%A0-mes-favoris-afin-de-les-retrouver-par-apr%C3%A8s.) En tant qu'utilisateur connecté je veux pouvoir ajouter des bières à mes favoris afin de les retrouver par après. 
+* [US25](https://github.com/creativezigzz/Dev-Web-2022/wiki/US25-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-laisser-un-commentaire-personnel-sous-une-bi%C3%A8re-afin-de-pouvoir-me-laisser-une-note.) En tant qu'utilisateur connecté je veux pouvoir laisser un commentaire personnel sous une bière afin de pouvoir me laisser une note.
+* [US26](https://github.com/creativezigzz/Dev-Web-2022/wiki/US26-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-laisser-une-note-%C3%A0-une-bi%C3%A8re-afin-de-pouvoir-donner-un-avis.-%5BHENRI%5D) En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis. [HENRI]
+* [US27](https://github.com/creativezigzz/Dev-Web-2022/wiki/US27-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-avoir-un-moyen-de-r%C3%A9cup%C3%A9rer-mon-mot-de-passe-au-cas-o%C3%B9-je-l'aurais-oubli%C3%A9.) En tant qu'utilisateur connecté je veux pouvoir avoir un moyen de récupérer mon mot de passe au cas où je l'aurais oublié. 
 
 En tant qu'administrateur je veux pouvoir voir les avis des clients sur les différentes bières : 
-* En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
-* En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
+* [US28](https://github.com/creativezigzz/Dev-Web-2022/wiki/US28-En-tant-qu'administrateur-je-souhaite-voir-la-note-moyenne-d'une-bi%C3%A8re-(sur-5)-en-fonction-du-nombre-de-clients-qui-l'ont-not%C3%A9e-afin-de-savoir-si-la-bi%C3%A8re-plait-aux-clients-et-s'il-faut-la-garder-pour-le-prochain-%C3%A9v%C3%A8nement) En tant qu'administrateur je souhaite voir la note moyenne d'une bière (sur 5) en fonction du nombre de clients qui l'ont notée afin de savoir si la bière plait aux clients et s'il faut la garder pour le prochain évènement 
+* [US29](https://github.com/creativezigzz/Dev-Web-2022/wiki/US29-En-tant-qu'administrateur-je-souhaite-voir-le-nombre-de-clients-qui-ont-go%C3%BBt%C3%A9-la-bi%C3%A8re-afin-de-savoir-si-celle-ci-part-bien) En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
 
-En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. 
+[US30](https://github.com/creativezigzz/Dev-Web-2022/wiki/US30-En-tant-qu'utilisateur-je-souhaite-pouvoir-voir-sur-le-descriptif-de-la-bi%C3%A8re-la-moyenne-g%C3%A9n%C3%A9ral-des-notes-des-utilisateurs-afin-de-pouvoir-se-faire-une-id%C3%A9e-de-l'avis-des-autres-utilisateurs.) En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. 
 
 En tant qu'administrateur je veux gérer les comptes clients : 
-* En tant qu'administrateur je souhaite voir les comptes clients qui ont été créés afin de savoir qui utilise l'application
-* En tant qu'administrateur je souhaite pouvoir supprimer les comptes clients afin d'enlever les comptes qui ne sont pas sérieux
+* [US31](https://github.com/creativezigzz/Dev-Web-2022/wiki/US31-En-tant-qu'administrateur-je-souhaite-voir-les-comptes-clients-qui-ont-%C3%A9t%C3%A9-cr%C3%A9%C3%A9s-afin-de-savoir-qui-utilise-l'application) En tant qu'administrateur je souhaite voir les comptes clients qui ont été créés afin de savoir qui utilise l'application
+* [US32](https://github.com/creativezigzz/Dev-Web-2022/wiki/US32-En-tant-qu'administrateur-je-souhaite-pouvoir-supprimer-les-comptes-clients-afin-d'enlever-les-comptes-qui-ne-sont-pas-s%C3%A9rieux) En tant qu'administrateur je souhaite pouvoir supprimer les comptes clients afin d'enlever les comptes qui ne sont pas sérieux
 ***
