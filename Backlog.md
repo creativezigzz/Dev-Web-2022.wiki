@@ -32,7 +32,7 @@ En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzai
 
 En tant qu'administrateur je veux pouvoir gérer les journées de l'évènement : 
  * [US16](https://github.com/creativezigzz/Dev-Web-2022/wiki/US16-En-tant-qu'administrateur-je-souhaite-modifier-les-dates-de-l'%C3%A9v%C3%A8nement-afin-que-les-clients-soient-au-courant-de-sa-tenue) En tant qu'administrateur je souhaite modifier les dates de l'évènement afin que les clients soient au courant de sa tenue
- * [US17](https://github.com/creativezigzz/Dev-Web-2022/wiki/US17-En-tant-qu'administrateur-je-souhaite-modifier-les-journ%C3%A9es-de-l'%C3%A9v%C3%A8nement-afin-que-le-client-connaisse-la-brasserie-mise-%C3%A0-l'honneur-chaque-jour) En tant qu'administrateur je souhaite modifier les journées de l'évènement afin que le client connaisse la brasserie mise à l'honneur chaque jour
+ * [US17](https://github.com/creativezigzz/Dev-Web-2022/wiki/US17-En-tant-qu'administrateur-je-souhaite-modifier-les-journ%C3%A9es-de-l'%C3%A9v%C3%A8nement-afin-que-le-client-connaisse-la-brasserie-mise-%C3%A0-l'honneur-chaque-jour) En tant qu'administrateur je souhaite modifier un évènement afin que le client soit au courant des mise à jours qui ont eu lieu
 
 En tant qu'utilisateur je souhaite voir les différents événement : 
  * [US18](https://github.com/creativezigzz/Dev-Web-2022/wiki/US18-En-tant-qu'utilisateur-je-souhaite-pouvoir-voir-un-calendrier-avec-les-%C3%A9v%C3%A9nements-de-chaque-jour-afin-de-pouvoir-profiter-au-mieux-des-activit%C3%A9s-propos%C3%A9es.) En tant qu'utilisateur je souhaite pouvoir voir un calendrier avec les événements de chaque jour afin de pouvoir profiter au mieux des activités proposées.
