@@ -23,8 +23,8 @@ En tant qu'administrateur je veux pouvoir gérer la carte :
 
 
 En tant qu'utilisateur je veux avoir accès au catalogue permanent de la quinzaine de la bière : 
-* [[US10]](https://github.com/creativezigzz/Dev-Web-2022/wiki/US10-:-En-tant-qu'utilisateur-je-souhaite-cliquer-sur-une-bi%C3%A8re-afin-d%E2%80%99acc%C3%A9der-aux-d%C3%A9tails-descriptifs-de-la-bi%C3%A8re) En tant qu'utilisateur je souhaite cliquer sur une bière afin d’accéder aux détails descriptifs de la bière
-* [[US11]](https://github.com/creativezigzz/Dev-Web-2022/wiki/%5BUS11%5D-En-tant-qu'utilisateur-je-souhaite-voir-quand-une-bi%C3%A8re-n'est-plus-disponible-dans-les-stocks)En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
+* [US10](https://github.com/creativezigzz/Dev-Web-2022/wiki/US10-:-En-tant-qu'utilisateur-je-souhaite-cliquer-sur-une-bi%C3%A8re-afin-d%E2%80%99acc%C3%A9der-aux-d%C3%A9tails-descriptifs-de-la-bi%C3%A8re) En tant qu'utilisateur je souhaite cliquer sur une bière afin d’accéder aux détails descriptifs de la bière
+* [US11](https://github.com/creativezigzz/Dev-Web-2022/wiki/%5BUS11%5D-En-tant-qu'utilisateur-je-souhaite-voir-quand-une-bi%C3%A8re-n'est-plus-disponible-dans-les-stocks)En tant qu'utilisateur je souhaite voir quand une bière n'est plus disponible dans les stocks. 
 * En tant qu'utilisateur je souhaite trier les bières par Types (IPA, Lager, ect) afin de faciliter la recherche.
 * En tant qu'utilisateur je souhaite trier les bières par degré d'alcool afin de faciliter la recherche.
 * En tant qu’utilisateur je souhaite trier par ordre croissant ou descendant afin de faciliter la recherche.
