@@ -4,7 +4,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-Un utilisateur de l'application doit pouvoir se connecter avec son compte personnel afin d'avoir une trace des bières qu'il a bu et de ses reviews.
+Un utilisateur de l'application doit pouvoir créer un compte personnel afin d'avoir une trace des bières qu'il a bu et de ses reviews.
 
 Cela lui permet d'avoir une trace de ce qu'il aime et ce qu'il aime pas. Il pourra alors essayer des nouvelles bières s'il veut et re avoir son avis sur une bière qu'il aura bu dans le passé si il ne s'en souvient pas.
 
