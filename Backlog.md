@@ -8,6 +8,7 @@
 
 # User Stories
 
+L'ordre des user stories correspond à leur ordre de priorité. Les numéros ont été en premier attribué tout en même temps ce qui fait qu'ils correspondent  à l'ordre de priorité, mais au fur et à mesure nous rajoutons des user stories qui nous semblent pertinente et de ce fait leur numéro ne correspond plus à l'ordre de priorité. 
 
 [US01](https://github.com/creativezigzz/Dev-Web-2022/wiki/US01-:-En-tant-qu'administrateur-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-compte-administrateur-afin-de-g%C3%A9rer-les-informations-sur-l'%C3%A9v%C3%A8nement-et-l'application) En tant qu'administrateur je souhaite pouvoir me connecter à mon compte administrateur afin de gérer les informations sur l'évènement et l'application.
 
