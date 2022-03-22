@@ -70,4 +70,4 @@ Par ex :
 ... 
 
 * Estimation du temps de réalisation : 
-
+* Estimation de la complexité :
