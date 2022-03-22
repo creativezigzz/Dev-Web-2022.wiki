@@ -1,15 +1,12 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-Un utilisateur connecté sur l'application aura la possibilité de laisser une note allant d'une échelle de 1 à 5 étoiles à une bière, la note de 1 étoile étant la plus basse et 5 la plus haute. Pour cela il devra, une fois sur la page descriptive de la bière, appuyer sur les étoiles en dessous de la description de la bière et choisir le nombre d'étoile qu'il veut mettre. Tant qu'il n'aura pas attribuer de note, la bière restera sans note. 
+Un utilisateur connecté sur l'application aura la possibilité de laisser une note allant d'une échelle de 1 à 5 étoiles à une bière, la note de 1 étoile étant la plus basse et 5 la plus haute. Pour cela il devra, une fois sur la page descriptive de la bière, appuyer sur les étoiles en dessous de la description de la bière et choisir le nombre d'étoile qu'il veut mettre. Tant qu'il n'aura pas attribuer de note, la bière restera sans note. Cette note permet à l'utilisateur d'avoir une trace de ce qu'il pensait de la bière et de fournir à l'admin l'avis des clients sur les bières qu'il propose.
 # Critères d'acceptation
 
+* Seul un utilisateur connecté doit pouvoir noter une bière.
 * L'utilisateur doit pouvoir avoir accès à la page de description d'une bière.
 * L'utilisateur doit pouvoir remplir un formulaire avec le nombre d'étoiles qu'il veut indiquer
-* La note doit rester sur la bière après qu'elle ai été attribué.
+* La note doit rester visible sur la bière après qu'elle ai été attribué.
 
 ## Validations fonctionnelles spécifiques à la US
 
@@ -59,7 +56,7 @@ Voici un exemple d'affichage d'une note non attribuée et d'une note attribué :
 
 ## Impact sur la DB
 
-Ecriture et lecture de la base de données sur les tables.
+Ecriture et lecture sur la table des avis.
 
 # Découpage en tâches
 
