@@ -41,7 +41,10 @@ Le nombre d'évènements étant fixe à chaque quinzaine (15 évènements). On p
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+0)Être connecté en tant qu'administrateur
+1) Menu
+2) Service Admin
+3) Les évènements
 
 ## Maquettes
 
@@ -51,7 +54,11 @@ Le nombre d'évènements étant fixe à chaque quinzaine (15 évènements). On p
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Pouvoir être connecté en tant qu'admin
+* Le menu
+* Le service admin
+* La base de données
+
 
 ## Utilisation de l'API
 
@@ -63,7 +70,7 @@ Le nombre d'évènements étant fixe à chaque quinzaine (15 évènements). On p
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Lecture et écriture de la table des évènements, et lecture de la table des brasseries.
 
 # Découpage en tâches
 
@@ -71,7 +78,8 @@ Le nombre d'évènements étant fixe à chaque quinzaine (15 évènements). On p
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 
+* Estimation du temps de réalisation : 4h
+* Estimation de la complexité : Dificile
 
 
 ***
