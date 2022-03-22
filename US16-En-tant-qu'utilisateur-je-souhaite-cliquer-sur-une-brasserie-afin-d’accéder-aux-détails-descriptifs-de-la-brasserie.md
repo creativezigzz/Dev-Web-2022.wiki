@@ -69,7 +69,8 @@ Par ex :
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 
 
+* Estimation du temps de réalisation :
+* Estimation de complexité : simple
 
 ***
