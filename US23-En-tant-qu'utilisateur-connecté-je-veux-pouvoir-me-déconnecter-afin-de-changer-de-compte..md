@@ -67,7 +67,7 @@ Ensuite, il y aurait écriture pour changer le statut de connexion de l'administ
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 
-
+* Estimation du temps de réalisation : 30min
+* Estimation de complexité : simple
 
 ***
