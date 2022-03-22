@@ -60,4 +60,5 @@ aucun
 2) Créer un menu défilant lorsqu'on appuie sur le service admin
 
 * Estimation du temps de réalisation : 1h
+* Estimation de complexité : simple
 
