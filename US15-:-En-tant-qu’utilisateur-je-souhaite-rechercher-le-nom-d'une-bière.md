@@ -64,5 +64,5 @@ Lecture de la base de donnée, de la table de bières et affichage en fonction d
 ... 
 
 
-* Estimation du temps de réalisation :
-* Estimation de complexité : simple
+* Estimation du temps de réalisation : 2h
+* Estimation de complexité : moyenne
