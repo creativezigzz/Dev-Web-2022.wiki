@@ -66,4 +66,5 @@ La base de donnée a été crée est quelques données sont déjà présentes
 - Récupérer les données de la base de donnée est les insérer dans la liste.
 
 * Estimation du temps de réalisation : 2h15
+* Estimation de complexité : simple
 
