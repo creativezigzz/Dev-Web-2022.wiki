@@ -77,6 +77,6 @@ Ecriture et lecture sur la table des bières, des brasseries, et des types.
 # Découpage en tâches
 
 
-+ Estimation du temps de réalisation
-4h15
+* Estimation du temps de réalisation : 4h15
+* Estimation de complexité : difficile
 
