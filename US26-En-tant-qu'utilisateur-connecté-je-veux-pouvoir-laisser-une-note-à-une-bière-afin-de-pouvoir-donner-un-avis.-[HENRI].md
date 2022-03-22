@@ -67,4 +67,6 @@ Ecriture et lecture de la base de données sur les tables.
 - Ajout sur l'application d'un formulaire d'un champ de 5 étoiles à l'endroit adéquat lorsqu'un utilisateur est connecté : 45min
 - Lier les données du formulaire à la base de données : 30 min
 - Modification du nombres et de la couleur des étoiles en fonction de la note donnée : 1h 
+* Estimation du temps de réalisation : 3h
+* Estimation de la complexité : moyenne
 
