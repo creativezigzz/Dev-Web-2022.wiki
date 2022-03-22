@@ -68,7 +68,8 @@ La db sera utilisée en lecture afin d'afficher les données de l'utilisateur.
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 
+* Estimation du temps de réalisation : 1h30
+* Estimation de complexité : simple
 
 
 ***
