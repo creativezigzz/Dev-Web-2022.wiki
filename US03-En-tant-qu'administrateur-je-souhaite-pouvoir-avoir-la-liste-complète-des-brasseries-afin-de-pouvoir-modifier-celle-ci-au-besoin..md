@@ -62,4 +62,5 @@ Lecture de la table des brasseries.
 - Récupérer les données de la base de donnée est les insérer dans la liste.
 
 * Estimation du temps de réalisation : 2h
+* Estimation de complexité : simple
 
