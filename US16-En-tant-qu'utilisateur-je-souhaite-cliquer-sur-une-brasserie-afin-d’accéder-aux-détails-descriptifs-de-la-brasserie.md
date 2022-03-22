@@ -70,7 +70,7 @@ Par ex :
 ... 
 
 
-* Estimation du temps de réalisation :
-* Estimation de complexité : simple
+* Estimation du temps de réalisation : 3h
+* Estimation de complexité : moyenne
 
 ***
