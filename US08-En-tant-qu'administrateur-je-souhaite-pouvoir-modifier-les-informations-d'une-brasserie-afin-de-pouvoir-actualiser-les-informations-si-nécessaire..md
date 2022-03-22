@@ -71,6 +71,6 @@ Ecriture et lecture sur la table des brasseries.
 # Découpage en tâches
 
 
-+ Estimation du temps de réalisation
-1h45
+* Estimation du temps de réalisation : 1h45
+* Estimation de complexité : moyenne
 
