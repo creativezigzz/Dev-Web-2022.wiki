@@ -74,6 +74,6 @@ A droite : On peut voir que la Duivel, et les deux Kaasteel ont un bouton avec u
 Ecriture sur la table des bières.
 
 
-+ Estimation du temps de réalisation
-4h30
+* Estimation du temps de réalisation : 4h30
+* Estimation de complexité : difficile 
 
