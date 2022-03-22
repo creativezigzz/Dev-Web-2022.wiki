@@ -68,5 +68,6 @@ Ecriture et lecture sur la table des brasserie
 
 
 
-* Estimation du temps de réalisation : 1h
+* Estimation du temps de réalisation : 1h15
+* Estimation de complexité : moyenne
 
