@@ -71,7 +71,8 @@ Ensuite, si celle-ci est unique, il y aura écriture dans la db afin d'enregistr
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 
 
+* Estimation du temps de réalisation : 1h45
+* Estimation de complexité : moyenne
 
 ***
