@@ -63,6 +63,6 @@ Lecture de la base de donnée, de la table de bières.
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation :
+* Estimation du temps de réalisation : 2h
 * Estimation de complexité : simple
 
