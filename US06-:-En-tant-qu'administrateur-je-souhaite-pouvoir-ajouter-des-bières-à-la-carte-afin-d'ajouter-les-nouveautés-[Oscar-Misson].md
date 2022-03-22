@@ -72,5 +72,6 @@ Ecriture sur la base de données relationnelle, sur les tables des bières avec 
 - Créer un formulaire d'envoi des nouvelles données vers la base de données
 
 
-Environ une demi journée
+* Estimation du temps de réalisation : Environ une demi journée
+* Estimation de complexité : simple
 
