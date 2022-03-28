@@ -40,7 +40,7 @@ L'administrateur connecté doit pouvoir se déconnecter via l'onglet déconnexio
 ## Maquettes
 
 * Page d'accueil :   
-![image](https://user-images.githubusercontent.com/75579209/160393729-4286e579-6738-4742-8bf8-51578b0a837e.png)
+![image](https://user-images.githubusercontent.com/75579209/160393992-2e72186c-36a4-4b35-8208-68ebe5606a1a.png)
 
 
 # Dépendances techniques
