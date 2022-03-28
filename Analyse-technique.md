@@ -75,7 +75,8 @@ Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il es
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
+![diagramme](https://user-images.githubusercontent.com/45571110/160400081-20486bca-e6b2-42fa-8c3b-540ebab5586d.png)
+
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
