@@ -1,31 +1,18 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Dans le menu, un onglet évènement devra permettre a un utilisateur de voir les différents évènements proposés par la MDS. L'utilisateur verra ses événements triés par date avec une petite description et le nom de la brasserie à l'honneur.
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* l'utilisateur voit tout les évènements proposés par la mds
+* Page peut être scrollée 
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsque l'utilisateur clique sur le bouton "évènement" sur le menu, il est redirigé vers la page des évènements.  
 
 ## Validations génériques
-
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
 * Le taux de couverture de test de la US est de min XX %
@@ -39,7 +26,8 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+1) Menu
+2) Evenement
 
 ## Maquettes
 
@@ -49,7 +37,8 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Menu
+* Database
 
 ## Utilisation de l'API
 
@@ -61,7 +50,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Lecture de la table des évènements et des brasseries
 
 # Découpage en tâches
 
