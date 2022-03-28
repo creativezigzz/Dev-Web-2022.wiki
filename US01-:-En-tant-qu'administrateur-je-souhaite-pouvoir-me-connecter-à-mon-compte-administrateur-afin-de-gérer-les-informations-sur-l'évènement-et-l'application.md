@@ -68,5 +68,6 @@ La page est un formulaire à deux champs : un string pour le nom et un password 
 - Tâche 2
 ... 
 
-+ Estimation du temps de réalisation
+* Estimation du temps de réalisation = 3h
+* Estimation de la complexité : moyenne
 
