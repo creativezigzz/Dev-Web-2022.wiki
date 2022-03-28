@@ -52,8 +52,7 @@ En tant qu'utilisateur connecté je veux pouvoir accéder à des services :
 * [US26](https://github.com/creativezigzz/Dev-Web-2022/wiki/US26-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-laisser-une-note-%C3%A0-une-bi%C3%A8re-afin-de-pouvoir-donner-un-avis.-%5BHENRI%5D) En tant qu'utilisateur connecté je veux pouvoir laisser une note à une bière afin de pouvoir donner un avis.(Henri)
 * [US27](https://github.com/creativezigzz/Dev-Web-2022/wiki/US27-En-tant-qu'utilisateur-connect%C3%A9-je-veux-pouvoir-avoir-un-moyen-de-r%C3%A9cup%C3%A9rer-mon-mot-de-passe-au-cas-o%C3%B9-je-l'aurais-oubli%C3%A9.) En tant qu'utilisateur connecté je veux pouvoir avoir un moyen de récupérer mon mot de passe au cas où je l'aurais oublié. (Oscar)
 
-En tant qu'administrateur je veux pouvoir voir les avis des clients sur les différentes bières : 
-* [US28] / 
+En tant qu'administrateur je veux pouvoir voir les avis des clients sur les différentes bières :  
 * [US29](https://github.com/creativezigzz/Dev-Web-2022/wiki/US29-En-tant-qu'administrateur-je-souhaite-voir-le-nombre-de-clients-qui-ont-go%C3%BBt%C3%A9-la-bi%C3%A8re-afin-de-savoir-si-celle-ci-part-bien) En tant qu'administrateur je souhaite voir le nombre de clients qui ont goûté la bière afin de savoir si celle-ci part bien
 
 [US30](https://github.com/creativezigzz/Dev-Web-2022/wiki/US30-En-tant-qu'utilisateur-je-souhaite-pouvoir-voir-sur-le-descriptif-de-la-bi%C3%A8re-la-moyenne-g%C3%A9n%C3%A9ral-des-notes-des-utilisateurs-afin-de-pouvoir-se-faire-une-id%C3%A9e-de-l'avis-des-autres-utilisateurs.) En tant qu'utilisateur je souhaite pouvoir voir sur le descriptif de la bière la moyenne général des notes des utilisateurs afin de pouvoir se faire une idée de l'avis des autres utilisateurs. (Henri)
