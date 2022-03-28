@@ -43,7 +43,12 @@ Une fois arrivé sur cette page, l'utilisateur se retrouvera face à un autre fo
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page d'acceuil avec connexion :  
+![image](https://user-images.githubusercontent.com/75579209/160392173-23032947-7412-4ae3-902b-b51343294b00.png)
+
+
+* Page de connexion :  
+![image](https://user-images.githubusercontent.com/75579209/160392798-bd32c1c9-d066-455a-8088-fa83c6b25b0d.png)
 
 # Dépendances techniques
 
