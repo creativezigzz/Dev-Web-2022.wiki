@@ -42,7 +42,12 @@ La page est un formulaire à deux champs : un string pour le nom et un password 
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page d'accueil :   
+![image](https://user-images.githubusercontent.com/75579209/160396992-965e8538-c517-46d0-9305-11d3ac3348be.png)
+
+* Page de connexion :   
+![image](https://user-images.githubusercontent.com/75579209/160397076-66342492-0946-411d-b269-68dd979683c6.png)
+
 
 # Dépendances techniques
 
