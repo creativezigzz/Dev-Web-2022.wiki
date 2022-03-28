@@ -65,6 +65,6 @@ Se situe dans la description d'une bière
 ... 
 
 * Estimation du temps de réalisation : 1h30 min
-* Estimation de la complexité : simple
+* Estimation de la complexité : difficile
 
 ***
