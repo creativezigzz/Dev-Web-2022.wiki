@@ -51,6 +51,7 @@ Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant 
 
 3. Diagramme de classes UML
 
+![diagramme](https://user-images.githubusercontent.com/45571110/160400081-20486bca-e6b2-42fa-8c3b-540ebab5586d.png) (premier jet à modifier)
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
@@ -75,7 +76,7 @@ Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il es
 
 2. Diagrammes
 
-![diagramme](https://user-images.githubusercontent.com/45571110/160400081-20486bca-e6b2-42fa-8c3b-540ebab5586d.png)
+![image](https://user-images.githubusercontent.com/45571110/160402984-5fe77d5c-2f2a-4ce5-bb8d-cb23ba094bd8.png)
 
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
