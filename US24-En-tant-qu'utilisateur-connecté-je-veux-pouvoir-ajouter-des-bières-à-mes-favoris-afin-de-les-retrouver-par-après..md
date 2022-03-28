@@ -41,7 +41,9 @@ Le bouton d'ajout de bière en favori est accessible depuis la page de descripti
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page de description :   
+![image](https://user-images.githubusercontent.com/75579209/160405869-461eb9a4-3ae1-47e5-b959-ca524b5106c4.png)
+
 
 # Dépendances techniques
 
