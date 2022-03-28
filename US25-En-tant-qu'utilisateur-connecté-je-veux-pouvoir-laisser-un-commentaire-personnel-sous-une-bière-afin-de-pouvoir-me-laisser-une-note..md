@@ -4,7 +4,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Un utilisateur connecté doit pouvoir accéder à la description d'une bière et laisser un commentaire personnel et privé afin de pouvoir avoir une trace de ses avis sur les bières.
+
+Cela permet aux utilisateurs d'avoir une trace de leurs avis sur les bières.
 
 
 # Critères d'acceptation
@@ -13,33 +15,24 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* L'utilisateur doit pouvoir accéder à la description et écrire un commentaire personnel.
+* Le commentaire doit être privé et accessible que par l'utilisateur.
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
-
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 100 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
 
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Après avoir cliqué sur une bière de la carte, l'utilisateur connecté à un champ texte qui lui permet de laisser son commentaire sur la bière en dessous de la description de la bière.
 
 ## Maquettes
 
@@ -49,7 +42,7 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+La carte doit être faite, ainsi que la description. La base de donnée doit être à jour.
 
 ## Utilisation de l'API
 
