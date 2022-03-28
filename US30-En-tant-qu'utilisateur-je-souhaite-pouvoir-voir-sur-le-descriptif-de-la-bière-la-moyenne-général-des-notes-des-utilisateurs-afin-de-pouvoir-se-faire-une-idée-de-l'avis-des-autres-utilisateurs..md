@@ -44,7 +44,7 @@ Se situe dans la description d'une bière
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+-L'US 28
 
 ## Utilisation de l'API
 
@@ -55,16 +55,14 @@ Se situe dans la description d'une bière
 [Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
-
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
-
+Lecture de la table des avis.
 # Découpage en tâches
 
 - Tâche 1
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 1h30 min
-* Estimation de la complexité : difficile
+* Estimation du temps de réalisation : 30 min
+* Estimation de la complexité : simple
 
 ***
