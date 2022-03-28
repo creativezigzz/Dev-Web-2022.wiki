@@ -3,18 +3,22 @@
 Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
-
-[Explication détaillée de la fonctionnalité]
+L'utilisateur de l'application doit pouvoir avoir des informations relatives à différents évènements afin qu'il puisse savoir si oui ou non il pourra prendre part à cet évènement.<br>
+Il doit pouvoir voir le nom de l'évènement, l'heure à laquelle elle se déroule et le lieu.<br>
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+En tant qu'utilisateur, lorsque je clique sur un évènement, je dois pouvoir avoir:<br>
+     * La date de l'évènement
+     * L'heure de l'évènement
+     * Le lieu
+
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+* Lorsque l'utilisateur connecté veut voir les informations relatives à un évènement, il clique sur cet évènement; ce qui le redirigera vers la page contenant ces informations
+* Lorsque l'utilisateur non connecté/visiteur n'a accès qu'à la liste des évènements et lorsqu'il clique dessus il est renvoyé vers la page de connexion   
 
 * Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
     - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
@@ -23,24 +27,23 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
-
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 90%
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
+
 
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
-
+Pour accéder à cette page, l'utilisateur connecté doit:
+    * Aller dans sur la page dashboard
+    * Puis cliqué sur le bouton "EVENEMENTS"
+    * Dans la page "EVENEMENT" il a les différents évènements
+    * Lorsqu'il clique sur l'évènement concerné il a accès à ces informations
 ## Maquettes
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
@@ -49,8 +52,7 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
-
+Avant l'implémentation de cette us il est préférable d'avoir déjà le profil utilisateur fait, le dashboard de l'application et la page qui contiendra les différents éènement.
 ## Utilisation de l'API
 
 [Liste des endpoints de l'API utilisés]
@@ -61,16 +63,14 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Ici on aura une utilisation de la DB en Lecture coté utilisateur sur la table des évènements 
 
 # Découpage en tâches
 
 - Tâche 1
 - Tâche 2
-... 
 
-* Estimation du temps de réalisation : 2h30
+* Estimation du temps de réalisation : 3h
 * Estimation de complexité : simple
 
 
-***
