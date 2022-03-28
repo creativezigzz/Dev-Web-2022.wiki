@@ -1,4 +1,4 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
+``[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
 Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
@@ -40,10 +40,10 @@ En tant qu'utilisateur, lorsque je clique sur un évènement, je dois pouvoir av
 
 ## Emplacement
 Pour accéder à cette page, l'utilisateur connecté doit:
-    * Aller dans sur la page dashboard
-    * Puis cliqué sur le bouton "EVENEMENTS"
-    * Dans la page "EVENEMENT" il a les différents évènements
-    * Lorsqu'il clique sur l'évènement concerné il a accès à ces informations
+* Aller dans sur la page dashboard
+* Puis cliqué sur le bouton "EVENEMENTS"
+* Dans la page "EVENEMENT" il a les différents évènements
+* Lorsqu'il clique sur l'évènement concerné il a accès à ces informations
 ## Maquettes
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
