@@ -10,9 +10,9 @@ Il doit pouvoir voir le nom de l'évènement, l'heure à laquelle elle se dérou
 # Critères d'acceptation
 
 En tant qu'utilisateur, lorsque je clique sur un évènement, je dois pouvoir avoir:<br>
-     * La date de l'évènement
-     * L'heure de l'évènement
-     * Le lieu
+* La date de l'évènement
+* L'heure de l'évènement
+* Le lieu
 
 
 ## Validations fonctionnelles spécifiques à la US
