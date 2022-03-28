@@ -38,7 +38,9 @@ La page est un page principalement de texte avec dans l'ordre sur chaque ligne, 
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Carte :   
+![image](https://user-images.githubusercontent.com/75579209/160394157-9ae5c246-e3ed-47b9-b340-44ab47a7a12d.png)
+
 
 # Dépendances techniques
 
