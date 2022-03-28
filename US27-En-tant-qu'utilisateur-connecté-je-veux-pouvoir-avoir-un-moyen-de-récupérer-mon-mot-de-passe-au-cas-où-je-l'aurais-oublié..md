@@ -4,7 +4,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Un utilisateur qui voudrait se connecter a l'application mais aurait oublié son mot de passe pourrait recevoir un mail de récupération de mot de passe afin de se connecter en toute sécurité.
+
+Cela permettrai aux clients de l'évènement de pouvoir se re connecter sans avoir recours à un administrateur de l'application.
 
 
 # Critères d'acceptation
@@ -13,43 +15,39 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsque l'utilisateur clique sur le bouton de récupération de mot de passe, celui-ci est redirigé vers la page de récupération où il pourra entrer son adresse mail.
+* L'utilisateur recevra un mail pour récupérer/changer de mot de passe et cela sera mis a jour dans la base de donnée.
+* Les données transmises sont cryptées.
 
 ## Validations génériques
 
 [Les critères choisis par votre équipe et applicables à toutes vos US. 
 
-Par ex :
-
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
+* Le taux de couverture de test de la US est de min 100 %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
 
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Le client serait redirigé vers une nouvelle page pour récupérer ses données.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page de récupération :   
+![image](https://user-images.githubusercontent.com/75579209/160409799-a20f0bde-8d4e-4542-80fb-1a6ce7708b89.png)
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* La base de donnée avec les mots de passe doit être à jour et fonctionnelle ainsi que la page de connexion.
 
 ## Utilisation de l'API
 
@@ -61,7 +59,9 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Utilisation de la db en lecture tout d'abord afin de vérifier l'adresse mail entrée dans le champ de récupération.
+
+Ensuite en écriture afin d'y entrer le nouveau mot de passe.
 
 # Découpage en tâches
 
