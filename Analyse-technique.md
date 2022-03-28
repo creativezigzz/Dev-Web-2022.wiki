@@ -1,8 +1,21 @@
 # Architecture 
 
-[Schéma représentant l'architecture de l'application Web]
+* Première maquette du site :   
+![image](https://user-images.githubusercontent.com/75579209/160395306-fe3ce804-226a-4aab-85e9-9f7a97c470c5.png)
 
-[Explication textuelle du schéma]
+
+* Premier écran : 
+Ecran d'accueil pour tout utilisateur de l'application non connecté
+* Second écran : 
+Ecran d'accueil d'un administrateur, pour un utilisateur connecté, celui-ci n'a pas accès aux outils d'administration mais à la place peut accéder à ses données personnelles.
+* Troisième écran : 
+Ecran avec la carte des bières, celles-ci sont triées par ordre alphabétique et la recherche peu être affinée par le bouton de recherche situé en haut de l'écran. Chaque bière est un bouton cliquable pour accéder à sa description complète.
+* Quatrième écran : 
+Ecran de connexion pour tout utilisateur, l'administrateur peut entrer ses identifiants admin pour se connecter et les autres clients peuvent remplir les champs avec leurs données. Un bouton d'inscription est affiché aussi pour ceux qui ne sont pas encore inscrit et un bouton est aussi disponible pour ceux qui ont oublié leur mot de passe.
+* Cinquième écran : 
+Ecran d'inscription avec un formulaire pour entrer toutes ses données.
+*Sixième écran : 
+Ecran de recherche de bières, qui permet le filtrage en fonction de différents facteurs. Accessible depuis la carte.  
 
 # Backend
 
