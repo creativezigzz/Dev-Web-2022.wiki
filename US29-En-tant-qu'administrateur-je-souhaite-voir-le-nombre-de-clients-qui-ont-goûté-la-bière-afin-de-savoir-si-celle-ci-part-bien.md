@@ -1,25 +1,15 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+L'administrateur verra le nombre de client qui ont noté avoir bu la bière au moins une fois dans le descriptif de la bière afin de pouvoir faire une analyse des ventes de bière de la mds. Le client aura une option "a bu" a mettre sur les bières qu'il a bu.
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* L'administrateur peut voir dans le descriptif d'une bière le nombre d'utilisateur connecté qui ont marqué avoir bu la bière.
+* les clients ont une case où ils peuvent cochés s'ils ont bu une bière dans le descriptif de chaque bière.
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Seul l'administrateur a accès a cette information
 
 ## Validations génériques
 
@@ -49,7 +39,7 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Tout les Us avant
 
 ## Utilisation de l'API
 
@@ -61,7 +51,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Lecture et écriture de la table des avis 
 
 # Découpage en tâches
 
@@ -69,7 +59,7 @@ Par ex :
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 2h
+* Estimation du temps de réalisation : 3h45
 * Estimation de la complexité : simple
 
 ***
