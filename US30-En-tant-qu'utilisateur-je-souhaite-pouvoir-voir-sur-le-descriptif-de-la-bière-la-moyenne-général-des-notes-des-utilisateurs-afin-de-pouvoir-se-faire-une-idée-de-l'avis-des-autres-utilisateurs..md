@@ -62,7 +62,7 @@ Lecture de la table des avis.
 - Tâche 2
 ... 
 
-* Estimation du temps de réalisation : 30 min
-* Estimation de la complexité : simple
+* Estimation du temps de réalisation : 1h45
+* Estimation de la complexité : difficile
 
 ***
