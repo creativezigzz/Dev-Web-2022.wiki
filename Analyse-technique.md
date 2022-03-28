@@ -76,7 +76,7 @@ Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il es
 
 2. Diagrammes
 
-![image](https://user-images.githubusercontent.com/45571110/160402984-5fe77d5c-2f2a-4ce5-bb8d-cb23ba094bd8.png)
+![image](https://user-images.githubusercontent.com/45571110/160404362-565600b7-a72d-45d2-9f6a-7fe95dcfc703.png)
 
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
