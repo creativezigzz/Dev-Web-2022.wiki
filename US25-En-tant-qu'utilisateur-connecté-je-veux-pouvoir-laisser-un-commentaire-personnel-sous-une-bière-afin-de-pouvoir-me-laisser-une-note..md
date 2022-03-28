@@ -36,7 +36,9 @@ Après avoir cliqué sur une bière de la carte, l'utilisateur connecté à un c
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page de description de bière :   
+![image](https://user-images.githubusercontent.com/75579209/160405741-0427defc-9f80-4704-a144-40d6335c2139.png)
+
 
 # Dépendances techniques
 
