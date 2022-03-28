@@ -39,7 +39,9 @@ L'utilisateur connecté doit pouvoir se déconnecter via l'onglet déconnexion q
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page d'accueil :   
+![image](https://user-images.githubusercontent.com/75579209/160393869-0d67f890-276f-44db-a5d9-d0ac52e37236.png)
+
 
 # Dépendances techniques
 
