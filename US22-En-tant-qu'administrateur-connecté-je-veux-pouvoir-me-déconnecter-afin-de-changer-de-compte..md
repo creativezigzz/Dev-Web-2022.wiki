@@ -39,7 +39,9 @@ L'administrateur connecté doit pouvoir se déconnecter via l'onglet déconnexio
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page d'accueil :   
+![image](https://user-images.githubusercontent.com/75579209/160393729-4286e579-6738-4742-8bf8-51578b0a837e.png)
+
 
 # Dépendances techniques
 
