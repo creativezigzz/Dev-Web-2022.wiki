@@ -42,7 +42,9 @@ Une fois connecté, celui-ci aura accès via un onglet "mes données" à ses don
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+* Page de connexion :   
+![image](https://user-images.githubusercontent.com/75579209/160393382-56b9f6af-c0d9-43e3-b774-16c2cfe3c4f0.png)
+
 
 # Dépendances techniques
 
