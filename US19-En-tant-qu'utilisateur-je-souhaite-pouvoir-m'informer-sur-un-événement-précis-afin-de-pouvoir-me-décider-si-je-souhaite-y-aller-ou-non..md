@@ -46,8 +46,7 @@ Pour accéder à cette page, l'utilisateur connecté doit:
 * Lorsqu'il clique sur l'évènement concerné il a accès à ces informations
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
-
+![2](https://user-images.githubusercontent.com/64193958/161042544-970d3e72-f499-447b-a6cd-69c6b01baf84.PNG)
 # Dépendances techniques
 
 ## Prérequis
