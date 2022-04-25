@@ -87,7 +87,7 @@ Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il es
 
 1. Justification du choix du framework JS
 
-React native :
+### React native :
 
 Nous avons choisi react native car
 
