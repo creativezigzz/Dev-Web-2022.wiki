@@ -87,16 +87,22 @@ Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il es
 
 1. Justification du choix du framework JS
 
+React native :
+
+Nous avons choisi react native car
+
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+
+React native
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+A developper
 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+A developper
 
 5.  Fonctionnement
 
-[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+/
