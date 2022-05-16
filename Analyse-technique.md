@@ -83,21 +83,27 @@ Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il es
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
-
-1. Justification du choix du framework JS
 
 ### React native :
 
-Nous avons choisi react native car
+Nous avons choisi React Native car nous en avions besoin pour pouvoir coder notre frontend de notre application téléphone.
+/// A COMPLETER /// 
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
-
-React native
 
 3. Organisation du code
 
-A developper
+Le code est organisé en plusieurs fichier pour le frontend : 
+-fichier : App.js
+-dossier : src : 
+               - dossier : components
+               - dossier : data
+               - dossier : views
+
+Le fichier App.js sert à lancer l'application et fait appel dans son code à tout les fichiers/images/components/views/data nécessaire se trouvant dans les différents dossiers contenus dans src.
+Le fichier App.js contient en grande partie le menu et la navigation lié à l'application. Chaque fois que l'on changera de 'page de navigation' notre fichier App.js appellera la view correspondante dans le dossier views. Ainsi chaque page a son code dans un fichier situé dans le dossier views.
+ 
+Dans le dossier components on y retrouvera tout les components utilisés dans nos différents views. Tandis que dans le dossier data nous y retrouveront toutes les données nécessaires à notre application : les images, et les données textuels utilisées dans notre application.
+
 
 4. Apparence
 
