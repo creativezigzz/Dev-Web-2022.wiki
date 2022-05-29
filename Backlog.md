@@ -60,5 +60,5 @@ En tant qu'administrateur/utilisateur je veux pouvoir voir les avis des clients 
 En tant qu'administrateur je veux gérer les comptes clients : 
 * [US31](https://github.com/creativezigzz/Dev-Web-2022/wiki/US31-En-tant-qu'administrateur-je-souhaite-voir-les-comptes-clients-qui-ont-%C3%A9t%C3%A9-cr%C3%A9%C3%A9s-afin-de-savoir-qui-utilise-l'application) En tant qu'administrateur je souhaite voir les comptes clients qui ont été créés afin de savoir qui utilise l'application
 * [US32](https://github.com/creativezigzz/Dev-Web-2022/wiki/US32-En-tant-qu'administrateur-je-souhaite-pouvoir-supprimer-les-comptes-clients-afin-d'enlever-les-comptes-qui-ne-sont-pas-s%C3%A9rieux) En tant qu'administrateur je souhaite pouvoir supprimer les comptes clients afin d'enlever les comptes qui ne sont pas sérieux
-* [US33](https://github.com/creativezigzz/Dev-Web-2022/wiki/US32-En-tant-qu'administrateur-je-souhaite-pouvoir-supprimer-les-comptes-clients-afin-d'enlever-les-comptes-qui-ne-sont-pas-s%C3%A9rieux) En tant qu'utilisateur, je souhaite pouvoir m'inscrire sur la plateforme afin d'utiliser les services fournis.
+* [US33](https://github.com/creativezigzz/Dev-Web-2022/wiki/Cr%C3%A9ation-de-compte) En tant qu'utilisateur, je souhaite pouvoir m'inscrire sur la plateforme afin d'utiliser les services fournis.
 ***
