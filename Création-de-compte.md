@@ -1,4 +1,3 @@
-![1](https://github.com/creativezigzz/Dev-Web-2022/commit/ede5d354db8b4f888d3a1530eb5234fd4e289440)
 ### US32 : Création de compte
 
 ---
@@ -44,10 +43,13 @@ au service proposé.
 <h3 align="center">
    
 </h3>
-![page1](https://user-images.githubusercontent.com/64193958/170902302-24044b23-9bfe-4514-8e0f-80d9881b3898.jpeg)
 
 Le formulaire doit être constitué des éléments suivants :
-
+<h3 align="center">
+              <a>
+              <img src="https://user-images.githubusercontent.com/64193958/170902302-24044b23-9bfe-4514-8e0f-80d9881b3898.jpeg" width="500" height="900" alt="">
+              </a>
+            </h3> 
 1.  Un **label** suivit d’un **champ textuel** sur une ligne : 
 
     -   Le label contient l’inscription : *pseudonyme*.
@@ -58,21 +60,13 @@ Le formulaire doit être constitué des éléments suivants :
 
 2.  Un **label** suivit d’un **champ textuel** sur une ligne :
 
-    -   Le label contient l’inscription : *Nom*.
+    -   Le label contient l’inscription : *username*.
 
     -   Le champ textuel est limité à 40 caractères max & 4 caractères min.
 
     -   Ce champ est obligatoire.
 
 3.  Un **label** suivit d’un **champ textuel** sur une ligne :
-
-    -   Le label contient l’inscription : *Prénom*.
-
-    -   Le champ textuel est limité à 40 caractères max & 4 caractères min.
-
-    -   Ce champ est obligatoire.
-
-4.  Un **label** suivit d’un **champ textuel** sur une ligne :
 
     -   Le label contient l’inscription : *Email*.
 
@@ -85,23 +79,9 @@ Le formulaire doit être constitué des éléments suivants :
         d’une croix rouge (courrier électronique n'est pas valide) ou d’un V vert
         (courrier électronique est valide).
         
-        *   courrier électronique n'est pas valide
-            <h3 align="center">
-              <a>
-              <img src="./img/US_4_mock.png" width="490" height="95" alt="">
-              </a>
-            </h3>
-                
-        *   courrier électronique est valide
-            <h3 align="center">
-              <a>
-              <img src="./img/US_5_mock.png" width="490" height="85" alt="">
-              </a>
-            </h3>
-
     -   Ce champ est obligatoire.
 
-5.  Un **label** suivit d’un **champ textuel** sur une ligne :
+4.  Un **label** suivit d’un **champ textuel** sur une ligne :
 
     -   Le label contient l’inscription : *Mot de passe*.
 
@@ -117,7 +97,7 @@ Le formulaire doit être constitué des éléments suivants :
 
     -   Ce champ est obligatoire.
 
-6.  Un **label** suivit d’un **champ textuel** sur une ligne :
+5.  Un **label** suivit d’un **champ textuel** sur une ligne :
 
     -   Le label contient l’inscription : *Vérification Mot de passe*.
 
@@ -127,36 +107,22 @@ Le formulaire doit être constitué des éléments suivants :
         d’une croix rouge (la vérification est fausse) ou d’un V vert
         (la vérification est juste).
         
-        *   la vérification est juste
-            <h3 align="center">
-              <a>
-              <img src="./img/US_3_mock.png" width="490" height="90" alt="">
-              </a>
-            </h3> 
-        
-        *   la vérification est fausse
-            <h3 align="center">
-              <a>
-              <img src="./img/US_2_mock.png" width="460" height="110" alt="">
-              </a>
-            </h3> 
+       
              
     -   Ce champ est obligatoire.
 
-7.  Un **bouton** portant le nom “S'inscrire” est uniquement actif :
+6.  Un **bouton** portant le nom “Sign Up” est uniquement actif :
 
     -   Si tous les champs obligatoires sont remplis, que le mot de
         passe est valide et que le courrier électronique est correct, il enregistre le
         nouvel utilisateur dans la base de données et affiche un message.
         
-        ![ts3_1 mock](img/US_6_mock.gif) 
+       
 
-8.  Un **bouton** portant le nom “S'inscrire” est uniquement désactivé :
+8.  Un **bouton** portant le nom “Sign Up” est uniquement désactivé :
 
     -   Si un ou plusieurs champs du formulaire sont incorrectes : entouré de rouge
         les champs incorrects et affiche le message “champs incorrects”.
-        
-        ![ts3_1 mock](img/US_7_mock.gif) 
         
 ---
 
@@ -168,8 +134,6 @@ Le formulaire doit être constitué des éléments suivants :
     ```json
     {
         "username": "projet123",
-        "firstName": "projet",
-        "lastName": "projet",
         "email":"projet@gmail.com",
         "password":"projet"
     }
