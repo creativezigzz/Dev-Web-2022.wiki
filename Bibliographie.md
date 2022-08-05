@@ -1,1 +1,8 @@
-[Bibliographie](https://github.com/creativezigzz/Dev-Web-2022/wiki/Choix-du-Workflow/_compare/b1d9564a19d8d14f8d47f845ecb493a09597e1bd#diff-9992b18467dea5e544f63174155008c3d6b25c9c2319c01ed58b1dc21776509d)
+[Liste des ressources consultées/utilisées dans le cadre de ce projet]
+
+Si URL : 
+* Auteur, titre, date de publication, URL, date de consultation
+* Choix de la base de donnée : Anastasia Kushnir, 29/07/2021, https://bambooagile.eu/insights/the-best-database-for-node-js/#choosing-the-best-sql-database-for-nodejsnbsp, 10/03/2021
+
+Si document publié : 
+* Auteur, titre, date de publication, éditeur, collection, #page
