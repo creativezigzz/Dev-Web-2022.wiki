@@ -1,1 +1,63 @@
-a
+# Description, intérêt et objectif
+
+L'utilisateur doit pouvoir trier ses bières avec un filtre en fonction du degré de la bière disponible. Cela doit être accessible directement via la carte.
+
+Cela aide le client à découvrir des nouvelles bières en fonction du degré d'alcool.
+
+# Critères d'acceptation
+
+* L'utilisateur doit pouvoir avoir accès à cette fonctionnalité sans être connecté.
+
+## Validations fonctionnelles spécifiques à la US
+
+* Le client doit pouvoir choisir de trier les degrés par ordre croissant ou décroissant.
+* Si deux bières ont le même degré, un tri par ordre alphabétique sera fait.
+
+## Validations génériques
+
+* La US est couverte par plusieurs tests unitaires, et tous les tests passent
+* Le taux de couverture de test de la US est de min 100 %
+* Le client a testé lui-même la US et l'a validée
+* Au moins un autre développeur a fait une "review de code"
+* Le code de la US est déployé sur la branche production
+* La documentation de la US est réalisée
+
+
+
+# Apparence / Layout
+
+## Emplacement
+Lorsque la carte sera affichée dans l'onglet carte, le client pourra faire un filtrage avec un bouton de recherche et sélectionner un tri croissant ou décroissant sur les degrés des bières
+
+Les bières seront affichées comme sur la carte basique dans l'ordre choisi.
+
+## Maquettes
+
+[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+
+# Dépendances techniques
+
+## Prérequis
+
+[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+
+## Utilisation de l'API
+
+[Liste des endpoints de l'API utilisés]
+
+## Librairies
+
+[Librairies nécessaires pour l'implémentation de la US]
+
+## Impact sur la DB
+
+Lecture de la base de donnée, de la table de bières.
+
+# Découpage en tâches
+
+- Tâche 1
+- Tâche 2
+... 
+
+* Estimation du temps de réalisation : 2h
+* Estimation de complexité : simple
