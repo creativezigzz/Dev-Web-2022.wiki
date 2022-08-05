@@ -1,1 +1,29 @@
-[Implémentation](https://github.com/creativezigzz/Dev-Web-2022/wiki/Choix-du-Workflow/_compare/b1d9564a19d8d14f8d47f845ecb493a09597e1bd#diff-affb885ef5fe8870544d02f948b1f4ae4ed2466ca2ea9f2c1cb5ddc602112da7)
+# Qualité du code
+
+[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+
+# Bilan global de la réalisation
+
+## Historique des fonctionnalités
+
+[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+
+## Historique de conception
+
+[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+
+## Bugs résiduels / dette technique
+
+[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+
+# Bilan des implémentations individuelles d'US
+
+## Bilan [nom étud. 1]
+
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+## Bilan [nom étud. 2]
+
+... 
