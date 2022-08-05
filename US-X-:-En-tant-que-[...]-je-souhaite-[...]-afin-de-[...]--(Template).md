@@ -1,0 +1,1 @@
+[US-X-:-En-tant-que-[...]-je-souhaite-[...]-afin-de-[...]--(Template).md](https://github.com/creativezigzz/Dev-Web-2022/wiki/Choix-du-Workflow/_compare/b1d9564a19d8d14f8d47f845ecb493a09597e1bd#diff-4ccfc855069ba0638822a9a075fc1b3dc00dca4877cf3ca2e26b32fb63a9eb20)
