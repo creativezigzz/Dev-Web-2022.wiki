@@ -1,0 +1,1 @@
+[Tests-de-l'application.md](https://github.com/creativezigzz/Dev-Web-2022/wiki/Choix-du-Workflow/_compare/b1d9564a19d8d14f8d47f845ecb493a09597e1bd#diff-1ec0c90a1366c899086c247d1b5d72ae7cca691dfe33d4c30b6121f25ce5aaea)
