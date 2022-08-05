@@ -1,1 +1,34 @@
-[Tests-de-l'application.md](https://github.com/creativezigzz/Dev-Web-2022/wiki/Choix-du-Workflow/_compare/b1d9564a19d8d14f8d47f845ecb493a09597e1bd#diff-1ec0c90a1366c899086c247d1b5d72ae7cca691dfe33d4c30b6121f25ce5aaea)
+# Présentation globale des tests
+
+[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+
+## Tests unitaires : Bilan
+
+[A indiquer : 
+- le nombre de test, 
+- la méthodologie pour le choix des valeurs d'input, 
+- les tableaux input/output utilisés pour construire les tests 
+- si possible la couverture des tests concernés.  
+- Le lien vers le code des tests en question
+]
+
+## Tests d'intégration : Bilan 
+
+[Idem]
+
+
+## Tests end-to-end : Bilan 
+
+[Idem] 
+
+## Bilan général des tests
+
+[Analyse de la qualité de la validation du projet]
+
+# Tests individuels
+
+## Etudiant 1
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+[Lien vers le code de test produit par l'étudiant]
+[Tableau de valeurs input/output utilisés pour chaque test]
