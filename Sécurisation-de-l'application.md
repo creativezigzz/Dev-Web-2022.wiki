@@ -1,0 +1,1 @@
+[Sécurisation-de-l'application.md](https://github.com/creativezigzz/Dev-Web-2022/wiki/Choix-du-Workflow/_compare/b1d9564a19d8d14f8d47f845ecb493a09597e1bd#diff-9dbdf2b3685b58f2aaea52ff51f5ae381a7b8e4c28a755110b627e4278717ff2)
