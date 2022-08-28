@@ -1,5 +1,13 @@
 # Présentation globale des tests
-Dans le cadre du projet Dev 3 nous avons voulu mettre en place 3 types de test : 
+Dans le cadre du projet Dev 3, vu que nous réalisons une application différents test s'offre à nous : 
+* Les tests unitaires et le mocking via Postman et [jest](https://jestjs.io/docs/tutorial-react-native)
+* Les tests d'intégration avec [jest](https://jestjs.io/docs/tutorial-react-native)
+* Les tests de composants avec [Test Renderer](https://reactjs.org/docs/test-renderer.html)
+* Les tests d'interaction avec l'utilisateur avec [React Native Testing Librairy](https://callstack.github.io/react-native-testing-library/)
+* Les test via Snapshot (capture d'écran) avec [jest](https://jestjs.io/docs/snapshot-testing)
+* Les test End-to-End grâce à [Detox](https://github.com/wix/detox/)
+
+Nous n'avons malheureusement pu qu'implémenter que certains de ces test en l'occurrence les voici : 
 1. **Les tests unitaires** pour tester notre **backend** ainsi que certains petits éléments du frontend.
 Pour cela nous avons utilisé l'outil Postman qui permet une création d'API avec tous les endpoints existant pour notre application **MÊME SI** ils n'ont pas tous pu être implémenter d'end-to-end. \
 Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine et clique froit pour ensuite run la collection, cela entrainera tous les tests écrits pour la collection .
