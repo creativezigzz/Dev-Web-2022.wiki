@@ -1,5 +1,5 @@
 # Présentation globale des tests
-Dans le cadre du projet Dev 3, vu que nous réalisons une application différents test s'offre à nous : 
+Dans le cadre du projet Dev 3, vu que nous réalisons une application en React Native, différents test s'offre à nous : 
 * Les tests unitaires et le mocking via Postman et [jest](https://jestjs.io/docs/tutorial-react-native)
 * Les tests d'intégration avec [jest](https://jestjs.io/docs/tutorial-react-native)
 * Les tests de composants avec [Test Renderer](https://reactjs.org/docs/test-renderer.html)
@@ -11,7 +11,7 @@ Nous n'avons malheureusement pu qu'implémenter que certains de ces test en l'oc
 1. **Les tests unitaires** pour tester notre **backend** ainsi que certains petits éléments du frontend.
 Pour cela nous avons utilisé l'outil Postman qui permet une création d'API avec tous les endpoints existant pour notre application **MÊME SI** ils n'ont pas tous pu être implémenter d'end-to-end. \
 Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine et clique froit pour ensuite run la collection, cela entrainera tous les tests écrits pour la collection .
-2. **Les tests d'intégration** : 
+ 
 
 
 ## Tests unitaires : Bilan
@@ -23,7 +23,18 @@ Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine e
 - si possible la couverture des tests concernés.  
 - Le lien vers le code des tests en question
 ]
-* **Nombre de test :** 
+### Backend
+* **Lien :** [API POSTAMAN](https://www.getpostman.com/collections/d588031cf471d3289daa)
+* **Nombre de test :** 22
+* **Méthodologie :** Création d'au moins une requête pour chaque endpoint de l'API. Si la requête prend des paramètres alors nous créons plusieurs requêtes pour tester les erreurs possible.
+#### Beer 
+
+![image](https://user-images.githubusercontent.com/64020049/187099178-267bc351-cfd5-48c5-a002-3cfe7b468558.png)
+
+#### User
+
+#### Brewery
+
 
 ## Tests d'intégration : Bilan 
 
