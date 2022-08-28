@@ -1,6 +1,10 @@
 # Présentation globale des tests
+Dans le cadre du projet Dev 3 nous avons voulu mettre en place 3 types de test : 
+1. **Les tests unitaires** pour tester notre **backend** ainsi que certains petits éléments du frontend.
+Pour cela nous avons utilisé l'outil Postman qui permet une création d'API avec tous les endpoints existant pour notre application **MÊME SI** ils n'ont pas tous pu être implémenter d'end-to-end. \
+Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine et clique froit pour ensuite run la collection, cela entrainera tous les tests écrits pour la collection .
+2. **Les tests d'intégration** : 
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
 ## Tests unitaires : Bilan
 
@@ -11,6 +15,7 @@
 - si possible la couverture des tests concernés.  
 - Le lien vers le code des tests en question
 ]
+* **Nombre de test :** 
 
 ## Tests d'intégration : Bilan 
 
