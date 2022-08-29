@@ -40,6 +40,7 @@ Aurelle nous a supprimé du gestionnaires de tâches après son départ du group
 
 # Bilans individuels
 
+* HENRI HEUNEN
 Le projet à eu énormément du mal à démarrer, mais lorsque nous avons finalement commencer a avancer 2 membres de notre groupe ont commencés à ne plus venir au réunion et à ne quasi plus répondre par messages. Et de fil en aiguille on s'est retrouvé assez vite à devoir travailler à deux sur le projet.
 De ce fait une grande partie du travail n'a pas été accompli ou tout du moins poussé à bout. 
 Je pense que j'ai quand même eu du plaisir à travailler malgré ces imprévus, mais nous avons énormément patauger pendant longtemps sur pas mal de détails technique du backend et frontend.
