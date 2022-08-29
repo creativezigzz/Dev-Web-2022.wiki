@@ -52,6 +52,8 @@ Avoir une carte modifiable rapidement sera un plus lors de l'épuisement des sto
 
 2. Design 
 
-Les consignes du client sont : police simple
-palette de couleur : sobre et minimaliste
-Afin de favoriser une navigation simple et sans superflu dans l'application afin de faciliter la transition au numériques des utilisateurs (la carte des bières est affiché au mur de la mds normalement)
+Les consignes du client sont :
+* design global : minimaliste
+* police : n'importe tant que cela a du sens 
+* palette de couleur : sobre  
+* Afin de favoriser une navigation simple et sans superflu dans l'application afin de faciliter la transition au numériques des utilisateurs (la carte des bières est affiché au mur de la mds normalement)
