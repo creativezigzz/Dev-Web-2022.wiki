@@ -56,8 +56,8 @@ Ensuite les query vers la base de données (en l'occurence mysql) se font et son
 ![image](https://user-images.githubusercontent.com/64020049/187161059-c82b93a4-800a-4053-8940-56e10bb40fc7.png)
 
 # API
-
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+Notre API a été créé grâce à Postman. Toutes les reqêtes vers les endpoints sont écris dans la collection de La Quinzaine ainsi que des test écris pour chacune des requêtes. Vous pouvez trouvez directement la collection à la page correspondante en format JSON : 
+Le lien vers l'API a été partagé avec Mr Rambout
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
