@@ -38,7 +38,9 @@
 ## Contre-mesures
 1. L'utilisation de .env par exemple permet de stoker en locale les variables mais de ne pas les mettre sur les serveurs ect . L'accès à ces données est donc confidentiel à moins d'avoir accès directement au pc de l'utilisateur.
 
-2.SUivre un protocole SSL avec une gestion des routes permises, des cors
+2.Suivre un protocole SSL avec une gestion des routes permises, des cors et une gestion des erreurs si une mauvaise route est transmise au backend.
+
+3. L'utilisation de O-Auth grâce à [PKCE](https://oauth.net/2/pkce/), d'un service à double authentification grâce à des redirection. Pour le moment nous utilisons l'utilisation de token pour savoir si la personne est connecté . Il ne faut pas que les autres utilisateurs puissent avoir accès aux liens car sinon si ils ont la route ils pourraient utilisés le **deep linking**
 
 
 ## Suivi de la sécurisation
