@@ -31,7 +31,7 @@
 4. Le cryptage des données : 
 - Si les données tel que les mots de passse ne sont pas cryptés ainsi que les tokens cela peut être problématique.
 
-5.Input user : 
+5. Input user : 
 - Toujours tester ce que les utilisateurs rentrent comme données histoire de ne pas avoir des chaine de caractère ou des bouts de code dans l'input.
 
 
@@ -41,6 +41,9 @@
 2.Suivre un protocole SSL avec une gestion des routes permises, des cors et une gestion des erreurs si une mauvaise route est transmise au backend.
 
 3. L'utilisation de O-Auth grâce à [PKCE](https://oauth.net/2/pkce/), d'un service à double authentification grâce à des redirection. Pour le moment nous utilisons l'utilisation de token pour savoir si la personne est connecté . Il ne faut pas que les autres utilisateurs puissent avoir accès aux liens car sinon si ils ont la route ils pourraient utilisés le **deep linking**
+
+4. L'utilisation d'un hash du côté backend pour ne jamais renvoyé le mot de passse en clair avec une clé cachée dans .env pour empêcher l'utilisation d'un hashage inverse. Il y a l'utilisation de plusieurs modules pour stocker les données crypter => [Keychain Services](https://developer.apple.com/documentation/security/keychain_services)
+et l'utilisation d'[Async Storage](https://github.com/react-native-async-storage/async-storage) pour garder les données de l'utilisateur durant sa session
 
 
 ## Suivi de la sécurisation
