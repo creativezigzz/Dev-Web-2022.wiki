@@ -59,7 +59,7 @@ Ensuite les query vers la base de données (en l'occurence mysql) se font et son
 Notre API a été créé grâce à Postman. Toutes les reqêtes vers les endpoints sont écris dans la collection de La Quinzaine ainsi que des test écris pour chacune des requêtes. Vous pouvez trouvez directement la collection à la page correspondante en format JSON : 
 Le lien vers l'API a été partagé avec Mr Rambout
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+[Lien vers les Endpoints documenté ](https://github.com/creativezigzz/Dev-Web-2022/wiki/API-DESCRIPTION)
 
 # Base de données : [Technologie choisie]
 
