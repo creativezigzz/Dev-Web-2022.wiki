@@ -27,17 +27,21 @@ Aurelle nous a supprimé du gestionnaires de tâches après son départ du group
 # Temps consacré au projet 
 
 
-| Type de tâche | Lucas | Etudiant 2 | ...| 
+| Type de tâche | Lucas | Henri | ...| 
 |---------------|------------|------------|----|
-| Apprentissage |      35H  | 35 h       |    |
-| Rédaction US  |      10H  | 10 h       |    |
-| Implem US     |      70H   | 20 h       |    |
-| Tâche techn.  |      10H    | 30 h       |    |
-| Wiki          |      5H   | 5h         |    |
-| **Total**     |   **130H** |**130h**    |    |
+| Apprentissage |      35H  | 25 h       |    |
+| Rédaction US  |      10H  | 20 h       |    |
+| Implem US     |      70H   | 85 h       |    |
+| Tâche techn.  |      10H    | 5 h       |    |
+| Wiki          |      10H   | 20h         |    |
+| **Total**     |   **135H** |**155h**    |    |
 
 
 
 # Bilans individuels
 
-Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours. 
+Le projet à eu énormément du mal à démarrer, mais lorsque nous avons finalement commencer a avancer 2 membres de notre groupe ont commencés à ne plus venir au réunion et à ne quasi plus répondre par messages. Et de fil en aiguille on s'est retrouvé assez vite à devoir travailler à deux sur le projet.
+De ce fait une grande partie du travail n'a pas été accompli ou tout du moins poussé à bout. 
+Je pense que j'ai quand même eu du plaisir à travailler malgré ces imprévus, mais nous avons énormément patauger pendant longtemps sur pas mal de détails technique du backend et frontend.
+Mais une fois react native en poche le rendering des vues était assez satisfait à produire. Et en fin de compte je pense que l'on peut être fier de ce que l'on a produit même si ce n'est pas abouti.
+J'aurais bien voulu pouvoir déployer l'application et pouvoir la voir être utilisée lors d'une quinzaine de la bière. 
