@@ -93,12 +93,21 @@ Nous avons choisi React Native car nous en avions besoin pour pouvoir coder notr
 3. Organisation du code
 
 Le code est organisé en plusieurs fichier pour le frontend :  
-![Capture d’écran 2022-08-29 032454](https://user-images.githubusercontent.com/45571110/187105156-82197665-1767-4d51-827e-31e20f113f5d.png)
+![Capture d’écran 2022-08-29 032454](https://user-images.githubusercontent.com/45571110/187105156-82197665-1767-4d51-827e-31e20f113f5d.png)  
 
-Le fichier App.js sert à lancer l'application et fait appel dans son code à tout les fichiers/images/components/views/data nécessaire se trouvant dans les différents dossiers contenus dans src.
-Le fichier App.js contient en grande partie le menu et la navigation lié à l'application. Chaque fois que l'on changera de 'page de navigation' notre fichier App.js appellera la view correspondante dans le dossier views. Ainsi chaque page a son code dans un fichier situé dans le dossier views.
+Le **fichier App.js** est le code js qui est la base de l'application. C'est ce fichier qui fait appel à la view principale (Menu.js).  
 
-Dans le dossier components on y retrouvera tout les components utilisés dans nos différents views. Tandis que dans le dossier data nous y retrouveront toutes les données nécessaires à notre application : les images, et les données textuels utilisées dans notre application.
+Le **dossier assets** contient des images utilisées par expo, nous n'avons pas utilisé ce dossier en autre mesure. Nos images sont stockées dans un autre dossier.
+
+Le **répertoire src** contient diverses dossiers dont l'usage est reportée ci-dessous.  
+
+En premier lieu le **dossier components** qui contient quelques composants utilisés à plusieurs endroits différents dans notre code.
+
+En second lieu le **dossier context** qui contient les variables contextuels, ce sont des données qui sont accessibles a chaque niveau de l'arborescence de l'application.
+
+Le dossier suivant est le **dossier data** stock les images utilisées dans l'application, et des fichiers qui ont servis à des tests lors du développement de notre projet.
+
+Et en dernier, le **dossier view** qui contient toutes les différentes vues faisant partie de notre applications. Chaque vue correspond a un 'écran'.
 
 
 4. Apparence
