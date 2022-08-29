@@ -37,7 +37,7 @@ En tant qu'administrateur je veux pouvoir gérer les journées de l'évènement 
 
 En tant qu'utilisateur je souhaite voir les différents événement : 
  * [US18](https://github.com/creativezigzz/Dev-Web-2022/wiki/US18-En-tant-qu'utilisateur-je-souhaite-%C3%AAtre-inform%C3%A9-des-%C3%A9v%C3%A9nement-et-de-leurs-dates-afin-de-pouvoir-profiter-au-mieux-des-activit%C3%A9s-propos%C3%A9es.) En tant qu'utilisateur je souhaite être informé des événement et de leurs dates afin de pouvoir profiter au mieux des activités proposées. (Henri)
- * [US19](https://github.com/creativezigzz/Dev-Web-2022/wiki/US19-En-tant-qu'utilisateur-je-souhaite-pouvoir-m'informer-sur-un-%C3%A9v%C3%A9nement-pr%C3%A9cis-afin-de-pouvoir-me-d%C3%A9cider-si-je-souhaite-y-aller-ou-non-%5BHENRI%5D) En tant qu'utilisateur je souhaite pouvoir m'informer sur un événement précis afin de pouvoir me décider si je souhaite y aller ou non. (HENRI USPERSO)
+ * [US19](https://github.com/creativezigzz/Dev-Web-2022/wiki/US19-En-tant-qu'utilisateur-je-souhaite-pouvoir-m'informer-sur-un-%C3%A9v%C3%A9nement-pr%C3%A9cis-afin-de-pouvoir-me-d%C3%A9cider-si-je-souhaite-y-aller-ou-non) En tant qu'utilisateur je souhaite pouvoir m'informer sur un événement précis afin de pouvoir me décider si je souhaite y aller ou non. (HENRI USPERSO)
 
 En tant qu'utilisateur je veux pouvoir accéder à un compte utilisateur personnel :
 * [US20](https://github.com/creativezigzz/Dev-Web-2022/wiki/US20-En-tant-qu'utilisateur-je-veux-pouvoir-m'inscrire-sur-l'application-afin-de-pouvoir-avoir-un-compte) En tant qu'utilisateur je veux pouvoir m'inscrire sur l'application afin de pouvoir avoir un compte. (Lucas)
