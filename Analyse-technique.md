@@ -1,34 +1,7 @@
 # Architecture 
 
-* Première maquette du site :   
+* Maquette de l'application :   
 
-<img src=https://user-images.githubusercontent.com/45571110/187115408-9807345f-0491-4d92-ac4e-26fe14e1d69e.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115388-25e0383e-80e2-4adf-8123-db2e42984bed.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115393-d03c1345-1106-47f1-8f40-e9bac72ca652.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115394-31ec2d55-ca9c-479a-9026-cd8688e13a14.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115395-0df4ffea-7fde-416f-b32e-2cf1363f5e49.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115397-d08f089e-79d3-4de7-9689-4758a2e276d0.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115400-e426fd6e-3151-4317-916e-772830b7a3ca.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115402-19088bb7-3535-410c-8681-f8730f080acb.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115404-f5ecd5c4-7e3c-4656-8432-62c90d9f1594.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115405-48622a77-f2c5-4a18-a51c-b80e937eb844.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115406-7321906b-e40a-45e1-8672-b78be8015f41.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115408-9807345f-0491-4d92-ac4e-26fe14e1d69e.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115409-7fcc2765-55cc-46dc-925c-f2e8757cdeca.png width="180">
-<img src=https://user-images.githubusercontent.com/45571110/187115388-25e0383e-80e2-4adf-8123-db2e42984bed.png width="180">
-
-* Premier écran : 
-Ecran d'accueil pour tout utilisateur de l'application non connecté
-* Second écran : 
-Ecran d'accueil d'un administrateur, pour un utilisateur connecté, celui-ci n'a pas accès aux outils d'administration mais à la place peut accéder à ses données personnelles.
-* Troisième écran : 
-Ecran avec la carte des bières, celles-ci sont triées par ordre alphabétique et la recherche peu être affinée par le bouton de recherche situé en haut de l'écran. Chaque bière est un bouton cliquable pour accéder à sa description complète.
-* Quatrième écran : 
-Ecran de connexion pour tout utilisateur, l'administrateur peut entrer ses identifiants admin pour se connecter et les autres clients peuvent remplir les champs avec leurs données. Un bouton d'inscription est affiché aussi pour ceux qui ne sont pas encore inscrit et un bouton est aussi disponible pour ceux qui ont oublié leur mot de passe.
-* Cinquième écran : 
-Ecran d'inscription avec un formulaire pour entrer toutes ses données.
-*Sixième écran : 
-Ecran de recherche de bières, qui permet le filtrage en fonction de différents facteurs. Accessible depuis la carte.  
 
 # Backend
 
@@ -64,7 +37,7 @@ Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant 
 
 3. Diagramme de classes UML
 
-![diagramme](https://user-images.githubusercontent.com/45571110/160400081-20486bca-e6b2-42fa-8c3b-540ebab5586d.png) (premier jet à modifier)
+![diagramme](https://user-images.githubusercontent.com/45571110/160400081-20486bca-e6b2-42fa-8c3b-540ebab5586d.png)  
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
@@ -124,9 +97,55 @@ Et en dernier, le **dossier view** qui contient toutes les différentes vues fai
 
 
 4. Apparence
+<img src=https://user-images.githubusercontent.com/45571110/187115408-9807345f-0491-4d92-ac4e-26fe14e1d69e.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115393-d03c1345-1106-47f1-8f40-e9bac72ca652.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115406-7321906b-e40a-45e1-8672-b78be8015f41.png width="180">
+<! -- ici ADMIN MENU -->
+<img src=https://user-images.githubusercontent.com/45571110/187115405-48622a77-f2c5-4a18-a51c-b80e937eb844.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115404-f5ecd5c4-7e3c-4656-8432-62c90d9f1594.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115402-19088bb7-3535-410c-8681-f8730f080acb.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115397-d08f089e-79d3-4de7-9689-4758a2e276d0.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115400-e426fd6e-3151-4317-916e-772830b7a3ca.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115395-0df4ffea-7fde-416f-b32e-2cf1363f5e49.png width="180">
+<! -- ici ADMIN BIERES -->
+<img src=https://user-images.githubusercontent.com/45571110/187115409-7fcc2765-55cc-46dc-925c-f2e8757cdeca.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115394-31ec2d55-ca9c-479a-9026-cd8688e13a14.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115388-25e0383e-80e2-4adf-8123-db2e42984bed.png width="180">
 
-A developper
+
+Nous avons opté pour un design très minimaliste et instinctif à prendre à main afin de permettre à l'utilisateur de rapidement se familiariser avec l'applications et accéder aux différents services qu'elle propose. 
+Nous n'avons donc pas particulièrement mis au premier plan le design de l'application. 
 
 5.  Fonctionnement
 
-/
+* Premier écran : 
+Ecran d'accueil/Menu pour tout utilisateur de l'application non connecté. On peut voir les différents liens vers les sous-menus.
+* Second écran : 
+Menu d'un utilisateur connecté.
+* Troisième écran : 
+Même écran que le précédent mais avec la carte développée (Après que l'utilisateur ait cliqué sur 'Cartes').
+* Quatrième écran : 
+Menu d'un Administrateur avec leur onglet spécial Adminstrateur
+* Cinquième écran : 
+Cartes des bières (Après que l'utilisateur ait cliqué sur 'Carte des Bières'). Toutes les bières de la MDS y sont affichés via une interface déroulante.
+*Sixième écran : 
+Même écran que le précédent mais avec la barre de recherche utilisée.
+*Septième écran : 
+Ecran des informations liés à une bière spécifique. (L'utilisateur ait cliqué sur une bière dans la 'Carte des Bières').
+*Huitième écran :
+Cartes des brasseries (Après que l'utilisateur ait cliqué sur 'Carte des Brasseries '). Toutes les brasseries de la MDS y sont affichés via une interface déroulante.
+*Neuvième écran : 
+Ecran des informations liés à une brasseries spécifique. (L'utilisateur ait cliqué sur une brasserie dans la 'Carte des Brasseries', ou sur le nom de la brasserie sur l'écran des informations d'une bière).
+*Dixième écran : 
+Affichage de tout les évènements proposées lors de la quinzaine de la bière 
+*Onzième écran : 
+Ecran(réservé à l'admin) défilant de la liste complète des bières, avec comme options de supprimer/rajouter/modifier une bière.
+*Douzième écran : 
+Ecran(réservé à l'admin) des information d'une bière avec l'option de la modifier.
+*Treizième écran : 
+Ecran pour se créer un compte.
+*Quatorzième écran : 
+Ecran pour se connecter
+*Quinzième écran : 
+Ecran pour se déconnecter
+
