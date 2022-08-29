@@ -45,7 +45,15 @@ Il possède de modèles puissants pour le routage d'URL (Par exemple en faisant 
 
 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Lorsque qu'une requête est envoyé depuis le frontend, elle envoyé à http://localhost:3000, là où le serveur NodeJs est initialisé sur le port 3000. Ensuite, suivant le reste de l'url, la requête est redirigé depuis server.js( entry point) jusque aux routes correspondantes en fonction de la demande . \
+![image](https://user-images.githubusercontent.com/64020049/187159485-16b20af0-85d5-44ec-8368-1d2a6836aead.png)
+Ensuite chaque fichier dans le dossier routes possède la fin de l'url pour savoir quelle actions ils devront entreprendre et toutes ces fonctions sont reprises dans les controllers correspondant. \ 
+![image](https://user-images.githubusercontent.com/64020049/187160141-a05b8055-458f-446c-b4b4-4f9f9519280e.png)
+Dans les **controllers** nous avons toutes les interractions avec les callback fonctions et les appels à la base de données. Tous les retours vers le frontend (status, data, et les body et paramètres de la requetes) et interraction se font la . \
+![image](https://user-images.githubusercontent.com/64020049/187160691-11db9858-c0dc-4245-857c-1e671d0f81aa.png)
+
+Ensuite les query vers la base de données (en l'occurence mysql) se font et sont initialisé depuis le fichier correspondant dans le dossier **models**. 
+![image](https://user-images.githubusercontent.com/64020049/187161059-c82b93a4-800a-4053-8940-56e10bb40fc7.png)
 
 # API
 
