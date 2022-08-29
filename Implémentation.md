@@ -1,20 +1,36 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+ Nous avons opté pour une structure classique des projets React Native, càd. Un coté Backend et un coté Frontend, et une structure front et back end de type : src/datas/views/context/components et routes/controllers/modeles.
+
+Pour l'indentation nous essayons de respecter un maximum les règles d'espacements afin d'améliorer la lisibilité du code. Et le nom des variables en camel Case et des composants en Pascal Case.
+
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+* **14 mars** : Squelette du backend
+* **18 avril** : Squelette du frontend
+* **10 mai** : Premier écrans de connexions
+* **22 mai** : Ebauche de Menu et carte des bières
+* **24 mai** : Menu et sous menu, et carte des brasseries
+* **27 mai** : Première version du backend
+* **29 mai** : Menu admin, page d'une bière avec début d'avis, page d'une brasserie. Création de l'api.
+* **30 mai** : Ecran de connexion, barre de recherche pour les bières et les brasseries, ajout du menu admin pour modifier/supprimer les bières
+* **23 avril** : Création de token d'authentification => gestion de connexion
+* **28 avril** : Création de la page d'évènements
+* **29 avril** : Possibilités de laisser l'utilisateur un avis et qu'il soit enregistré  
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+Nous avons globalement respecté notre plan de conception énoncé dans le back log. 
+Nous avions pensé à permettre à l'utilisateur de trier les bières par leur type/degrée/brasserie mais nous nous sommes resiliés à abandonner cette fonctionnalités due au manque de temps et d'effectif. 
+Nous avons ajouté la possibilité à l'utilisateur de pouvoir interagir avec l'écran qui affiche les informations d'une bière : le nom de la brasserie est 'cliquable' et renvoie à la description de la brasserie. Cette fonctionnalité à été ajouté afin de faciliter la navigation entre les bières et leur brasserie?-.
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+* Nos écrans de connexion/déconnexion/inscription après validation de leurs champs de données (et vérification des données insérées dans la db) ne ramène pas automatiquement au menu, ce qui peut troubler l'utilisateur pour savoir s'il est connecté/déconnecté ou non (Pour l'instant nous utilisons des alerts ou des console.log pour le débugage).
+* Le design de l'appli devrait être retravaillé afin d'être un peu plus esthétique.
 
 # Bilan des implémentations individuelles d'US
 
