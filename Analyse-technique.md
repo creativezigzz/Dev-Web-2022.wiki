@@ -92,12 +92,8 @@ Nous avons choisi React Native car nous en avions besoin pour pouvoir coder notr
 
 3. Organisation du code
 
-Le code est organisé en plusieurs fichier pour le frontend : 
--fichier : App.js
--dossier : src : 
-               - dossier : components
-               - dossier : data
-               - dossier : views
+Le code est organisé en plusieurs fichier pour le frontend :  
+![Capture d’écran 2022-08-29 032454](https://user-images.githubusercontent.com/45571110/187105156-82197665-1767-4d51-827e-31e20f113f5d.png)
 
 Le fichier App.js sert à lancer l'application et fait appel dans son code à tout les fichiers/images/components/views/data nécessaire se trouvant dans les différents dossiers contenus dans src.
 Le fichier App.js contient en grande partie le menu et la navigation lié à l'application. Chaque fois que l'on changera de 'page de navigation' notre fichier App.js appellera la view correspondante dans le dossier views. Ainsi chaque page a son code dans un fichier situé dans le dossier views.
