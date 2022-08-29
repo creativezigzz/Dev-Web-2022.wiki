@@ -43,7 +43,7 @@ Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine e
 ### **Run des test :** 
 Le run présente deux raté car les test ont déjà été parcouru auparavant créant des utilisateurs là où auraient du ne pas encore été créer MAIS il fonctionne si l'on change les données 
 ![image](https://user-images.githubusercontent.com/64020049/187101163-1ce8bb42-c521-4afb-9614-9355edf01c98.png)
-Vous pouvez trouvez les résultats détaillez en format JSON 
+Vous pouvez trouvez les résultats détaillez en format [JSON ](https://github.com/creativezigzz/Dev-Web-2022/wiki/JSON-TEST)
 ## Tests d'intégration : Bilan 
 
 Pas eu le temps d'implémenter
