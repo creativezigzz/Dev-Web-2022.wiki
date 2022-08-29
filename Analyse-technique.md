@@ -1,6 +1,8 @@
-# Architecture 
-
-* Maquette de l'application :   
+# Architecture    
+<img src=https://user-images.githubusercontent.com/45571110/187121471-cad9f47a-fd5d-439a-87b5-9ab03866338e.png width="480">  
+  
+L'utilisateur accède à l'application via un périphérique mobile Androïd. 
+Une fois sur l'application il effectue des actions qui envoie des requêtes via internet au serveur de notre client. Celui-ci traitera les requêtes en lisant ou modifiant sa base de données.
 
 
 # Backend
