@@ -36,9 +36,15 @@ Nous avons ajouté la possibilité à l'utilisateur de pouvoir interagir avec l'
  
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan Lucas Silva
 
-[Lien vers la description de l'US implémentée]
+[US10-11](https://github.com/creativezigzz/Dev-Web-2022/wiki/US10-:-En-tant-qu'utilisateur-je-souhaite-cliquer-sur-une-bi%C3%A8re-afin-d%E2%80%99acc%C3%A9der-aux-d%C3%A9tails-descriptifs-de-la-bi%C3%A8re)
+
+Pour répondre à cette us j'ai du utilisé plusieurs appel à l'API pour introduire une interraction entre les bières et les brasseries . En effet il a fallut récupérer les ids de chaque brasserie ainsi que l'id du type de bière pour ensuite l'afficher en fonction du nom associer à cet ID. \
+Pour l'affichage j'ai demander de l'aide à Internet ainsi que mon partenaire Henri mais j'ai su m'y retrouver et réussi à render tous les éléments que je voulais.\ 
+Ce que je n'ai pas réussi à faire sont les photos. En effet je n'ai pas réussi à implémenter le stockage de photo dans la BDD et j'ai tenté par l'intermédiaire d'un PATH local mais cela n'a pas fonctionner car require() ne prend pas de modules mis dans des variables. \
+Le backend était plus simple à implémenter vu que j'ai du implémenter la quasi-totalité de ce dernier. 
+Au final je suis satisfait de mon US et c'était une première de faire des test en application mobile.
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
