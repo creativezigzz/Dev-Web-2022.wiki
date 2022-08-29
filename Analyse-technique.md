@@ -111,13 +111,17 @@ Et en dernier, le **dossier view** qui contient toutes les différentes vues fai
 <img src=https://user-images.githubusercontent.com/45571110/187115393-d03c1345-1106-47f1-8f40-e9bac72ca652.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115406-7321906b-e40a-45e1-8672-b78be8015f41.png width="180">
 <! -- ici ADMIN MENU -->
+<img src=https://user-images.githubusercontent.com/45571110/187170298-dabfdb13-6446-4d54-b9d2-f144e710ff3f.png width="180">
+
+
 <img src=https://user-images.githubusercontent.com/45571110/187115405-48622a77-f2c5-4a18-a51c-b80e937eb844.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115404-f5ecd5c4-7e3c-4656-8432-62c90d9f1594.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115402-19088bb7-3535-410c-8681-f8730f080acb.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115397-d08f089e-79d3-4de7-9689-4758a2e276d0.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115400-e426fd6e-3151-4317-916e-772830b7a3ca.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115395-0df4ffea-7fde-416f-b32e-2cf1363f5e49.png width="180">
-<! -- ici ADMIN BIERES -->
+<img src=https://user-images.githubusercontent.com/45571110/187170411-02e19e60-f3e7-4f8d-be6d-2a1f341af57d.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187170495-8cf582d8-b991-42cc-930c-db0267002037.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115409-7fcc2765-55cc-46dc-925c-f2e8757cdeca.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115394-31ec2d55-ca9c-479a-9026-cd8688e13a14.png width="180">
 <img src=https://user-images.githubusercontent.com/45571110/187115388-25e0383e-80e2-4adf-8123-db2e42984bed.png width="180">
