@@ -45,4 +45,7 @@ Nous avons ajouté la possibilité à l'utilisateur de pouvoir interagir avec l'
 ## Bilan Heunen Henri
 https://github.com/creativezigzz/Dev-Web-2022/wiki/US19-En-tant-qu'utilisateur-je-souhaite-pouvoir-m'informer-sur-un-%C3%A9v%C3%A9nement-pr%C3%A9cis-afin-de-pouvoir-me-d%C3%A9cider-si-je-souhaite-y-aller-ou-non
 
-... 
+Je suis assez content du layout proposé qui reste dans le même ton que le reste de l'app. Minimaliste. 
+Niveau Frontend la conception de l'US a été assez simple car c'est la dernière US que j'ai implémenté et que j'avais déjà fait une grande majorité de la partie Frontend du projet.
+La partie Backend fut un peu plus compliqué mais j'ai fort apprécié de faire le développement de cette US de front to back ! Une chouette expérience.
+L'Us respecte les critères d'acceptation, mais j'ai pris 5h au lieu des 3H émis par l'us.
