@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Silva Lucas | creativezigzz | [Lien US] | [Lien US] 
+Silva Lucas | creativezigzz | / | /
 Misson Oscar | MissonO | / | /
 Heunen Henri | hheunen | [US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US02-:-En-tant-qu'utilisateur-connect%C3%A9-je-souhaite-pouvoir-noter-une-bi%C3%A8re-afin-de-donner-un-avis--%5BHenri-Heunen%5D) | [Lien US] 
 Awountsa Aurelle | [pseudo] | [Lien US] | [Lien US] 
