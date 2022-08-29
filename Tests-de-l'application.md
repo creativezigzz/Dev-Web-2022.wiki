@@ -40,7 +40,10 @@ Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine e
 #### Brewery
 ![image](https://user-images.githubusercontent.com/64020049/187100754-aabb883e-c4eb-424d-8b3f-93386ecdb16b.png)
 
-
+### **Run des test :** 
+Le run présente deux raté car les test ont déjà été parcouru auparavant créant des utilisateurs là où auraient du ne pas encore été créer MAIS il fonctionne si l'on change les données 
+![image](https://user-images.githubusercontent.com/64020049/187101163-1ce8bb42-c521-4afb-9614-9355edf01c98.png)
+Vous pouvez trouvez les résultats détaillez en format JSON 
 ## Tests d'intégration : Bilan 
 
 Pas eu le temps d'implémenter
