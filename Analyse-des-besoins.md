@@ -38,9 +38,9 @@ Avoir une carte modifiable rapidement sera un plus lors de l'épuisement des sto
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 | 10/03/22              |  Souhait de base                     |        Positif à l'idée de l'application            |
-|              |                       |                    |
-|              |                       |                    |
-
+| 30/05/22             |    Discussion sur le premier modèle effectué                   |   Redéfinissions de certains besoins      |
+|  02/07/22            |   Mis en place de la suite du projet, des éléments manquants, et des éléments non pertinents              | Souhait d'avoir les événements visibles dans l'applications. Tri des bières minimisées à une recherche avec caractères                   |
+|   26/08/22                    |   Brève présentation de l'application finale (la remise de l'application seras sans doute effectuée plus tard dans l'année                                    |                                                     Satisfait du résultat. Design à retravailler avant le déploiement de l'app    |
 
 
 # [Backlog](https://github.com/creativezigzz/Dev-Web-2022/wiki/Backlog)
