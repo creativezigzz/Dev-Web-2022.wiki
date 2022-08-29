@@ -46,3 +46,7 @@ De ce fait une grande partie du travail n'a pas été accompli ou tout du moins 
 Je pense que j'ai quand même eu du plaisir à travailler malgré ces imprévus, mais nous avons énormément patauger pendant longtemps sur pas mal de détails technique du backend et frontend.
 Mais une fois react native en poche le rendering des vues était assez satisfait à produire. Et en fin de compte je pense que l'on peut être fier de ce que l'on a produit même si ce n'est pas abouti.
 J'aurais bien voulu pouvoir déployer l'application et pouvoir la voir être utilisée lors d'une quinzaine de la bière. 
+
+* LUCAS SILVA
+
+Le projet ne fut pas facile étant donné l'absence de deux membres durant tout le projet. J'ai directement fait toute la création de de l'organisation des fichiers et nous nous sommes réparti les tâche avec Henri Heunen pour que lui s'occupe de tout ce qui était principalement frontend et moi du backend ainsi que la BDD. 
