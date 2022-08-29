@@ -44,10 +44,5 @@ Nous avons ajouté la possibilité à l'utilisateur de pouvoir interagir avec l'
 
 ## Bilan Heunen Henri
 
-Le projet à eu énormément du mal à démarrer, mais lorsque nous avons finalement commencer a avancer 2 membres de notre groupe ont commencés à ne plus venir au réunion et à ne quasi plus répondre par messages. Et de fil en aiguille on s'est retrouvé assez vite à devoir travailler à deux sur le projet.
-De ce fait une grande partie du travail n'a pas été accompli ou tout du moins poussé à bout. 
-Je pense que j'ai quand même eu du plaisir à travailler malgré ces imprévus, mais nous avons énormément patauger pendant longtemps sur pas mal de détails technique du backend et frontend.
-Mais une fois react native en poche le rendering des vues était assez satisfait à produire. Et en fin de compte je pense que l'on peut être fier de ce que l'on a produit même si ce n'est pas abouti.
-J'aurais bien voulu pouvoir déployer l'application et pouvoir la voir être utilisée lors d'une quinzaine de la bière. 
 
 ... 
