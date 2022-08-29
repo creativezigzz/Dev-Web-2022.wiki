@@ -24,7 +24,10 @@ Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine e
 - Le lien vers le code des tests en question
 ]
 ### Backend
-* **Lien :** [API POSTAMAN](https://www.getpostman.com/collections/d588031cf471d3289daa)
+* **Lien :** [API POSTAMAN JSON](https://www.getpostman.com/collections/d588031cf471d3289daa)
+[API POSTMAN INVITE LINK](https://go.postman.co/workspace/La-Quinzaine~c27e2a78-6ac0-4899-9a1d-899ab8cd8b9e/collection/14989519-6f79e04d-6246-4146-8df6-e7e94d5db8d4?action=share&creator=14989519)
+        
+
 * **Nombre de test :** 22
 * **Méthodologie :** Création d'au moins une requête pour chaque endpoint de l'API. Si la requête prend des paramètres alors nous créons plusieurs requêtes pour tester les erreurs possible.
 #### Beer 
