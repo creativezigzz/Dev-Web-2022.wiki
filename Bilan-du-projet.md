@@ -31,10 +31,10 @@ Aurelle nous a supprimé du gestionnaires de tâches après son départ du group
 |---------------|------------|------------|----|
 | Apprentissage |      35H  | 25 h       |    |
 | Rédaction US  |      10H  | 20 h       |    |
-| Implem US     |      70H   | 85 h       |    |
+| Implem US     |      60H   | 65 h       |    |
 | Tâche techn.  |      10H    | 5 h       |    |
 | Wiki          |      10H   | 20h         |    |
-| **Total**     |   **135H** |**155h**    |    |
+| **Total**     |   **125H** |**135h**    |    |
 
 
 
