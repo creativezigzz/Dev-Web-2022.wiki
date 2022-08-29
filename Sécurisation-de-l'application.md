@@ -36,7 +36,9 @@
 
 
 ## Contre-mesures
+1. L'utilisation de .env par exemple permet de stoker en locale les variables mais de ne pas les mettre sur les serveurs ect . L'accès à ces données est donc confidentiel à moins d'avoir accès directement au pc de l'utilisateur.
 
+2.SUivre un protocole SSL avec une gestion des routes permises, des cors
 
 
 ## Suivi de la sécurisation
