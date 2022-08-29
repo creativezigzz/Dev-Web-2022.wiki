@@ -31,7 +31,9 @@ Nous avons ajouté la possibilité à l'utilisateur de pouvoir interagir avec l'
 
 * Nos écrans de connexion/déconnexion/inscription après validation de leurs champs de données (et vérification des données insérées dans la db) ne ramène pas automatiquement au menu, ce qui peut troubler l'utilisateur pour savoir s'il est connecté/déconnecté ou non (Pour l'instant nous utilisons des alerts ou des console.log pour le débugage).
 * Le design de l'appli devrait être retravaillé afin d'être un peu plus esthétique.
-
+* La possibilité de modifier les étoiles (note d'une bière) a été implémentés mais la connexion avec le backend ne fonctionne pas.
+* Problème avec les images que nous n'avons pas réussi à stocker convenablement => actuellement nous utilisons 1 seul image partout afin de pouvoir visualiser le layout avec. La solution serait de stocker les images sur l'application avec un tag et d'avoir se même tag dans la base de donnée avec l'objet correspondant à l'image. 
+ 
 # Bilan des implémentations individuelles d'US
 
 ## Bilan [nom étud. 1]
@@ -40,6 +42,12 @@ Nous avons ajouté la possibilité à l'utilisateur de pouvoir interagir avec l'
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan [nom étud. 2]
+## Bilan Heunen Henri
+
+Le projet à eu énormément du mal à démarrer, mais lorsque nous avons finalement commencer a avancer 2 membres de notre groupe ont commencés à ne plus venir au réunion et à ne quasi plus répondre par messages. Et de fil en aiguille on s'est retrouvé assez vite à devoir travailler à deux sur le projet.
+De ce fait une grande partie du travail n'a pas été accompli ou tout du moins poussé à bout. 
+Je pense que j'ai quand même eu du plaisir à travailler malgré ces imprévus, mais nous avons énormément patauger pendant longtemps sur pas mal de détails technique du backend et frontend.
+Mais une fois react native en poche le rendering des vues était assez satisfait à produire. Et en fin de compte je pense que l'on peut être fier de ce que l'on a produit même si ce n'est pas abouti.
+J'aurais bien voulu pouvoir déployer l'application et pouvoir la voir être utilisée lors d'une quinzaine de la bière. 
 
 ... 
