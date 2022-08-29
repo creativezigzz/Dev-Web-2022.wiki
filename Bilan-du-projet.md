@@ -31,10 +31,10 @@ Aurelle nous a supprimé du gestionnaires de tâches après son départ du group
 |---------------|------------|------------|----|
 | Apprentissage |      35H  | 25 h       |    |
 | Rédaction US  |      10H  | 20 h       |    |
-| Implem US     |      60H   | 65 h       |    |
+| Implem US     |      80H   | 65 h       |    |
 | Tâche techn.  |      10H    | 5 h       |    |
 | Wiki          |      10H   | 20h         |    |
-| **Total**     |   **125H** |**135h**    |    |
+| **Total**     |   **145H** |**135h**    |    |
 
 
 
@@ -50,3 +50,4 @@ J'aurais bien voulu pouvoir déployer l'application et pouvoir la voir être uti
 * LUCAS SILVA
 
 Le projet ne fut pas facile étant donné l'absence de deux membres durant tout le projet. J'ai directement fait toute la création de de l'organisation des fichiers et nous nous sommes réparti les tâche avec Henri Heunen pour que lui s'occupe de tout ce qui était principalement frontend et moi du backend ainsi que la BDD. 
+Je suis globalement satisfait de l'avancement qu'on a réussi à faire mais si il y avait un point pour lequel je trouve dommage, c'est le déployement de l'app ainsi que la finition du design. Cela aurait été chouette de pouvoir voir notre app utilisé par la quinzaine.
