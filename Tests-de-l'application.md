@@ -59,4 +59,4 @@ Le code n'a pas pu être validé entièrement mais nous avons compris comment le
 
 # Tests individuels
 
-Au vu de la non-continuation des autres membres du groupe tous les tests ont été écrit par Lucas Silva vu qu'il gérait le backend.
+Au vu de la non-continuation des autres membres du groupe tous les tests ont été écrit par Lucas Silva en collaboration avec Henri Heunen vu qu'il gérait le backend.
