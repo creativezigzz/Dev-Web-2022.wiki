@@ -60,6 +60,7 @@ Notre API a été créé grâce à Postman. Toutes les reqêtes vers les endpoin
 Le lien vers l'API a été partagé avec Mr Rambout
 
 [Lien vers les Endpoints documenté ](https://github.com/creativezigzz/Dev-Web-2022/wiki/API-DESCRIPTION)
+[JSON API COLLECTION](https://github.com/creativezigzz/Dev-Web-2022/wiki/API-JSON-COLLECTION-QUINZAINE)
 
 # Base de données : [Technologie choisie]
 
