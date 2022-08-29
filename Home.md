@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Silva Lucas | creativezigzz | [US11-12](https://github.com/creativezigzz/Dev-Web-2022/wiki/User-Stories-11-12-:-En-tant-qu'utilisateur,-je-veux-pouvoir-trier-les-bi%C3%A8res-par-type,-par-degr%C3%A9-d'alcool,-par-brasserie-ou-par-prix-afin-de-mieux-visualiser-mes-choix-(Lucas-Silva)) | /
+Silva Lucas | creativezigzz | [US11-12](https://github.com/creativezigzz/Dev-Web-2022/wiki/User-Stories-11-12-:-En-tant-qu'utilisateur,-je-veux-pouvoir-trier-les-bi%C3%A8res-par-type,-par-degr%C3%A9-d'alcool,-par-brasserie-ou-par-prix-afin-de-mieux-visualiser-mes-choix-(Lucas-Silva)) | [US10-11](https://github.com/creativezigzz/Dev-Web-2022/wiki/US10-:-En-tant-qu'utilisateur-je-souhaite-cliquer-sur-une-bi%C3%A8re-afin-d%E2%80%99acc%C3%A9der-aux-d%C3%A9tails-descriptifs-de-la-bi%C3%A8re)
 Misson Oscar | MissonO | / | /
 Heunen Henri | hheunen | [US02](https://github.com/creativezigzz/Dev-Web-2022/wiki/US02-:-En-tant-qu'utilisateur-connect%C3%A9-je-souhaite-pouvoir-noter-une-bi%C3%A8re-afin-de-donner-un-avis--%5BHenri-Heunen%5D) | [Lien US] 
 Awountsa Aurelle | [pseudo] | [Lien US] | [Lien US] 
