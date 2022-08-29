@@ -55,12 +55,13 @@ et l'utilisation d'[Async Storage](https://github.com/react-native-async-storage
 
 ## Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+Nous ne pouvons pas faire de ventes via notre application. Donc aucune données sensibles à part les mots de passe pour accéder au tableau de bord admin.
 
 ## Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
 # Bilan
+Globalement, la sécurité reste encore un des points à le plus améliorer dans le cadre de ce projet.
+Nous utilisons un token à longue durée plutôt qu'une réinitialisation toutes les 5 minuntes grâce à un refresh token . Nous avons bloqué l'utilisation d'autre route pour le serveur. L'utilisation d'un .env pour cacher les données confidentielles telle que le port utilisés , le nom d'utilisateur pour la db ainsi que son mot de passe.
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
