@@ -43,6 +43,6 @@ Nous avons ajouté la possibilité à l'utilisateur de pouvoir interagir avec l'
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
 ## Bilan Heunen Henri
-
+https://github.com/creativezigzz/Dev-Web-2022/wiki/US19-En-tant-qu'utilisateur-je-souhaite-pouvoir-m'informer-sur-un-%C3%A9v%C3%A9nement-pr%C3%A9cis-afin-de-pouvoir-me-d%C3%A9cider-si-je-souhaite-y-aller-ou-non
 
 ... 
