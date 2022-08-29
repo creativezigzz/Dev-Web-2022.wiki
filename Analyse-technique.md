@@ -1,7 +1,23 @@
 # Architecture 
 
 * Première maquette du site :   
-![image](https://user-images.githubusercontent.com/75579209/160395306-fe3ce804-226a-4aab-85e9-9f7a97c470c5.png)
+
+<img src=https://user-images.githubusercontent.com/45571110/187115388-25e0383e-80e2-4adf-8123-db2e42984bed.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115393-d03c1345-1106-47f1-8f40-e9bac72ca652.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115394-31ec2d55-ca9c-479a-9026-cd8688e13a14.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115395-0df4ffea-7fde-416f-b32e-2cf1363f5e49.png width="180">
+<img src=https://user-images.githubusercontent.com/45571110/187115397-d08f089e-79d3-4de7-9689-4758a2e276d0.png width="180">
+
+<img src=https://user-images.githubusercontent.com/45571110/187115397-d08f089e-79d3-4de7-9689-4758a2e276d0.png width="180">
+
+
+![Capture d’écran 2022-08-29 050332](https://user-images.githubusercontent.com/45571110/187115400-e426fd6e-3151-4317-916e-772830b7a3ca.png)
+![Capture d’écran 2022-08-29 050310](https://user-images.githubusercontent.com/45571110/187115402-19088bb7-3535-410c-8681-f8730f080acb.png)
+![Capture d’écran 2022-08-29 050255](https://user-images.githubusercontent.com/45571110/187115404-f5ecd5c4-7e3c-4656-8432-62c90d9f1594.png)
+![Capture d’écran 2022-08-29 050240](https://user-images.githubusercontent.com/45571110/187115405-48622a77-f2c5-4a18-a51c-b80e937eb844.png)
+![Capture d’écran 2022-08-29 050225](https://user-images.githubusercontent.com/45571110/187115406-7321906b-e40a-45e1-8672-b78be8015f41.png)
+![Capture d’écran 2022-08-29 032454](https://user-images.githubusercontent.com/45571110/187115408-9807345f-0491-4d92-ac4e-26fe14e1d69e.png)
+![Capture d’écran 2022-08-29 050622](https://user-images.githubusercontent.com/45571110/187115409-7fcc2765-55cc-46dc-925c-f2e8757cdeca.png)
 
 
 * Premier écran : 
