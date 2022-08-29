@@ -120,34 +120,34 @@ Nous n'avons donc pas particulièrement mis au premier plan le design de l'appli
 
 5.  Fonctionnement
 
-* Premier écran : 
-Ecran d'accueil/Menu pour tout utilisateur de l'application non connecté. On peut voir les différents liens vers les sous-menus.
-* Second écran : 
-Menu d'un utilisateur connecté.
-* Troisième écran : 
-Même écran que le précédent mais avec la carte développée (Après que l'utilisateur ait cliqué sur 'Cartes').
-* Quatrième écran : 
-Menu d'un Administrateur avec leur onglet spécial Adminstrateur
-* Cinquième écran : 
-Cartes des bières (Après que l'utilisateur ait cliqué sur 'Carte des Bières'). Toutes les bières de la MDS y sont affichés via une interface déroulante.
-*Sixième écran : 
-Même écran que le précédent mais avec la barre de recherche utilisée.
-*Septième écran : 
-Ecran des informations liés à une bière spécifique. (L'utilisateur ait cliqué sur une bière dans la 'Carte des Bières').
-*Huitième écran :
-Cartes des brasseries (Après que l'utilisateur ait cliqué sur 'Carte des Brasseries '). Toutes les brasseries de la MDS y sont affichés via une interface déroulante.
-*Neuvième écran : 
-Ecran des informations liés à une brasseries spécifique. (L'utilisateur ait cliqué sur une brasserie dans la 'Carte des Brasseries', ou sur le nom de la brasserie sur l'écran des informations d'une bière).
-*Dixième écran : 
-Affichage de tout les évènements proposées lors de la quinzaine de la bière 
-*Onzième écran : 
-Ecran(réservé à l'admin) défilant de la liste complète des bières, avec comme options de supprimer/rajouter/modifier une bière.
-*Douzième écran : 
-Ecran(réservé à l'admin) des information d'une bière avec l'option de la modifier.
-*Treizième écran : 
-Ecran pour se créer un compte.
-*Quatorzième écran : 
-Ecran pour se connecter
-*Quinzième écran : 
-Ecran pour se déconnecter
+* Premier écran :  
+Ecran d'accueil/Menu pour tout utilisateur de l'application non connecté. On peut voir les différents liens vers les sous-menus.  
+* Second écran :  
+Menu d'un utilisateur connecté.  
+* Troisième écran :  
+Même écran que le précédent mais avec la carte développée (Après que l'utilisateur ait cliqué sur 'Cartes').  
+* Quatrième écran :  
+Menu d'un Administrateur avec leur onglet spécial Administrateur.  
+* Cinquième écran :  
+Cartes des bières (Après que l'utilisateur ait cliqué sur 'Carte des Bières'). Toutes les bières de la MDS y sont affichés via une interface déroulante.  
+* Sixième écran :  
+Même écran que le précédent mais avec la barre de recherche utilisée.  
+* Septième écran :  
+Ecran des informations liés à une bière spécifique. (L'utilisateur ait cliqué sur une bière dans la 'Carte des Bières').  
+* Huitième écran : 
+Cartes des brasseries (Après que l'utilisateur ait cliqué sur 'Carte des Brasseries '). Toutes les brasseries de la MDS y sont affichés via une interface déroulante.  
+* Neuvième écran :  
+Ecran des informations liés à une brasseries spécifique. (L'utilisateur ait cliqué sur une brasserie dans la 'Carte des Brasseries', ou sur le nom de la brasserie sur l'écran des informations d'une bière).  
+* Dixième écran :  
+Affichage de tout les évènements proposées lors de la quinzaine de la bière.  
+* Onzième écran :  
+Ecran(réservé à l'admin) défilant de la liste complète des bières, avec comme options de supprimer/rajouter/modifier une bière.  
+* Douzième écran :  
+Ecran(réservé à l'admin) des information d'une bière avec l'option de la modifier.  
+* Treizième écran :  
+Ecran pour se créer un compte.  
+* Quatorzième écran :  
+Ecran pour se connecter.  
+* Quinzième écran :   
+Ecran pour se déconnecter.  
 
