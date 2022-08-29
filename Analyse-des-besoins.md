@@ -48,9 +48,10 @@ Avoir une carte modifiable rapidement sera un plus lors de l'épuisement des sto
 # Conception de l'UI
 
 1. Présentation des principes de conception UI/UX 
-
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+![image](https://user-images.githubusercontent.com/75579209/160395306-fe3ce804-226a-4aab-85e9-9f7a97c470c5.png)
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+Les consignes du client sont : police simple
+palette de couleur : sobre et minimaliste
+Afin de favoriser une navigation simple et sans superflu dans l'application afin de faciliter la transition au numériques des utilisateurs (la carte des bières est affiché au mur de la mds normalement)
