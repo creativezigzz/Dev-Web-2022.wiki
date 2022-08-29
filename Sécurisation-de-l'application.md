@@ -1,18 +1,23 @@
 # Analyse de la sécurité
 
 ## Biens à protéger
-
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+ 
+- Les infos sensibles tels que le token d'utiliisateur, le nom et prenom pendant l'utilisation de l'app et les endpoints.
+- Copier-coller
+- Les inputs utilisateurs
+- Longueur des sessions
+- Crypter les passwords
+- Hardcoder les mots de passe
+- L'authentification
+- Le stockage des informations tel que le mot de passe et les adresses email des utilisateurs. -> SSL
+- Les personnes ne doivent pas être capable de faire des demandes aux serveurs autre que celles proposées par l'api. Toutes les autres requêtes se font rejeter.
+- ...et plein d'autres
 
 ## Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+1. Garder les informations sensibles dans le code: 
+- Ecrire les codes d'acccès, les endpoints ou les mots de passes dans le code en dur est dangereux car il est très facile d'y accéder juste en regardant le code.
+- 
 
 Classez ces menaces en fonction du risque.]
 
@@ -22,11 +27,8 @@ Classez ces menaces en fonction du risque.]
 
 ## Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 
 # Validation de la sécurité
-
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
 
 # Cadre légal
 
