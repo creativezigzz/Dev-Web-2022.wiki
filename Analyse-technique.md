@@ -74,8 +74,7 @@ Le langage SQL est choisi car c'est le plus versatile et le plus utilisé, il es
 
 ### React native :
 
-Nous avons choisi React Native car nous en avions besoin pour pouvoir coder notre frontend de notre application téléphone.
-/// A COMPLETER /// 
+React native est reputé pour être un bon outil lors de la conception d'application téléphones énormément de grosses corporations lié à l'informatique utilise React Native (Facebook,Google,Skype,etc..). De plus l'application permet un codage cross plateforme sans grande altération à faire entre Androïd et Apple permettant d'atteindre une plus grande gamme de public. Le Framework est réputé pour sa facilité de prise en main et sa facilité de maintenance. Notre client, si à l'avenir veut rajouter de nouvelles fonctionnalité dans l'application pourra aisément rajouter de nouveaux éléments grâce à la simplicité de développement de React Native (30% plus rapide comparées aux autres technologies natives).  
 
 
 3. Organisation du code
