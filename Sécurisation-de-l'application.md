@@ -17,13 +17,27 @@
 
 1. Garder les informations sensibles dans le code: 
 - Ecrire les codes d'acccès, les endpoints ou les mots de passes dans le code en dur est dangereux car il est très facile d'y accéder juste en regardant le code.
-- 
+- Avec ces données il serait très facile de lancer des attaques tel que des injections sql, récuperer les données sensibles ect.
 
-Classez ces menaces en fonction du risque.]
+2. Pas de sécurité coté serveur: 
+- Ne pas sécurisé le serveur permettrait encore une fois de se connecter aux différentes bases de données et de changer le code pour y mettre ses propres endpoints. Ce qui résulterait à une déviation des données sensibles du client.
+- Il faut que le nombre de requêtes et de connexion permises dans un certains laps de temps soit limiter où il pourrait y a voir une surcharge et le serveur arrêterait de répondre aux requêtes 
+- Injection SQL
+
+3. La gestion de session : 
+- Si la session d'un utilisateur est trop longue, si le téléphone est volé, la personne qui a le téléphone pourra se connecter par après.
+- Le token ne doit pas être garder dans la base de donnée mais sur le téléphone seulement .
+- Pour la connections d'utilisateur, il peut y avoir un accès admin les hackers teste par brute force les mots de passe.
+4. Le cryptage des données : 
+- Si les données tel que les mots de passse ne sont pas cryptés ainsi que les tokens cela peut être problématique.
+
+5.Input user : 
+- Toujours tester ce que les utilisateurs rentrent comme données histoire de ne pas avoir des chaine de caractère ou des bouts de code dans l'input.
+
 
 ## Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+
 
 ## Suivi de la sécurisation
 
