@@ -35,27 +35,25 @@ Pour les runs, il faut aller sur la collection Quinzaine de l'api La Quinzaine e
 ![image](https://user-images.githubusercontent.com/64020049/187099178-267bc351-cfd5-48c5-a002-3cfe7b468558.png)
 
 #### User
+![image](https://user-images.githubusercontent.com/64020049/187100737-b3820c0a-6a46-49cb-b481-acf4881a078a.png)
 
 #### Brewery
+![image](https://user-images.githubusercontent.com/64020049/187100754-aabb883e-c4eb-424d-8b3f-93386ecdb16b.png)
 
 
 ## Tests d'intégration : Bilan 
 
-[Idem]
+Pas eu le temps d'implémenter
 
 
 ## Tests end-to-end : Bilan 
 
-[Idem] 
+Idem que les tests d'intégration
 
 ## Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+Le code n'a pas pu être validé entièrement mais nous avons compris comment les tests fonctionnait.
 
 # Tests individuels
 
-## Etudiant 1
-
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
+Au vu de la non-continuation des autres membres du groupe tous les tests ont été écrit par Lucas Silva vu qu'il gérait le backend.
